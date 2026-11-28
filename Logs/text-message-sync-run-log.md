@@ -418,3 +418,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-11-27 21:33 ET | quick refresh 2 | ROWID 199415→199416 | 1 msg (Amazon OTP, not Grace) | 0 findings | elapsed <1m
 
 - 2026-11-28 05:07 ET | agent-hub-visit-local 4am | rowids 199417–199439 | 23 msgs | 0 Grace-relevant (family/personal only) | elapsed <1m
+
+- 2026-11-28 12:29 ET | agent-hub-visit-local noon | rowids 199440–199474 | 33 msgs | 0 Grace-relevant (family/personal + Pastor John broadcast) | 1 Personal FYI (DC walk time, Eric bday) | elapsed <2m
