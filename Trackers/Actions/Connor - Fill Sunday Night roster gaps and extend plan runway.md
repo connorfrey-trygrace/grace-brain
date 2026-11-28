@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-09
 deadline: 2026-11-29
 needs_by: 2026-11-25
-last_mentioned: "2026-11-27"
+last_mentioned: "2026-11-28"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
 projects:
   - "Sunday Night Launch"
@@ -134,3 +134,7 @@ blocks: []
 
 ### 2026-11-27 (Connor, chat)
 - Connor: "I am the host and captain" → added Connor via PCO API, status C, no notification: Host 11/29 (92214546); Captain 11/29, 12/6, 12/13 (92214546–48). All 201. Snapshot taken first
+
+### 2026-11-28 (cloud 5am, email)
+- 11/28 11:05 AM · PCO: Victory Osarumwense confirmed Front Doors (Evening Greeters) 12/13
+[Source: Outlook, PCO acceptance notice, 2026-11-28]
