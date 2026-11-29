@@ -753,3 +753,5 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-11-27 · PCO email 'Greeters needed Dec 6 + Dec 13' sent to 21 (Evening Greeters) → [[Events/2026-09-20-Sunday-Night-Service/2026-11-27-Greeters-Dec-6-13-Draft]]
 - 2026-11-27 (PCO) · 12/6 plan 92214547: 13 host/QOTN/message items added via API (Welcome, Advent Reading, Annc, Submit + Intro Alexis, QOTN, QOTN Answer: Alexis, Message: Alexis, Close + headers); cm-fit OK; verified 13 items → [[Trackers/Actions/Connor - Build the 12-06 Sunday Night plan content in PCO]]
 - 2026-11-27 (PCO) · 12/27 plan 93638915 deleted (no 12/27 service, Connor); was empty, nobody scheduled
+- 2026-11-29 9:38 AM (text) · Jean Paul asked whether to run the Grace Christmas playlist tonight (199504); Connor: yes (199505)
+- 2026-11-29 11:50 AM (text) · Simba asked if a host was needed tonight (199518); Connor hosting 11/29 himself (199519); Simba attending, available for last-minute support (199521)
