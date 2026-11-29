@@ -755,3 +755,5 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-11-27 (PCO) · 12/27 plan 93638915 deleted (no 12/27 service, Connor); was empty, nobody scheduled
 - 2026-11-29 9:38 AM (text) · Jean Paul asked whether to run the Grace Christmas playlist tonight (199504); Connor: yes (199505)
 - 2026-11-29 11:50 AM (text) · Simba asked if a host was needed tonight (199518); Connor hosting 11/29 himself (199519); Simba attending, available for last-minute support (199521)
+
+- 2026-11-29 — PCO 11/29 plan: added "Invite a friend this Xmas!" as the last monitor line of Host - Announcements (after the Host Transition header). 6/6 lines per cm-fit; no split. Verified 16 items, nothing else changed.
