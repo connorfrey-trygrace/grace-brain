@@ -1,7 +1,7 @@
 ---
 name: "🎚️ Jean Paul: Line up an audio replacement for Dec 6 (Sabaton tickets)"
 status: waiting-on
-priority: P2
+priority: P1
 owner: "Jean Paul"
 added: 2026-09-15
 deadline: 2026-12-06
@@ -39,3 +39,6 @@ waiting_on: "Jean Paul Tauler since 2026-10-13 — Dec 6 audio replacement"
 ### 2026-11-26 (snl-thursday-alignment)
 - PCO plan 92214547 (12/6): no Audio or Audio 2 scheduled, 10 days out; no JP text on a replacement since 9/15
 [Source: PCO Services 1804248/92214547 plan_people, 2026-11-26]
+
+### 2026-11-29 (cloud 5am, Step 3.5)
+- P2 -> P1: 7 days to needs_by 12/6; PCO still showed no audio volunteer on 11/26
