@@ -84,7 +84,7 @@ No reply from anyone as of the 8/30 22:06 scan boundary.
 
 ## Ask status update — 2026-09-11 (Connor, live session) — Sean's three asks resolved or reparked
 - **Host pair (Sean + Liz): confirmed yes, but not yet on the PCO/Rock host roster for any specific week.** Weeks 1–2 are already Emily/Simba and Will/Brandon; Sean/Liz's week is still unassigned. Open task: get them scheduled.
-- **Question synthesis (Sean): folded into [[Trackers/Actions/Connor - Build question-list pruning into the AhaSlides system]].** No longer tracked as a standalone ask.
+- **Question synthesis (Sean): folded into [[Archive/Actions/Connor - Build question-list pruning into the AhaSlides system]].** No longer tracked as a standalone ask.
 - **Usher lead (Sean): parked — do not chase before 2026-09-27.**
 
 ## Notes

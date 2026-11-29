@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-19
 deadline: none
 needs_by: none
-last_mentioned: 2026-11-18
+last_mentioned: 2026-11-27
 source: "Email, \"Re: Hosts as leaders\", 2026-11-16 to 2026-11-18"
 projects:
   - "Sunday Night Launch"

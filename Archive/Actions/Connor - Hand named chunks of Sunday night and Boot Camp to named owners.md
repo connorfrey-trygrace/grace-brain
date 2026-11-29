@@ -69,7 +69,7 @@ projects:
 
 ### 2026-09-11 (Connor, live session) — Sean's three asks resolved or reparked
 - Host pair: **yes** (Connor's own 9/2 "Dream team" reply confirms it), but Sean isn't on the PCO/Rock host roster for any week yet — see [[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Role-Ask-List]].
-- Question synthesis: folded into [[Trackers/Actions/Connor - Build question-list pruning into the AhaSlides system]] — no longer an open ask to Sean.
+- Question synthesis: folded into [[Archive/Actions/Connor - Build question-list pruning into the AhaSlides system]] — no longer an open ask to Sean.
 - Usher lead: parked, don't chase before 9/27 — see [[Archive/Actions/Connor - Recruit Sunday night usher crew (lean; CJ willing)]].
 - Still open, unchanged: John Slye's 3–5 names, the 7 generic 8/30 asks, Brandon Geddes.
 

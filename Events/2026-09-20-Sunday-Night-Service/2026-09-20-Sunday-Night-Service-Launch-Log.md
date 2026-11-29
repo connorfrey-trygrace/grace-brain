@@ -488,7 +488,7 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 8:49–11:27 AM · John Slye ↔ Connor strategic thread — see the 9/27 restructure + October dates folded into the plan note
 
 **Connor's own notes-to-self (Outlook, 9/20 evening) — captured, not yet actionable**
-- 6:55 PM "One off questions": *"How do we close the loop on those questions??"* — probably unanswered AhaSlides board questions; possibly relevant to [[Trackers/Actions/Connor - Build question-list pruning into the AhaSlides system]]. **Ambiguous, flagged**
+- 6:55 PM "One off questions": *"How do we close the loop on those questions??"* — probably unanswered AhaSlides board questions; possibly relevant to [[Archive/Actions/Connor - Build question-list pruning into the AhaSlides system]]. **Ambiguous, flagged**
 - 8:47 PM "Pens" / body *"People want cookies"* — dictation artifact, logged for completeness
 - 10:04–10:15 PM "Lobby TVs" / "Connect questions on Lobby TVs?" — subject lines only, no body. **Open question, no extractable action**
 - 10:14 PM (from his external address), unsubjected, pastoral: *a woman injured her ankle and lost her grandmother in the last week, after losing her brother the week before; she felt her grandmother's presence at the evening service and really enjoyed the questions.* **No name given — cannot route. Surfaced for Connor.**

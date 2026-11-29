@@ -138,3 +138,8 @@ blocks: []
 ### 2026-11-28 (cloud 5am, email)
 - 11/28 11:05 AM · PCO: Victory Osarumwense confirmed Front Doors (Evening Greeters) 12/13
 [Source: Outlook, PCO acceptance notice, 2026-11-28]
+
+### 2026-11-28 (quick refresh, email)
+- 3:35 PM · PCO: Cameron Waggener declined Hall (Evening Greeters) 12/6
+- 4:40 PM · PCO: Cameron Waggener confirmed Hall 11/29, 12/6, 12/13, 12/20 ("multiple requests") — supersedes the 12/6 decline
+[Source: Outlook, PCO decline + acceptance notices, 2026-11-28]

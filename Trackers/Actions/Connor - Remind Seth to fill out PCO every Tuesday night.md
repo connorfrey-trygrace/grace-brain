@@ -79,7 +79,7 @@ blocks: []
 
 ### 2026-11-12 (text, agent-hub-visit-local)
 - 11/11 7:39 PM · Connor (ME): Wed night hard deadline, Tue buffer; proposed working a week ahead [198382]
-- 11/11 7:57 PM · Seth (THEM): agreed — 11/22 set by EOB Fri 11/13, then Tuesday a week ahead, flags any week he needs Wed [198383] → [[Trackers/Actions/Seth Addison - Get the 11-22 worship set into PCO by Fri 11-13]]
+- 11/11 7:57 PM · Seth (THEM): agreed — 11/22 set by EOB Fri 11/13, then Tuesday a week ahead, flags any week he needs Wed [198383] → [[Archive/Actions/Seth Addison - Get the 11-22 worship set into PCO by Fri 11-13]]
 - Reminder cadence may shift to week-ahead — Connor's call
 [Source: Text, Seth Addison, rowids 198382–198384]
 

@@ -47,7 +47,7 @@ Reactions went from 48 (11 👍 / 37 ❤️) to **91** (36 👍 / 50 ❤️ / 3 
 
 **Marking a question "answered" removes it from the audience-visible Top list.** 19 were marked answered during/after 9/20, and all 19 dropped off. The visible board is 90 − 19 answered − 5 dismissed = **66**.
 
-That is [[Trackers/Actions/Connor - Build question-list pruning into the AhaSlides system]] **partially solving itself** — the pruning mechanism the 9/16 analysis said was needed already exists, it is just called "Mark as answered." It needs a rule for who presses it and when, not a new feature.
+That is [[Archive/Actions/Connor - Build question-list pruning into the AhaSlides system]] **partially solving itself** — the pruning mechanism the 9/16 analysis said was needed already exists, it is just called "Mark as answered." It needs a rule for who presses it and when, not a new feature.
 
 **But it also means the top four rows the audience sees today are all questions no week's text has served yet:**
 
@@ -201,7 +201,7 @@ Ben was 10 of 46 (22%) on 9/16. He is 10 of 90 (11%) now, and launch night sprea
 
 - **🔴 The YoPros question needs an owner this week.** See above. It is the highest-stakes item on the board and it is a governance question wearing a Q&A costume.
 - **🔴 Cluster B (Adam and Eve / Bible literalism, 30 votes) has no path to ever being answered** under the current grid. Decide a disposition, or accept that the #1 visible row is permanent.
-- **🟠 "Mark as answered" is the pruning mechanism** and nobody owns pressing it. 19 got marked on launch night — but by whom, against what rule? If it is Michael Vacca live, that should be in the host brief; if it is Connor after the fact, that should be a Monday step. Worth updating [[Trackers/Actions/Connor - Build question-list pruning into the AhaSlides system]] to reflect that the feature exists and the *rule* is what is missing.
+- **🟠 "Mark as answered" is the pruning mechanism** and nobody owns pressing it. 19 got marked on launch night — but by whom, against what rule? If it is Michael Vacca live, that should be in the host brief; if it is Connor after the fact, that should be a Monday step. Worth updating [[Archive/Actions/Connor - Build question-list pruning into the AhaSlides system]] to reflect that the feature exists and the *rule* is what is missing.
 - **🟠 Service requests have no route.** Roberto Mele volunteered and was deleted. Three more requests are live and unanswered. One line in the host brief plus a place to forward them.
 - **🟢 The in-service ask outperformed both other mechanics** — 27 questions in 76 minutes against 23 (morning QR) and 21 (broadcast text). Worth telling John: the room in front of the code is the best source, so the in-service prompt should stay and the pre-service broadcast is a bonus, not the engine.
 - **🟢 The slide heading was changed to "Submit Your Questions for Next Week!"** — the 9/16 🟡 flag about the week-stamped title is half-fixed. The audience now sees a week-agnostic heading; the **presentation name** is still "Sunday Night Service - Q&A 9/13" and shows in the lookback view. One minute in the editor, still optional.

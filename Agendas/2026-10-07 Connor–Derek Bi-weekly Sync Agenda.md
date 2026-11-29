@@ -7,7 +7,7 @@ attendees:
   - Connor Frey
 format: "Zoom"
 tags: [agenda]
-source: "Outlook calendar — Derek's 'Bi-weekly Sync' invite, confirmed live 2026-10-07 4:00–4:45 PM ET (Wednesday; Connor accepted 10/5); 2026-10-07 actions-index sweep over [[Trackers/Open Actions.base]]; [[Synthesis/Weekly 2026-10-02]]; [[Transcripts/2026-09-25 16.03 Derek Sync — Sunday Night Week 1 Debrief & Chair Plan]]; Outlook email Derek ↔ Connor and Brian Parker → Connor since 9/25; text-sourced notes in [[Trackers/Actions/Connor - Weigh in on Sunday Night holiday schedule (Christmas, 12-27, Super Bowl)]]."
+source: "Outlook calendar — Derek's 'Bi-weekly Sync' invite, confirmed live 2026-10-07 4:00–4:45 PM ET (Wednesday; Connor accepted 10/5); 2026-10-07 actions-index sweep over [[Trackers/Open Actions.base]]; [[Synthesis/Weekly 2026-10-02]]; [[Transcripts/2026-09-25 16.03 Derek Sync — Sunday Night Week 1 Debrief & Chair Plan]]; Outlook email Derek ↔ Connor and Brian Parker → Connor since 9/25; text-sourced notes in [[Archive/Actions/Connor - Weigh in on Sunday Night holiday schedule (Christmas, 12-27, Super Bowl)]]."
 participants:
   - "[[People/Connor Frey]]"
   - "[[People/Derek Adye]]"
@@ -46,7 +46,7 @@ participants:
 - Known: 12/27 is online only. 12/24 likely runs ~3 services between 3 and 6 PM (last year 3, 4:30 and 6). John floated moving 2/14 up for a Super Bowl party after.
 - Derek texted that Christmas Eve will feel different from Sunday night and is fine if Connor isn't in town. Brian Parker has already talked with Sulc.
 - **Ask:** any dates beyond those three that need a call (Christmas Day, New Year's), and is Derek in favor of the 2/14 idea?
-- Ref: [[Trackers/Actions/Connor - Weigh in on Sunday Night holiday schedule (Christmas, 12-27, Super Bowl)]]
+- Ref: [[Archive/Actions/Connor - Weigh in on Sunday Night holiday schedule (Christmas, 12-27, Super Bowl)]]
 
 ---
 
@@ -63,7 +63,7 @@ participants:
 ### 5. One-off questions: how do we close the loop?
 - Connor's self-email (9/20): *"How do we close the loop on those questions??"* Presumably the audience questions that don't get answered from stage on the night. His wording is the only source; it doesn't say how he wants it closed.
 - **Ask:** what does Derek think should happen to questions that don't make the cut: a follow-up email, a Rock/connect-card reply, or nothing?
-- Ref: Outlook, Connor → Connor, "One off questions," 9/20 · [[Trackers/Actions/Connor - Build question-list pruning into the AhaSlides system]]
+- Ref: Outlook, Connor → Connor, "One off questions," 9/20 · [[Archive/Actions/Connor - Build question-list pruning into the AhaSlides system]]
 
 ### 6. New friend from Sunday
 - *(Connor to fill in: who it is and what the ask is. The note is from Connor's own mention; I found no record of this person in the vault, so no details are written here.)*

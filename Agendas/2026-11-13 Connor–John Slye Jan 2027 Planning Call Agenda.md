@@ -10,7 +10,7 @@ tags: [agenda]
 people:
   - "[[People/John Slye]]"
   - "[[People/Connor Frey]]"
-source: "John's agenda text 2026-11-11 9:36 AM [198366]; Connor-side items from [[Trackers/Actions/Connor - Schedule the Jan 2027 planning conversation with John Slye]] and linked action notes; [[Trackers/Attendance]]; [[Events/2026-09-16-Boot-Camp-Fall-Relaunch/2026-09-16-Boot-Camp-Attendance]]"
+source: "John's agenda text 2026-11-11 9:36 AM [198366]; Connor-side items from [[Archive/Actions/Connor - Schedule the Jan 2027 planning conversation with John Slye]] and linked action notes; [[Trackers/Attendance]]; [[Events/2026-09-16-Boot-Camp-Fall-Relaunch/2026-09-16-Boot-Camp-Attendance]]"
 ---
 # Connor–John Slye — Jan 2027 Planning Call
 
@@ -115,7 +115,7 @@ One add-on per Sunday night at most, so no two after-service items share a slot.
 9. **After-Connect gathering, this Sun 11/15 — raise first, it's 2 days out.** Connor proposed it in the host chat 11/12 ("after Connect time"); John hasn't replied [198410].
    - **Confirm:** it's on, the clock time, where, and who's coming.
    - **Topic:** likely the Daniel/Revelation gathering. That's a hypothesis, from Brandon Geddes's post-Sunday-evening comment [198389]; ties to item 3.
-   - Tracked in [[Trackers/Actions/John Slye - Confirm the after-Connect gathering Sun 11-15]].
+   - Tracked in [[Archive/Actions/John Slye - Confirm the after-Connect gathering Sun 11-15]].
 10. **12/13 worship leader.** Seth is out 12/13 (his blockout, texted 10/26). The 12/13 Band slot in PCO is empty. John preaches that night, and the Dec curiosity dinner is proposed for the same night.
     - **Decide:** who leads worship 12/13. A guest leader means Connor builds the worship items in PCO instead of Seth.
 

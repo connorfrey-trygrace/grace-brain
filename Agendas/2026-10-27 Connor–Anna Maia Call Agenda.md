@@ -21,7 +21,7 @@ participants:
 ---
 
 ## Context *(no discussion needed)*
-- **November teaching:** 11/8 Derek, 11/15 Russ Sullivan, 11/22 Anna, in the Do Good series. → [[Trackers/Actions/John Slye - Set cadence and next date for the Sunday-evening dinner]]
+- **November teaching:** 11/8 Derek, 11/15 Russ Sullivan, 11/22 Anna, in the Do Good series. → [[Archive/Actions/John Slye - Set cadence and next date for the Sunday-evening dinner]]
 - **Dinners:** John hosted the first one on 10/18 (12 guests, Connor moderated). John is willing to try monthly, and that week's speaker hosts November's.
 - **Friendsgiving:** Mon 11/23 is Anna's and Callie's event. Kelly has space and catering. Sean Liesegang and Liz Goodiel (plus Connor and Sky) have been passed to Anna as helpers.
 

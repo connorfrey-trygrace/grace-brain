@@ -2,7 +2,7 @@
 title: "AhaSlides question pruning — proposal"
 date: 2026-11-13
 status: not adopted 2026-11-13 (Connor: backlog is keeping pace)
-action: "[[Trackers/Actions/Connor - Build question-list pruning into the AhaSlides system]]"
+action: "[[Archive/Actions/Connor - Build question-list pruning into the AhaSlides system]]"
 tags: [sunday-night-service, qa-mechanic, ahaslides]
 ---
 # AhaSlides question pruning — proposal
