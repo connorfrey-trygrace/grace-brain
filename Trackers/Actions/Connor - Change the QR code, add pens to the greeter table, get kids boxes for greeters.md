@@ -55,3 +55,6 @@ blocks: []
 ### 2026-11-18 (cloud 5am, agent hub — Connor changed)
 - Connor: Done on GRC-39 (11/15 instance) → on-hold until Sun 11/22 (GRC-40); deadline → 11/22
 [Source: Notion Grace Tasks GRC-39]
+
+### 2026-11-29 (Connor, chat → HoverCode)
+- Seatback QR (Auditorium Seatbacks) scan destination: trygrace.org/sundaynightserviceconnectcard → https://bit.ly/QR_SunNight (Content tab only; design untouched). Verified hovqr.to/10b72531 → trygrace.org/sundaynightqr (200). Pens + kids boxes not confirmed
