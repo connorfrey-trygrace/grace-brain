@@ -7,7 +7,7 @@ added: 2026-11-18
 deadline: 2026-11-22
 needs_by: none
 waiting_on: "Brian Parker since 2026-11-18 — committed to set lower lights this week"
-last_mentioned: 2026-11-22
+last_mentioned: 2026-11-29
 source: "Email, \"Sunday Night/Claude Powow\", Brian Parker 2026-11-18 12:27 PM"
 projects:
   - "Sunday Night Launch"
@@ -36,3 +36,7 @@ flagged: ""
 
 ### 2026-11-25 (Connor, chat)
 - Closure candidate dismissed: lower lights still open → status: waiting-on (Brian)
+
+### 2026-11-29 (text, agent-hub-visit-local)
+- 5:01 PM · Connor (ME) → Brian: asked him to arrive early to help with lights; the preset Masaya made last week is gone [199557]. Brian on his way, 20–25 min [199558]
+[Source: Text, chat2465 (Brian Parker), 2026-11-29]
