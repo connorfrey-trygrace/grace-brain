@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-11-27
 deadline: 2026-12-06
 needs_by: 2026-12-02
-last_mentioned: "2026-11-27"
+last_mentioned: "2026-11-30"
 source: "PCO Services, plan 92214547 (Sunday Night, 12/6)"
 projects:
   - "Sunday Night Launch"
@@ -38,3 +38,9 @@ blocks: []
 - Plan 92214547 was empty (0 items, snapshot) → 13 items added via PCO API, verified in order: Opener hdr, Host - Welcome, Advent Reading, Host Transition hdr, Host - Announcements, Question of the Night hdr, Host - Submit + Intro Alexis, Host - QOTN, QOTN Answer: Alexis, Message hdr, Message: Alexis, Auditorium Discussion hdr, Host - Close
 - Announcement slides copied to 12.6.26 names (Country Night, Winter Social, Wreaths)
 [Source: Alexis texts 11/23 rowids 199080–199108; Outlook, "Outline/slides for rehearsal on 11/24. Sermon on 12/6", 2026-11-23]
+
+### 2026-11-30 (weekly SNL service-prep check)
+- Still open in PCO: no worship items (Seth) · Advent Reading item empty, no reader or passage (Brian Parker) · Host - Close has no discussion prompts and no "optional — no pressure to stay" off-ramp line, only the slide reference
+- Ready: QOTN set; CM notes on all 5 Host items; Message scripture Luke 1:26-55, no verify caveat
+- Curiosity Dinner 12/13 is in the Host - Announcements CM notes but has no slide listed
+[Source: PCO 1804248/92214547, 13 items]
