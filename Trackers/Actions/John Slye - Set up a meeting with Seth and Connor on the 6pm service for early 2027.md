@@ -6,7 +6,7 @@ owner: "John Slye"
 added: 2026-11-30
 deadline: none
 needs_by: none
-last_mentioned: 2026-11-29
+last_mentioned: 2026-11-30
 waiting_on: "John Slye since 2026-11-29 — said he'll be in touch with details after his meetings this week and next"
 source: "Text from John Slye (group with Seth Addison), 2026-11-29"
 projects:
@@ -27,3 +27,7 @@ blocks: []
 
 ### 2026-11-29 (text, agent-hub-visit-local)
 - 4:08 PM · John (THEM) → Seth & Connor: wants a meeting/call on the 6pm service, survey top needs, Revelation; will be in touch [199549]. Connor and Seth loved it [199552, 199554]
+
+### 2026-11-30 (text)
+- 10:13 AM · John → Connor: will email the 2027 plan today [199571]; Connor loved it [199572]
+- See [[Trackers/Actions/John Slye - Email Connor the 2027 plan (11-30)]]

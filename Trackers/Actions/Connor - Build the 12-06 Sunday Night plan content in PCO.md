@@ -44,3 +44,8 @@ blocks: []
 - Ready: QOTN set; CM notes on all 5 Host items; Message scripture Luke 1:26-55, no verify caveat
 - Curiosity Dinner 12/13 is in the Host - Announcements CM notes but has no slide listed
 [Source: PCO 1804248/92214547, 13 items]
+
+### 2026-11-30 (quick refresh, email)
+- 11/29 2:14 PM · Brian fwd the 11/29 Advent reader brief (format reference); 12/6 reader still unnamed
+- 8:05 AM · Alexis sent blurb + 14-slide outline for 12/6 to Sermon Outline — diff against Message: Alexis item (built from 11/23)
+[Source: Outlook, "Fw: 11/29 Advent Reading" 2026-11-29; "Blurb & Outline for 12/6" 2026-11-30]

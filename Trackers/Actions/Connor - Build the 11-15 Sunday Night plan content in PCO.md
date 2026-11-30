@@ -81,7 +81,7 @@ blocks: []
 [Source: PCO Services 393784/92436081]
 
 ### 2026-11-13 (text, agent-hub-visit-local)
-- 11/12 9:51 PM · Live Q&A mics: JP has 6 handhelds, 1 for Seth → 5 for Q&A (3+ stage, rest ushers) [198434–198437]; reminder text Sun AM → [[Trackers/Actions/Connor - Text Jean Paul a hand-mic reminder Sunday morning 11-15]]
+- 11/12 9:51 PM · Live Q&A mics: JP has 6 handhelds, 1 for Seth → 5 for Q&A (3+ stage, rest ushers) [198434–198437]; reminder text Sun AM → [[Archive/Actions/Connor - Text Jean Paul a hand-mic reminder Sunday morning 11-15]]
 [Source: Text, Jean Paul, rowids 198434–198439]
 
 ### 2026-11-13 (Connor, chat) — message titled

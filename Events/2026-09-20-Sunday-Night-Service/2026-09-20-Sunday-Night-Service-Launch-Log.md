@@ -693,7 +693,7 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-11-13 · PCO email 'Your early invite: YP Friendsgiving, Mon 11/23' sent to 19 under-35 volunteers (+JP) → [[Events/2026-09-20-Sunday-Night-Service/2026-11-13-Friendsgiving-Invite-Volunteers-Draft]]
 - 2026-11-14 1:48 PM (email) · Renae Mittelmeier: can't attend YP Friendsgiving 11/23 (works); may miss Sunday evening volunteering for several weeks (gig season)
 - 2026-11-14 8:25 PM (email) · PCO: LaurenNichole Wertz declined Hall 11/22 (switch to auditorium), confirmed Auditorium Doors 11/22; confirmed Hall 11/15
-- 2026-11-14 6:00 PM (email) · YP connect card: Kenny Mok → invite sent by text 11/14 10:50 PM → [[Trackers/Actions/Connor - Invite Kenny (YP connect card) to Sunday Night]]
+- 2026-11-14 6:00 PM (email) · YP connect card: Kenny Mok → invite sent by text 11/14 10:50 PM → [[Archive/Actions/Connor - Invite Kenny (YP connect card) to Sunday Night]]
 - 2026-11-15 (Connor, chat) · 11/15 plan: Wreaths Across America announcement + slide pulled to 11/22; Host - Announcements 105 → 90s; verified 17 items
 - 2026-11-15 (Connor, chat) · 11/15 plan: Skylar hosting. New "Host - Do Good Update" (seq 12, 60s, before Message) + Host - Close rewritten, both from Alexis's AM PCO scripts (YouTube upload not yet posted); Close now points at new slide "11.15.26 - Auditorium Discussion Question.png" (Moses story, 5 options) in Sunday Visuals > Sunday Night; cm-fit 6/6 both; POST 201 + PATCH 200; 18 items verified
 - 2026-11-15 (Connor, chat) · 11/15 Host - Do Good Update: last wk GIVE total $177,171 added (Connor); partners line shortened; cm-fit 6/6; PATCH 200; 18 items
@@ -757,3 +757,6 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-11-29 11:50 AM (text) · Simba asked if a host was needed tonight (199518); Connor hosting 11/29 himself (199519); Simba attending, available for last-minute support (199521)
 
 - 2026-11-29 — PCO 11/29 plan: added "Invite a friend this Xmas!" as the last monitor line of Host - Announcements (after the Host Transition header). 6/6 lines per cm-fit; no split. Verified 16 items, nothing else changed.
+- 2026-11-29 4:01 PM → 11/30 8:49 AM (email) · Heather added Sunday evening service hours to Google Business Profile (end 7:30; target 7:20 + linger), at Connor's ask
+- 2026-11-30 8:15 AM (email) · Derek resent the 2026 survey data (GraceSurvey2026.xlsx; analysis only, not for distribution)
+- 2026-11-30 10:13 AM (text) · John Slye will email Connor the 2027 plan today (199571); Connor loved it (199572)

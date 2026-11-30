@@ -1,6 +1,6 @@
 ---
 name: "🗓️ Sunday Night hosts: Enter blockouts through November in PCO"
-status: waiting-on
+status: closure-candidate
 priority: P2
 owner: "Sunday Night hosts (Brandon Geddes, Emily Horneffer, Simba Kanjanda, Will Gralley)"
 added: 2026-09-26
@@ -26,7 +26,7 @@ blocks: []
 - **Priority rationale**: P2. The host schedule can't be built without this, but no date is fixed.
 - **At send time**: PCO's "Last Set Blockouts" column showed Brandon 9/14, Emily 9/11, and nothing ever for Simba or Will.
 - **How replies arrive**: PCO emails Connor each time a host sets blockouts or clicks "I Have No Blockouts," so the email sync will pick them up.
-- **Status**: Waiting on the four hosts.
+- **Status**: Closure candidate — the ask covered dates through 11/29, which has passed; roster work continues in [[Trackers/Actions/Connor - Fill Sunday Night roster gaps and extend plan runway]]. Confirm close or re-scope.
 - **Blocked by**: none · **Blocks**: the Sunday Night host schedule through November
 
 ### 2026-09-26 (Connor, chat) — created
@@ -82,3 +82,6 @@ blocks: []
 ### 2026-11-13 (quick refresh, text)
 - 9:23 PM · Simba replied with host dates: 11/22; Dec tentatively 12/6, 12/13, 12/20 [198495] — logged to [[Trackers/Actions/Connor - Fill Sunday Night roster gaps and extend plan runway]]
 [Source: Text, Simba Kanjanda, rowid 198495]
+
+### 2026-11-30 (quick refresh, sweep, Step 3)
+- Window (through 11/29) passed; 17 days quiet → status: waiting-on → closure-candidate

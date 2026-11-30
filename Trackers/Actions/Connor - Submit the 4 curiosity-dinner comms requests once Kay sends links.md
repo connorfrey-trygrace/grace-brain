@@ -1,13 +1,12 @@
 ---
 name: "📣 Connor: Submit the 4 curiosity-dinner comms requests once Kay sends links"
-status: waiting-on
+status: active
 priority: P1
 owner: "Connor"
 added: 2026-11-13
 deadline: none
 needs_by: 2026-11-29
-last_mentioned: "2026-11-27"
-waiting_on: "Callie Taylor since 2026-11-27 — registration links for 00096–00098 (Jan, Feb, Mar dinners) + menu info"
+last_mentioned: "2026-11-30"
 source: "Rock Event Requests 00095–00098, submitted 2026-11-13"
 projects:
   - "Sunday Night Launch"
@@ -24,11 +23,11 @@ blocks: []
 
 - **Rock requests**:
   - 12/13 = 00095
-  - 1/17 = 00096
-  - 2/28 = 00097
-  - 3/14 = 00098
+  - 1/17 = 00096 — trygrace.org/registration/curiosity-dinner-jan27
+  - 2/28 = 00097 — trygrace.org/registration/curiosity-dinner-feb27
+  - 3/14 = 00098 — trygrace.org/registration/curiosity-dinner-march27
 - **Needs-by rationale**: 12/13 is the first dinner, so it needs promotion about 2 weeks out.
-- **Status**: 12/13 comms request submitted 11/27. Waiting on Callie for 00096–00098 links ("soon after") and menu info. Connor is submitting the comms requests himself. Menu settled: fewer unique items, recognizable by sight. No chase set: the request went through the normal intake.
+- **Status**: Active — 12/13 request submitted 11/27; Callie sent the 00096–00098 links 11/30, so the 3 remaining ClickUp requests are ready to submit. 12/13 menu: Noodles & Co pasta + garden salad. Connor is submitting the comms requests himself. Menu settled: fewer unique items, recognizable by sight. No chase set: the request went through the normal intake.
 
 ### 2026-11-13 — created
 - Bible-teaching comms request submitted the same day (no registration needed)
@@ -76,3 +75,8 @@ blocks: []
 - Location left as "Grace" per draft; Additional Details trimmed to the D1-relevant sentence
 - Connor submitted the 12/13 (00095) ClickUp comms request → 1 of 4 done; 1/17, 2/28, 3/14 wait on Callie's links
 
+### 2026-11-30 (quick refresh, email)
+- 10:34 AM · Callie sent all 4 registration links + 12/13 menu (Noodles & Co pasta + salad); asks about a fixed monthly menu
+- 12/13 link now given as curiosity-dinner-dec26 (11/27 email had dec-26)
+- → status: waiting-on → active (links in)
+[Source: Outlook, "Re: Curiosity dinners - simpler menu", 2026-11-30]
