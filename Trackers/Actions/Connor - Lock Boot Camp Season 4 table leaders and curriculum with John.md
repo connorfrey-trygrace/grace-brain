@@ -6,14 +6,15 @@ owner: "Connor"
 added: 2026-11-26
 deadline: none
 needs_by: 2026-12-16
-last_mentioned: "2026-11-27"
+last_mentioned: "2026-11-30"
 source: "Agent Mail MSG-80 from Personal Claude (Connor's 11/25 ask); plan in [[Events/2027-01-20-Boot-Camp-Season-4/2027-01-20-Boot-Camp-Season-4]]"
 projects:
   - "Boot Camp Season 4"
 people:
   - "[[People/Connor Frey]]"
   - "[[People/John Slye]]"
-waiting_on: "John Slye since 2026-11-27 — reply to open-items email (leader invite + survey; offered to draft)"
+waiting_on: "John Slye since 2026-11-30 — telling Callie about the 1/6 room, then emailing Boot Camp leaders"
+meeting: 2027-01-06 19:00
 blocked_by: []
 blocks: []
 ---
@@ -36,3 +37,7 @@ blocks: []
 - Connor: topic is definitely Daniel + Revelation → curriculum checked off; blocked_by pulse survey cleared (survey no longer gates the book)
 - John draft rewritten: Boot Camp section lists invite S3 table leaders to 1/6 roundup (Wed 7 PM), survey before 1/6 (lead a table again? / change? / keep?), 8-week grid; asks if John wants Connor to draft invite + survey for John to send. Assumes same leaders as S3 (Connor). Not sent
 - Sent 11/27 by Connor (Outlook, "Sunday Night + Boot Camp - a few open items")
+
+### 2026-11-30 (email, cloud 5am)
+- 2:11 PM · John replies: lock Wed 1/6 7 PM leaders' dinner; will ask Callie for the room, then email leaders
+- → meeting: 2027-01-06 19:00 (proposed, room pending Callie)

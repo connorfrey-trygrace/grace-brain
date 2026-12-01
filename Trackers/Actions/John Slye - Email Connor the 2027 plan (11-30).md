@@ -1,6 +1,7 @@
 ---
 name: "📧 John Slye: Email Connor the 2027 plan"
-status: waiting-on
+status: completed
+resolved: 2026-11-30
 priority: P1
 owner: "John Slye"
 added: 2026-11-30
@@ -22,7 +23,7 @@ blocks: []
 - [ ] John emails Connor the 2027 plan.
 
 - **Source**: Text from John Slye, 2026-11-30 10:13 AM (chat2), replying to Connor's 11/29 service recap.
-- **Status**: Waiting on John — committed to send it today. No chase: John committed to report back.
+- **Status**: **Completed 2026-11-30** — John emailed "2027 First Quarter Game Plan" (Revelation series, 1/3–3/21, 6 PM service plan) to staff incl. Connor at 2:00 PM ET.
 - **Related**: [[Trackers/Actions/John Slye - Set up a meeting with Seth and Connor on the 6pm service for early 2027]]
 
 ### 2026-11-30 (text)
@@ -30,3 +31,7 @@ blocks: []
 
 ### 2026-11-30 (quick refresh, sweep, Step 3.5)
 - → priority: P2 → P1 (deadline today)
+
+### 2026-11-30 (email, cloud 5am)
+- 2:00 PM · John emails "2027 First Quarter Game Plan" to staff incl. Connor
+- → status: waiting-on → completed

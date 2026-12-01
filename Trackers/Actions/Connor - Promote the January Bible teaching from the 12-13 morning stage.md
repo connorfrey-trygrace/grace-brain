@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-13
 deadline: 2026-12-13
 needs_by: none
-last_mentioned: "2026-11-27"
+last_mentioned: "2026-11-30"
 source: "[[Transcripts/2026-11-13 15.40 Connor–John Slye Call — Jan–Mar 2027 Sunday Night Calendar]]"
 projects:
   - "Sunday Night Launch"
@@ -47,3 +47,7 @@ blocks: []
 ### 2026-11-27 (Connor, chat)
 - John's script not needed (Connor) → unblocked; Connor promotes from the 12/13 AM stage without it
 - Sent 11/27 by Connor (Outlook, "Sunday Night + Boot Camp - a few open items")
+
+### 2026-11-30 (email, cloud 5am)
+- 2:00 PM · John's staff email: Connor announces Bible Labs + Curiosity Dinners during 12/13 message; Hallelujah chorus teaser (Steve, Connor, JP)
+- 2:11 PM · John adds JP plays Hallelujah chorus mid-message
