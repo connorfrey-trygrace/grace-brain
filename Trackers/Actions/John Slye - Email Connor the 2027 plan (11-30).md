@@ -35,3 +35,7 @@ blocks: []
 ### 2026-11-30 (email, cloud 5am)
 - 2:00 PM · John emails "2027 First Quarter Game Plan" to staff incl. Connor
 - → status: waiting-on → completed
+
+### 2026-11-30 (text, late-synced)
+- 1:56 PM · John (group w/ Steve, Seth): email names each of you; check with him before finalizing series-strategic songs [199593]
+- 1:59 PM · John to JP: asks thoughts on Handel's Messiah 12/13 [199592]; JP: play from GFX, pre-copyright [199594]
