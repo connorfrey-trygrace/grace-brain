@@ -436,3 +436,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-01 04:26 ET | ROWID 199576→199577 | 0 msgs in scope (1 excluded) | no tracker changes | 0 unresolved | Grace Calendar +1 created, heartbeat set | elapsed <1m
 
 - 2026-12-01 12:09 ET | ROWID 199577→199609 | 29 msgs in scope (late-synced 11/30 rows; 4 Grace, rest personal) | 1 note appended (John Slye 2027 plan) | 0 unresolved | 0 closure candidates | Step 2b skipped (not first run today) | elapsed ~3m
+
+- 2026-12-01 13:37 ET | ROWID 199610–199631 · 22 msgs · JP 12/6 audio → closure candidate; new Connor note (Thu 12/3 PCO changes to JP); Seth band-setup sub-step on 12/6 build · 1 unresolved (+1 640-644-3975, loan spam) · elapsed 1m

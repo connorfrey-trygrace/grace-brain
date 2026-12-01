@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-11-27
 deadline: 2026-12-06
 needs_by: 2026-12-02
-last_mentioned: "2026-11-30"
+last_mentioned: "2026-12-01"
 source: "PCO Services, plan 92214547 (Sunday Night, 12/6)"
 projects:
   - "Sunday Night Launch"
@@ -24,9 +24,10 @@ blocks: []
   - [x] QOTN — boundaries question, Alexis answers + Boundaries book plug
   - [x] Message: Alexis (Mary's Song, Luke 1:26-55) — slides from her 11/23 outline email to Sermon Outline
   - [ ] Seth's worship section (Seth adds it; goes between Advent Reading and Host Transition)
+    - [ ] Seth → JP: 12/6 band setup by Thu 12/3 (keep simple so sub Joel doesn't repatch)
   - [ ] Advent reader (Brian Parker owns, as on 11/29)
-  - [ ] 12.6.26 peer discussion slide — needs that week's guide
-  - [ ] Signpost PNGs referenced in Host - Welcome
+  - [x] 12.6.26 peer discussion slide — drafted 12/1 from Alexis's outline (no guide)
+  - [x] Signpost PNGs referenced in Host - Welcome (built 12/1, QOTN after Message)
 
 - **Status**: Active — host/QOTN/message items in; waiting on Seth's set, Brian's Advent reader, the discussion guide.
 - **Priority rationale**: Vacca renders slides from PCO Thursday AM.
@@ -49,3 +50,14 @@ blocks: []
 - 11/29 2:14 PM · Brian fwd the 11/29 Advent reader brief (format reference); 12/6 reader still unnamed
 - 8:05 AM · Alexis sent blurb + 14-slide outline for 12/6 to Sermon Outline — diff against Message: Alexis item (built from 11/23)
 [Source: Outlook, "Fw: 11/29 Advent Reading" 2026-11-29; "Blurb & Outline for 12/6" 2026-11-30]
+
+### 2026-12-01 (quick refresh, text)
+- 11:38 AM · JP briefs audio sub Joel Thu 12/3 off PCO; anything different from PCO after that goes to JP. Asked Seth for band setup by then → [[Trackers/Actions/Connor - Tell JP about any 12-06 Sunday Night changes from PCO by Thu 12-3]]
+[Source: iMessage, Jean Paul Tauler, 2026-12-01, rowid 199621]
+
+### 2026-12-01 (Connor, chat)
+- Order changed per Connor: QOTN block now after Message, before Auditorium Discussion (item_reorder 204; 13 items, titles unchanged). Host - Welcome: program line → "msg, QOTN" and signpost list renumbered (3 Message, 4 QOTN)
+- Signposts 0–5 built → Sunday Visuals/Sunday Night (12.6.26 - Signpost N - …)
+- 12.6.26 - Peer Discussion Questions.png drafted from Alexis's 11/30 outline → Sunday Visuals; prompts: unexpected turn that ended better / first person you'd call with big news / song that shifts your mood this time of year
+- Open: Host - Submit + Intro Alexis still says "Welcome Alexis Hendrickson!" — now comes after her message, and nothing introduces her before it
+[Source: PCO 1804248/92214547; Events/…/Discussion-Slides/2026-12-06-Advent-Wk2.json]

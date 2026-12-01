@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-11-04
 deadline: 2026-12-01
 needs_by: none
-last_mentioned: "2026-11-30"
+last_mentioned: "2026-12-01"
 source: "Outlook, \"QR Code Request Each Tuesday\", Derek Adye, 2026-11-04"
 projects:
   - "Sunday Night Launch"
@@ -81,3 +81,6 @@ blocks: []
 ### 2026-11-30 (weekly SNL service-prep check)
 - No 12/6 landing-page send to Heather/Amanda in Sent Items since 11/25 (only "Google Maps Business Hours" to Heather). Content change implied: Boundaries book link (committed to Alexis 11/23); Country Night is that night (12/6); Curiosity Dinner 12/13 sign-up now in 12/6 announcements. Due Tue 12/1 (deadline already 12/1)
 [Source: Outlook Sent Items 2026-11-25 → 11-30; PCO 1804248/92214547]
+
+### 2026-12-01 (Connor, chat → Outlook)
+- 12/6 request drafted in Outlook Drafts ("Sunday Night QR landing page - 12/6", to Heather): Inspira first, Curiosity Dinner 12/13 (curiosity-dinner-dec26), Winter Social 12/18, Boundaries book link. Not sent — Connor sends

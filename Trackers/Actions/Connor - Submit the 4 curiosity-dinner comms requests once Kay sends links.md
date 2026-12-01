@@ -1,12 +1,13 @@
 ---
 name: "📣 Connor: Submit the 4 curiosity-dinner comms requests once Kay sends links"
-status: active
+status: completed
+resolved: 2026-12-01
 priority: P1
 owner: "Connor"
 added: 2026-11-13
 deadline: none
 needs_by: 2026-11-29
-last_mentioned: "2026-11-30"
+last_mentioned: "2026-12-01"
 source: "Rock Event Requests 00095–00098, submitted 2026-11-13"
 projects:
   - "Sunday Night Launch"
@@ -19,7 +20,7 @@ blocks: []
 ---
 # 📣 Connor: Submit the 4 curiosity-dinner comms requests once Kay sends links
 
-- [x] 12/13 (00095) submitted 11/27. - [ ] As Callie (not Kay) returns each remaining link, submit that dinner's ClickUp Comms request with the link in Registration. Values are in [[Events/2026-09-20-Sunday-Night-Service/2026-11-13-Dec-Mar-Comms-Requests-Draft]]; Connor cleared them 11/13.
+- [x] 12/13 (00095) submitted 11/27. - [x] As Callie (not Kay) returns each remaining link, submit that dinner's ClickUp Comms request with the link in Registration. Values are in [[Events/2026-09-20-Sunday-Night-Service/2026-11-13-Dec-Mar-Comms-Requests-Draft]]; Connor cleared them 11/13.
 
 - **Rock requests**:
   - 12/13 = 00095
@@ -27,7 +28,7 @@ blocks: []
   - 2/28 = 00097 — trygrace.org/registration/curiosity-dinner-feb27
   - 3/14 = 00098 — trygrace.org/registration/curiosity-dinner-march27
 - **Needs-by rationale**: 12/13 is the first dinner, so it needs promotion about 2 weeks out.
-- **Status**: Active — 12/13 request submitted 11/27; Callie sent the 00096–00098 links 11/30, so the 3 remaining ClickUp requests are ready to submit. 12/13 menu: Noodles & Co pasta + garden salad. Connor is submitting the comms requests himself. Menu settled: fewer unique items, recognizable by sight. No chase set: the request went through the normal intake.
+- **Status**: Completed 2026-12-01 — all 4 ClickUp comms requests submitted (12/13 on 11/27; 1/17, 2/28, 3/14 on 12/1), each confirmed "Your submission has been received."
 
 ### 2026-11-13 — created
 - Bible-teaching comms request submitted the same day (no registration needed)
@@ -80,3 +81,6 @@ blocks: []
 - 12/13 link now given as curiosity-dinner-dec26 (11/27 email had dec-26)
 - → status: waiting-on → active (links in)
 [Source: Outlook, "Re: Curiosity dinners - simpler menu", 2026-11-30]
+
+### 2026-12-01 (Connor, chat)
+- 1/17, 2/28, 3/14 ClickUp comms requests submitted on Connor's clearance; each confirmed "Your submission has been received." → completed

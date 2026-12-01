@@ -1,13 +1,12 @@
 ---
 name: "🤝 Connor: Ask Alexis Hendrickson to encourage young-professional small groups out of the Sunday night service"
-status: on-hold
-priority: P3
+status: active
+priority: P2
 owner: "Connor"
 added: 2026-08-12
-on_hold_since: "2026-08-12 — parked deliberately by Connor for December. Date-locked: re-activate 2026-12-01. The ask is only credible once the first 8-week experiment run (9/20 → 11/8) has produced a real Sunday-night crowd and real data on who is actually connecting."
 deadline: "2026-12-31"
 needs_by: 2026-12-15
-last_mentioned: "2026-11-13"
+last_mentioned: "2026-12-01"
 source: "Connor, 2026-08-12 (direct request while finalizing the Connect-portion 8-week plan)"
 projects:
   - "Sunday Night Launch"
@@ -21,7 +20,7 @@ people:
 
 - **Priority rationale**: no one is blocked, nothing downstream depends on it, and it is deliberately future-dated. Importance is real but the timing is the whole point.
 - **Status history**: **Owner**: Connor
-- **Status**: **On Hold, date-locked to December 2026.** Parked at creation, at Connor's instruction, not because it stalled.
+- **Status**: Active — date-locked hold released 2026-12-01 as planned; ask Alexis before needs_by 12/15.
 - **Re-activate**: 2026-12-01.
 
 ## Why December and not now
@@ -80,3 +79,6 @@ Worth having ready when the conversation happens:
 - Connor wants Alexis on Sunday evening to advertise the next group season; she's expecting a baby early 2027 — stay flexible
 - On-hold date lock unchanged (2026-12-01)
 [Source: [[Transcripts/2026-11-13 15.40 Connor–John Slye Call — Jan–Mar 2027 Sunday Night Calendar]]]
+
+### 2026-12-01 (quick refresh follow-up, Step 3.5)
+- Date-locked re-activation reached (12/1) → on-hold → active; P3 → P2 (needs_by 12/15 within 21 days). The index's ON-HOLD RELEASE list missed it (date sits in on_hold_since prose)

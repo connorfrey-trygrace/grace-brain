@@ -1,12 +1,13 @@
 ---
 name: "🙋 Connor: Let Kieran Sequin sign up for shifts under Mikka's PCO account"
-status: active
+status: on-hold
+on_hold_since: "2026-12-01 — trigger: Mikka Mendoza responds (Connor's call, 12/1)"
 priority: P1
 owner: "Connor"
 added: 2026-11-30
 deadline: 2026-12-04
 needs_by: none
-last_mentioned: 2026-11-29
+last_mentioned: 2026-12-01
 source: "Text from Mikka Mendoza, 2026-11-29"
 projects:
   - "Sunday Night Launch"
@@ -31,3 +32,6 @@ blocks: []
 
 ### 2026-11-30 (quick refresh, sweep, Step 3.5)
 - → priority: P3 → P1 (4 days to deadline 12/4)
+
+### 2026-12-01 (Connor, chat)
+- On hold pending Mikka's response → status: active → on-hold

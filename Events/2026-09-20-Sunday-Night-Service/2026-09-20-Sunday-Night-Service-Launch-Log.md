@@ -705,7 +705,7 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-11-15 7:40 PM · Post-service huddle held (John + Simba by phone) → [[Transcripts/2026-11-15 20.17 Sunday Night Huddle — Revelation Series Plan & Host Availability]]
 - 2026-11-16 8:31 AM (email) · Alexis Hendrickson OK'd 1/20 Boot Camp S4 start; created Rock group "Bible Bootcamp - Winter 2027"
 - 2026-11-16 11:15 AM (email) · Derek: hold off on Sean Liesegang + Liz Goodiel as host candidates for now (re: Connor's 11/13 ask); handle with care ["Re: Hosts as leaders"]
-- 2026-11-16 8:13 PM · YP connect card: Absala Abera → [[Trackers/Actions/Connor - Invite Absala Abera (YP connect card) to Sunday Night]]
+- 2026-11-16 8:13 PM · YP connect card: Absala Abera → [[Archive/Actions/Connor - Invite Absala Abera (YP connect card) to Sunday Night]]
 - 2026-11-16 8:56 PM (email) · Invitation to Sunday Night sent to Absala Abera
 - 2026-11-16 10:35 PM (email) · Callie: curiosity-dinner menu stays limited; registration links + menu info to Connor by end of week → [[Trackers/Actions/Connor - Submit the 4 curiosity-dinner comms requests once Kay sends links]]
 - 2026-11-17 9:22 AM (email) · Absala Abera replied to Connor's invite: requested WhatsApp group, will attend Sunday evenings starting 11/22 (Connor reacted 9:23 AM)
@@ -760,3 +760,5 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-11-29 4:01 PM → 11/30 8:49 AM (email) · Heather added Sunday evening service hours to Google Business Profile (end 7:30; target 7:20 + linger), at Connor's ask
 - 2026-11-30 8:15 AM (email) · Derek resent the 2026 survey data (GraceSurvey2026.xlsx; analysis only, not for distribution)
 - 2026-11-30 10:13 AM (text) · John Slye will email Connor the 2027 plan today (199571); Connor loved it (199572)
+
+- 2026-12-01 · PCO 92214547 (12/6): QOTN block moved after Message (reorder verified, 13 items); Host - Welcome program line + signpost order updated. Signposts + peer discussion slide shipped to Sunday Visuals. PCO 93289804 (12/20): JP Audio + Seth Acoustic Guitar added, emails unsent.

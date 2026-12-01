@@ -2,7 +2,7 @@
 title: Dec–Mar Sunday Night extras — comms request drafts
 date: 2026-11-13
 event: Sunday Night Service
-status: partially submitted — Bible teachings Comms + 4 dinner Rock requests in; 4 dinner Comms wait on Kay's links
+status: submitted — Bible teachings Comms, 4 dinner Rock requests and 4 dinner Comms requests all in
 submitted_date: 2026-11-13
 sources: "[[Transcripts/2026-11-13 15.40 Connor–John Slye Call — Jan–Mar 2027 Sunday Night Calendar]]; 10/18 dinner precedent [[Events/2026-09-20-Sunday-Night-Service/2026-10-18-Dinner-for-12-YP-Rock-Message-Draft]] ($5, 12 seats); [[Workflows/rock-event-request]]"
 ---
@@ -61,3 +61,4 @@ Per [[Workflows/rock-event-request]]: dinners need registration → **Rock first
   - D4 3/14 = **00098**
 - The live Rock form has gained fields this file didn't have. I filled them from the 10/18 dinner: Ministry = Young Professionals; Room = Flex Room; resources = Tables, Chairs, Special cleaning due to food service. The form has no Account field any more. Special Instructions say food goes through Callie, as on 10/18.
 - **Still to do**: 4 dinner Comms requests, once Kay returns the live registration links → [[Trackers/Actions/Connor - Submit the 4 curiosity-dinner comms requests once Kay sends links]]
+- 2026-12-01: D2 (1/17), D3 (2/28), D4 (3/14) Comms requests submitted on Connor's clearance ("Send those please"), each with Callie's 11/30 link in Registration and End Time 9:30 PM on the dinner date. Each confirmed: "Your submission has been received." D1 (12/13) went in 11/27. Additional Details for D2–D4: "Falls during John Slye's Daniel/Revelation series (1/3 to Palm Sunday)."

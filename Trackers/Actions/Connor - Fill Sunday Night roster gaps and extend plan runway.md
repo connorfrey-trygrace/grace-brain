@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-09
 deadline: 2026-12-06
 needs_by: 2026-12-02
-last_mentioned: "2026-11-30"
+last_mentioned: "2026-12-01"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
 projects:
   - "Sunday Night Launch"
@@ -153,3 +153,8 @@ blocks: []
 - Unconfirmed: Simba (Host 12/6, 12/13, 12/20), Brandon (Host 12/6, 12/13), Vacca (Slides 12/6, 12/13). Declined 12/6: Mikka Mendoza (Aud Doors), Cameron Waggener (Hall — still declined in PCO despite 11/28 multi-accept; Hall covered by Shannon)
 - → deadline: 2026-11-29 → 2026-12-06 · → needs_by: 2026-11-25 → 2026-12-02
 [Source: PCO Services 1804248, plans 92214547, 92214548, 93289804]
+
+### 2026-12-01 (Connor, chat)
+- 12/20 (93289804): JeanPaul Tauler → Audio, Seth Addison → Acoustic Guitar, added via API as Unconfirmed; PCO shows 1 unsent email each (schedule requests not yet sent)
+[Source: PCO 1804248/93289804]
+- 2:20 PM · PCO schedule emails sent to JP (Audio) and Seth (Acoustic Guitar) for 12/20 on Connor's go-ahead ("Message Sent! to 1 person" ×2)

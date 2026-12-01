@@ -1,12 +1,12 @@
 ---
 name: "🎚️ Jean Paul: Line up an audio replacement for Dec 6 (Sabaton tickets)"
-status: waiting-on
+status: closure-candidate
 priority: P1
 owner: "Jean Paul"
 added: 2026-09-15
 deadline: 2026-12-06
 needs_by: 2026-12-06
-last_mentioned: "2026-11-26"
+last_mentioned: "2026-12-01"
 source: "Text, Jean Paul Tauler → Connor, 2026-09-15 6:31 PM ET"
 projects:
   - "Sunday Night Launch"
@@ -42,3 +42,9 @@ waiting_on: "Jean Paul Tauler since 2026-10-13 — Dec 6 audio replacement"
 
 ### 2026-11-29 (cloud 5am, Step 3.5)
 - P2 -> P1: 7 days to needs_by 12/6; PCO still showed no audio volunteer on 11/26
+
+### 2026-12-01 (quick refresh, text)
+- 11:38 AM · JP (group w/ Connor, Seth, Alexis): volunteer Joel runs audio 12/6; JP briefs him Thu 12/3 → closure candidate. Verify: Joel in the Audio slot on PCO plan 92214547 (empty 11/26; surname not in text)
+[Source: iMessage, Jean Paul Tauler, 2026-12-01, rowid 199621]
+- PCO 92214547 checked 12/1 1:50 PM: no Audio / Audio 2 position scheduled (13 people, no Joel) → not closed; stays closure candidate until Joel is on the plan or Connor confirms
+[Source: PCO Services 1804248/92214547 plan_people, 2026-12-01]

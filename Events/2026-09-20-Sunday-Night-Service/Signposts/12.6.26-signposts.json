@@ -1,0 +1,11 @@
+{
+  "_source": "2026-12-06. Segment order per Connor 12/1: QOTN after the message, before Auditorium Discussion. PCO 92214547 reordered to match: Worship -> Announcements -> Message (Alexis, Mary's Song) -> Question of the Night (Alexis answers) -> Auditorium Discussion. Filenames match the Host - Welcome LED list.",
+  "date": "12.6.26",
+  "segments": [
+    ["Worship"],
+    ["Announcements"],
+    ["Message"],
+    ["Question", "of the Night"],
+    ["Auditorium", "Discussion"]
+  ]
+}
