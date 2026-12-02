@@ -1,6 +1,6 @@
 ---
 name: "🙋 Connor: Remind John Slye about his young-greeters vision for January"
-status: active
+status: closure-candidate
 priority: P2
 owner: "Connor Frey"
 added: 2026-12-01
@@ -24,3 +24,8 @@ blocks: []
 - **Source**: John Slye (THEM), 1:1 text, 2026-12-01 1:59 PM [199646] and 3:13 PM [199653].
 - **Related**: [[Trackers/Actions/John Slye - Set up a meeting with Seth and Connor on the 6pm service for early 2027]] (natural agenda item)
 [Source: iMessage, John Slye, 2026-12-01, rowids 199646, 199653]
+
+### 2026-12-01 (text, agent-hub-visit-local)
+- 7:55 PM · Connor (ME) texted John: would like Felipe at more evening services [199661]; call set for Mon 12/7 → [[Trackers/Actions/Connor - Talk with John Slye Monday about Felipe and Ben Darius street interviews]]
+- → status: active → closure-candidate. Verify: did 199661 cover the reminder (young greeters for set Revelation Sundays), or does it still need saying Monday?
+[Source: iMessage, John Slye, 2026-12-01, rowid 199661]

@@ -42,3 +42,9 @@ blocks: []
 
 ### 2026-12-01 (Connor, chat)
 - Mikka's reply counts as the trigger → status: on-hold → active
+
+### 2026-12-01 (text, agent-hub-visit-local)
+- 6:38 PM · Connor (ME) texted Kieran directly: how did serving go, greeter vs usher, feedback [199656]
+- 11:18 PM · Kieran (THEM): Derek connected him with Brian; interested in helping with evening security when available [199683]; 11:50 PM · Connor (ME): "perfect" [199684]
+- PCO-account question not addressed — status unchanged
+[Source: iMessage, Kieran Sequin (863-956-6801), 2026-12-01]

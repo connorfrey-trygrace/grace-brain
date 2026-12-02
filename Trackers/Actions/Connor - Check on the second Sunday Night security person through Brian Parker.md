@@ -7,7 +7,7 @@ owner: "Connor"
 added: 2026-10-21
 deadline: none
 needs_by: none
-last_mentioned: "2026-11-05"
+last_mentioned: "2026-12-01"
 source: "[[Transcripts/2026-10-07 17.09 Connor–Derek Weekly Sync — 160 Attendance, Host Pool & Survey Sundays]]"
 projects:
   - "Sunday Night Launch"
@@ -56,3 +56,7 @@ blocks: []
 
 ### 2026-11-05 (Connor, chat)
 - Connor: Brian Parker owns this; no ping. Brian said 10/26 he would check with Sulc — he's keeping his word, not overdue. 11/3 bounce-to-active and 11/4 flag were wrong → parked on-hold (Brian's report-back is the trigger), unflagged, no chase_by
+
+### 2026-12-01 (text, agent-hub-visit-local)
+- 11:18 PM · Kieran Sequin (THEM): Derek connected him with Brian; interested in evening security when available [199683]. Which Brian not stated. Possible second security person — not Brian Parker's report-back, so status left on-hold for Connor
+[Source: iMessage, Kieran Sequin, 2026-12-01, rowid 199683]
