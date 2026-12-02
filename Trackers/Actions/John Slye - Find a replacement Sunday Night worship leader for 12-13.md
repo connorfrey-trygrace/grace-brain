@@ -1,7 +1,7 @@
 ---
 name: "🎸 John Slye: Find a replacement Sunday Night worship leader for 12/13"
 status: waiting-on
-priority: P2
+priority: P1
 owner: "John Slye"
 added: 2026-11-13
 deadline: none
@@ -36,3 +36,6 @@ blocks: []
 
 ### 2026-11-30 (email, cloud 5am)
 - 2:11 PM · John: "Securing a 12/13 music leader"; no name yet
+
+### 2026-12-02 (cloud 5am, sweep, Step 3.5)
+- → priority: P2 → P1 (7 days to needs_by 12/9)

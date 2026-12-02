@@ -6,7 +6,8 @@ owner: "John Slye"
 added: 2026-11-30
 deadline: none
 needs_by: none
-last_mentioned: "2026-12-01"
+last_mentioned: "2026-12-02"
+meeting: "2026-12-02 15:30"
 waiting_on: "John Slye since 2026-11-29 — said he'll be in touch with details after his meetings this week and next"
 source: "Text from John Slye (group with Seth Addison), 2026-11-29"
 projects:
@@ -35,3 +36,9 @@ blocks: []
 ### 2026-12-01 (quick refresh, email)
 - 1:46 PM · Connor fwd John's 11/30 "2027 First Quarter Game Plan" to Seth (no comment)
 [Source: Outlook Sent Items, "Fw: 2027 First Quarter Game Plan", 2026-12-01]
+
+### 2026-12-02 (email)
+- 12/1 5:57 PM · John replied to 'Sunday Night + Boot Camp' thread: wants a meeting to discuss Q1 ideas
+- 12/1 7:30 PM · Connor proposed Wed 12/2 ~3:30 PM; no confirmation yet
+- → meeting: set 2026-12-02 15:30 (proposed)
+[Source: Email, 'Re: Sunday Night + Boot Camp - a few open items', 2026-12-01]
