@@ -6,7 +6,7 @@ owner: "John Slye"
 added: 2026-11-04
 deadline: none
 needs_by: none
-last_mentioned: "2026-11-30"
+last_mentioned: "2026-12-01"
 source: "Text from John Slye, 2026-11-04"
 projects:
   - "Boot Camp Fall Relaunch"
@@ -51,3 +51,7 @@ blocks: []
 
 ### 2026-11-30 (email, cloud 5am)
 - 2:11 PM · John: Connor's S4 survey questions look great; will email Boot Camp leaders once Callie clears 1/6 room
+
+### 2026-12-01 (quick refresh, email)
+- 1:48 PM · Connor → John: John handles leader email (and survey) himself; Connor not drafting it
+[Source: Outlook Sent Items, "Re: Sunday Night + Boot Camp - a few open items", 2026-12-01]

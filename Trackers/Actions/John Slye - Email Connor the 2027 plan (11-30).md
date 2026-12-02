@@ -39,3 +39,7 @@ blocks: []
 ### 2026-11-30 (text, late-synced)
 - 1:56 PM · John (group w/ Steve, Seth): email names each of you; check with him before finalizing series-strategic songs [199593]
 - 1:59 PM · John to JP: asks thoughts on Handel's Messiah 12/13 [199592]; JP: play from GFX, pre-copyright [199594]
+
+### 2026-12-01 (quick refresh, text)
+- 1:04 PM · Seth (THEM): hadn't received John's "2027 First Quarter Game Plan" email [199640]; 1:46 PM · Connor (ME): "Just fwded" [199643]
+[Source: iMessage, group w/ John, Steve, Seth, 2026-12-01]

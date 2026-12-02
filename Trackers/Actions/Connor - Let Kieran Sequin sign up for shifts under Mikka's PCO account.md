@@ -1,13 +1,12 @@
 ---
 name: "🙋 Connor: Let Kieran Sequin sign up for shifts under Mikka's PCO account"
-status: on-hold
-on_hold_since: "2026-12-01 — trigger: Mikka Mendoza responds (Connor's call, 12/1)"
+status: active
 priority: P1
 owner: "Connor"
 added: 2026-11-30
 deadline: 2026-12-04
 needs_by: none
-last_mentioned: 2026-12-01
+last_mentioned: "2026-12-01"
 source: "Text from Mikka Mendoza, 2026-11-29"
 projects:
   - "Sunday Night Launch"
@@ -20,6 +19,7 @@ blocks: []
 
 - [ ] Figure out how Kieran Sequin (tied to Mikka Mendoza's volunteer account) can be signed up for Sunday Night shifts.
 
+- **Status**: Active — Mikka replied 12/1 (sent Kieran's number); Connor re-activated it. Kieran now has his own number to reach him directly.
 - **Source**: Text from Mikka Mendoza, 2026-11-29 (chat2660).
 - **Deadline rationale**: Connor committed to "later this week" [199537] → Fri 12/4.
 - **Priority rationale**: P1 by escalation window (deadline Fri 12/4); Kieran can serve meanwhile without being scheduled [199537].
@@ -35,3 +35,10 @@ blocks: []
 
 ### 2026-12-01 (Connor, chat)
 - On hold pending Mikka's response → status: active → on-hold
+
+### 2026-12-01 (quick refresh, text)
+- 1:44 PM · Connor (ME) asked Mikka for Kieran's number to hear how serving / Sunday night went [199641]; 2:36 PM · Mikka (THEM) sent it [199652]. Not an answer on the PCO-account question — status left on-hold for Connor
+[Source: iMessage, Mikka Mendoza, 2026-12-01]
+
+### 2026-12-01 (Connor, chat)
+- Mikka's reply counts as the trigger → status: on-hold → active

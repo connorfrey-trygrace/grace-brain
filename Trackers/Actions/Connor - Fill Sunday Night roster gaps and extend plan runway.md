@@ -158,3 +158,7 @@ blocks: []
 - 12/20 (93289804): JeanPaul Tauler → Audio, Seth Addison → Acoustic Guitar, added via API as Unconfirmed; PCO shows 1 unsent email each (schedule requests not yet sent)
 [Source: PCO 1804248/93289804]
 - 2:20 PM · PCO schedule emails sent to JP (Audio) and Seth (Acoustic Guitar) for 12/20 on Connor's go-ahead ("Message Sent! to 1 person" ×2)
+
+### 2026-12-01 (quick refresh, email)
+- 5:03 PM · JP confirmed Audio 12/20 (PCO); Seth (Acoustic Guitar 12/20) still unconfirmed
+[Source: Outlook Inbox, PCO "JeanPaul Tauler has confirmed times for the December 20, 2026 plan", 2026-12-01]

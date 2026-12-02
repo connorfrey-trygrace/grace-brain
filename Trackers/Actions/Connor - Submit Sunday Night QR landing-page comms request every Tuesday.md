@@ -84,3 +84,8 @@ blocks: []
 
 ### 2026-12-01 (Connor, chat → Outlook)
 - 12/6 request drafted in Outlook Drafts ("Sunday Night QR landing page - 12/6", to Heather): Inspira first, Curiosity Dinner 12/13 (curiosity-dinner-dec26), Winter Social 12/18, Boundaries book link. Not sent — Connor sends
+
+### 2026-12-01 (quick refresh, email)
+- 1:56 PM · Connor → Heather, Derek, John, Alexis: Grace Amazon affiliate profile / disclosure, or plain link for Boundaries? (amazon.com/clp/0310351804). Alexis auto-reply (OOO). No answers yet
+- 12/6 request still in Drafts (not in Sent Items) as of 5:46 PM — due today
+[Source: Outlook Sent Items, "Henry Cloud - Amazon Affiliate Link", 2026-12-01; Drafts, "Sunday Night QR landing page - 12/6"]

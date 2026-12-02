@@ -395,3 +395,5 @@ Log the line even when N=M=0 and K=J=0 — a logged "found nothing" run is exact
 - 2026-12-01 05:05 ET | 2026-12-01 05:04 ET cloud 5am: inbox 5, sent 0; 6 notes updated, 2 closed (2027 plan, Revelation overview), 0 closure-candidates; dups 0; elapsed 8m
 
 - 2026-12-01 13:37 ET | window 04:34–13:35 ET · 3 inbox / 0 sent · 0 Grace writes (Kay Rock FYI skipped) · elapsed 0.5m
+
+- 2026-12-01 17:48 ET | quick refresh — window 13:05–17:46 ET; 5 inbox, 3 sent, 1 draft scanned; 6 relevant: Boundaries affiliate-link question → QR note; Boot Camp 1/6 room/leader email handed to John → Lock S4 + pulse-survey notes; Q1 Game Plan fwd to Seth → 6pm-meeting note; JP confirmed Audio 12/20 → roster note; Kay PCO permissions FYI (no note); 12/6 QR draft still unsent. 0 closed, 0 closure-candidates. elapsed ~1m

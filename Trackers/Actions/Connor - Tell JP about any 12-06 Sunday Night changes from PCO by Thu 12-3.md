@@ -25,3 +25,7 @@ blocks: []
 - **Source**: Jean Paul Tauler (THEM), group text w/ Connor, Seth, Alexis, 2026-12-01 11:38 AM — reminder he's out 12/6, Joel covers audio, asks for anything different from PCO by Thursday and asks Seth for the band setup.
 - **Related**: [[Trackers/Actions/Connor - Build the 12-06 Sunday Night plan content in PCO]] · [[Trackers/Actions/Jean Paul - Line up an audio replacement for Dec 6 (Sabaton tickets)]]
 [Source: iMessage, Jean Paul Tauler, 2026-12-01, rowid 199621]
+
+### 2026-12-01 (quick refresh, text)
+- 2:04 PM · Seth (THEM): 12/6 setup = paddle + acoustic only, answering JP's keep-it-simple ask [199647]
+[Source: iMessage, group w/ Seth & JP, 2026-12-01]
