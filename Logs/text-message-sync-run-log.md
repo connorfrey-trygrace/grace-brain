@@ -442,3 +442,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-01 17:48 ET | rowid 199632–199655 | 24 msgs in scope, 14 Grace-relevant across 8 findings | 2 new actions (John greeters reminder; JP 1/3 coverage), 5 appends (JP Dec-6 audio, Tell-JP, 2027-plan email, Kieran, +1/3) | 0 closures, 0 unresolved handles (Kieran # phantom-by-design) | elapsed ~1.5m
 
 - 2026-12-02 04:25 ET | rowid 199656–199684 | 28 msgs in scope, 8 Grace-relevant across 2 findings | 1 new action (John Monday 12/7 Felipe/street-interviews call), 2 appends (Kieran, security) | 1 closure candidate (John greeters reminder), Kieran 863-956-6801 added to Phone-Index | elapsed ~3m
+
+- 2026-12-02 12:06 ET | agent-hub-visit-local (noon): probe 0 new since ROWID 199684; no scan, no findings, marker unchanged
