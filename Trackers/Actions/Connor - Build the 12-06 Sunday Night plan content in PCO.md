@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-11-27
 deadline: 2026-12-06
 needs_by: 2026-12-02
-last_mentioned: "2026-12-02"
+last_mentioned: "2026-12-03"
 source: "PCO Services, plan 92214547 (Sunday Night, 12/6)"
 projects:
   - "Sunday Night Launch"
@@ -75,3 +75,7 @@ blocks: []
 
 ### 2026-12-02 (Connor, chat → PCO)
 - Advent Reading moved before Worship per Connor (item_reorder 204; 15 items, titles unchanged, verified)
+
+### 2026-12-03 (text)
+- 12/2 10:58 PM · Connor → hosts group (chat2440): biz casual for Advent + sent QOTN (Alexis's boundaries notes) [199742–199744]
+[Source: iMessage, hosts group, 2026-12-02]
