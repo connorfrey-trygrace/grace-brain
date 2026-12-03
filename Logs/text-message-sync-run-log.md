@@ -446,3 +446,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-02 12:06 ET | agent-hub-visit-local (noon): probe 0 new since ROWID 199684; no scan, no findings, marker unchanged
 
 - 2026-12-02 22:02 ET | quick refresh | rowids 199685–199735 | 43 in scope | 3 Grace-relevant (Cheryl Brew 12/13 worship cover + Derek budget OK; Vacca out 12/10–12/14 → slides backup via Brian Parker; Brian Parker on Sulc/PCO + Kieran for security) | 2 new notes, 2 updated | 1 closure candidate (John Slye 12/13 worship leader) | 1 resolved by self-ID (240-643-9451 Cheryl Brew), 1 spam unresolved (640-644-3975) | elapsed <1m
+
+- 2026-12-02 22:46 ET | quick refresh: ROWID 199736–199740, 5 msgs; Seth/JP exchange already in Tell-JP note; 0 writes

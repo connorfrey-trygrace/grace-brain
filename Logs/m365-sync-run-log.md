@@ -401,3 +401,5 @@ Log the line even when N=M=0 and K=J=0 — a logged "found nothing" run is exact
 - 2026-12-02 05:05 ET | 2026-12-02 cloud 5am: inbox 1, sent 3; notes 3 (JP Dec 6 audio, John Slye meeting set, Launch-Log); closed 0; dups 0; elapsed 5m
 
 - 2026-12-02 22:02 ET | window 2026-12-02 04:38 → 22:00 ET · inbox 8, sent 0 · 2 notes updated (12-06 plan build: title "Peace in the Middle", Psalm 121 cut, Seth setlist doc; QR landing-page: Heather says plain link, 12/6 request still in Drafts) · 0 closed · 0 new · 3 no-match (PCO permissions FYI, Rock group-attendance reminder, Kay thread reply) · dups 0 · elapsed <1m
+
+- 2026-12-02 22:46 ET | quick refresh: window 21:30–22:46 ET, 2 emails (1 sent, 1 inbox test), both already captured; 0 writes
