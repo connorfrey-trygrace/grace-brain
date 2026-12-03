@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-09
 deadline: 2026-12-06
 needs_by: 2026-12-02
-last_mentioned: "2026-12-01"
+last_mentioned: "2026-12-02"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
 projects:
   - "Sunday Night Launch"
@@ -162,3 +162,8 @@ blocks: []
 ### 2026-12-01 (quick refresh, email)
 - 5:03 PM · JP confirmed Audio 12/20 (PCO); Seth (Acoustic Guitar 12/20) still unconfirmed
 [Source: Outlook Inbox, PCO "JeanPaul Tauler has confirmed times for the December 20, 2026 plan", 2026-12-01]
+
+### 2026-12-02 (Connor, chat → PCO read)
+- 12/6 (12 on, 7 open): Audio filled (Joel Osmandjian, confirmed). Hosts Simba + Brandon both unconfirmed. Vacca Slides unconfirmed. Auditorium Doors open (Mikka declined); Hall 1 of 2 (Cameron declined, Shannon confirmed). Ushers 3 confirmed. Front Doors 2 confirmed
+- 12/13 (9 on, 10 open): hosts Simba + Brandon unconfirmed; Slides = Vacca, but he's out 12/13; Ushers 1 (Sean); band not in PCO (Cheryl Brew); Front Doors 1 (Victory)
+[Source: PCO Services 1804248, plans 92214547, 92214548]

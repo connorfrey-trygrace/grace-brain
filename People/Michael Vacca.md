@@ -27,6 +27,7 @@ Promoted off [[People/Good Noodles]] 2026-08-22: two named, ongoing, load-bearin
 ## Events & threads
 - [[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]] § Q&A + Livestream
 - [[Archive/Actions/Connor - Reach out to Mike Vacca about question screening]] · [[Archive/Actions/Connor - Invite Steve Coy and Mike Vacca to the 8-30 Sunday-night formation lunch]]
+- [[Trackers/Actions/Connor - Line up a Sunday Night slides operator for 12-13 (Vacca out)]] — out Thu 12/10 + Sun 12/13 (text 12/2)
 - [[Contacts/Phone-Index]] — 240-633-9448 (confirmed 2026-08-10)
 
 ## Changelog

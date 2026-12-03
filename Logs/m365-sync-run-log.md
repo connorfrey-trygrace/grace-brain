@@ -399,3 +399,5 @@ Log the line even when N=M=0 and K=J=0 — a logged "found nothing" run is exact
 - 2026-12-01 17:48 ET | quick refresh — window 13:05–17:46 ET; 5 inbox, 3 sent, 1 draft scanned; 6 relevant: Boundaries affiliate-link question → QR note; Boot Camp 1/6 room/leader email handed to John → Lock S4 + pulse-survey notes; Q1 Game Plan fwd to Seth → 6pm-meeting note; JP confirmed Audio 12/20 → roster note; Kay PCO permissions FYI (no note); 12/6 QR draft still unsent. 0 closed, 0 closure-candidates. elapsed ~1m
 
 - 2026-12-02 05:05 ET | 2026-12-02 cloud 5am: inbox 1, sent 3; notes 3 (JP Dec 6 audio, John Slye meeting set, Launch-Log); closed 0; dups 0; elapsed 5m
+
+- 2026-12-02 22:02 ET | window 2026-12-02 04:38 → 22:00 ET · inbox 8, sent 0 · 2 notes updated (12-06 plan build: title "Peace in the Middle", Psalm 121 cut, Seth setlist doc; QR landing-page: Heather says plain link, 12/6 request still in Drafts) · 0 closed · 0 new · 3 no-match (PCO permissions FYI, Rock group-attendance reminder, Kay thread reply) · dups 0 · elapsed <1m

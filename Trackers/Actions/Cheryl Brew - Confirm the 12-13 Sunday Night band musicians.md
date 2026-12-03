@@ -1,0 +1,35 @@
+---
+name: "🎸 Cheryl Brew: Confirm the 12/13 Sunday Night band musicians"
+status: waiting-on
+priority: P1
+owner: "Cheryl Brew"
+added: 2026-12-02
+deadline: 2026-12-13
+needs_by: 2026-12-09
+last_mentioned: "2026-12-02"
+waiting_on: "Cheryl Brew since 2026-12-02 — lining up musicians (husband on drums); said she'll report back"
+source: "Text from Cheryl Brew, 2026-12-02"
+projects:
+  - "Sunday Night Launch"
+people:
+  - "[[People/Connor Frey]]"
+  - "[[People/Seth Addison]]"
+  - "[[People/Derek Adye]]"
+  - "[[People/Steve Coy]]"
+blocked_by: []
+blocks: []
+---
+# 🎸 Cheryl Brew: Confirm the 12/13 Sunday Night band musicians
+
+- [ ] Cheryl confirms the full 12/13 band (Seth out) and tells Connor.
+
+- **Status**: Waiting on Cheryl — confirmed as 12/13 leader by Connor; band budget OK'd by Derek. No chase set: she said she'll report back.
+- **Needs-by rationale**: Sunday Night PCO due Wednesday 12/9 (guest worship leader → Connor enters worship items).
+- **Related**: [[Trackers/Actions/John Slye - Find a replacement Sunday Night worship leader for 12-13]]
+
+### 2026-12-02 (quick refresh, text) — created
+- 11:10 AM · Cheryl (via Steve Coy) offers to cover Seth 12/13 [199692]; wants full band, doesn't play [199694]; husband drums [199696]
+- 1:03 PM · Derek OKs band budget [199710]
+- 1:58 PM · Connor confirms; asks to hear once musicians confirmed [199713]
+- 2:00 PM · Connor: Sunday Night is intimate, full stage not required [199716]
+[Source: iMessage, Cheryl Brew (240-643-9451) + Derek Adye, 2026-12-02]

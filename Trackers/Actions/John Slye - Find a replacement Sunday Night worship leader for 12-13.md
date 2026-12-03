@@ -6,7 +6,7 @@ owner: "John Slye"
 added: 2026-11-13
 deadline: none
 needs_by: 2026-12-09
-last_mentioned: "2026-11-30"
+last_mentioned: "2026-12-02"
 waiting_on: "John Slye since 2026-11-13 — said he'll find someone (call)"
 source: "[[Transcripts/2026-11-13 15.40 Connor–John Slye Call — Jan–Mar 2027 Sunday Night Calendar]]"
 projects:
@@ -24,7 +24,7 @@ blocks: []
 
 - **Priority rationale**: no leader yet for a Sunday 4 weeks out; John said it had dropped off his radar.
 - **Needs-by rationale**: Wednesday before 12/13 — Sunday Night PCO is due Wednesday so Vacca/JP can build.
-- **Status**: Waiting on John — he committed on the call to "find somebody for sure". No chase set: he said he'd report back.
+- **Status**: Waiting on John — Cheryl Brew confirmed for 12/13 by Connor 12/2 (via Steve Coy); Connor kept this open. No chase set.
 
 ### 2026-11-13 (transcript) — created
 - Connor raised it; John: "I will have to find somebody for sure… I'll find out where we are"
@@ -39,3 +39,16 @@ blocks: []
 
 ### 2026-12-02 (cloud 5am, sweep, Step 3.5)
 - → priority: P2 → P1 (7 days to needs_by 12/9)
+
+### 2026-12-02 (quick refresh, text)
+- 11:10 AM · Cheryl Brew (worship team, via Steve Coy) offers to cover 12/13; asks about band budget [199692]
+- 11:55 AM · Cheryl wants a full band + leader; doesn't play an instrument [199694]
+- 1:03 PM · Derek OKs band budget [199710]
+- 1:58 PM · Connor confirms Cheryl; she'll report once musicians confirmed [199713]
+- → status: waiting-on → closure-candidate (leader sourced via Steve Coy, not John; John may not know)
+- Musicians tracked in [[Trackers/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]]
+[Source: iMessage, Cheryl Brew + Derek Adye, 2026-12-02]
+
+### 2026-12-02 (Connor, chat)
+- Closure candidate dismissed — Connor: leave it open
+- → status: closure-candidate → waiting-on

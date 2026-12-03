@@ -4,9 +4,9 @@ status: active
 priority: P1
 owner: "Connor Frey"
 added: 2026-11-04
-deadline: 2026-12-01
+deadline: 2026-12-08
 needs_by: none
-last_mentioned: "2026-12-01"
+last_mentioned: "2026-12-02"
 source: "Outlook, \"QR Code Request Each Tuesday\", Derek Adye, 2026-11-04"
 projects:
   - "Sunday Night Launch"
@@ -89,3 +89,15 @@ blocks: []
 - 1:56 PM · Connor → Heather, Derek, John, Alexis: Grace Amazon affiliate profile / disclosure, or plain link for Boundaries? (amazon.com/clp/0310351804). Alexis auto-reply (OOO). No answers yet
 - 12/6 request still in Drafts (not in Sent Items) as of 5:46 PM — due today
 [Source: Outlook Sent Items, "Henry Cloud - Amazon Affiliate Link", 2026-12-01; Drafts, "Sunday Night QR landing page - 12/6"]
+
+### 2026-12-02 (quick refresh, email)
+- 5:16 PM · Heather: use a regular (non-affiliate) link for the Boundaries book
+- 12/6 request still in Drafts, unsent as of 10 PM — 1 day past Tue 12/1
+[Source: Outlook, "Re: Henry Cloud - Amazon Affiliate Link", 2026-12-02; Drafts, "Sunday Night QR landing page - 12/6"]
+
+### 2026-12-02 (quick refresh, sweep, Step 3)
+- Flagged: 12/1 instance past deadline; draft ready, affiliate question answered
+
+### 2026-12-02 (Connor, chat)
+- 12/6 request sent (Connor); flag cleared
+- deadline rolled 12/1 → 12/8 (recurring)

@@ -6,8 +6,8 @@ owner: "Connor"
 added: 2026-12-02
 deadline: 2026-12-07
 needs_by: none
-meeting: 2026-12-07
-last_mentioned: "2026-12-01"
+meeting: "2026-12-07 15:00"
+last_mentioned: "2026-12-02"
 source: "Text from John Slye, 2026-12-01"
 projects:
   - "Sunday Night Launch"
@@ -33,3 +33,7 @@ blocks: []
 - 9:20 PM · Connor (ME): free Thu 11–3:30, or Mon/Tue [199669]
 - 10:00 PM · John (THEM): Monday afternoon, talk then [199671]
 [Source: iMessage, John Slye, 2026-12-01, rowids 199661–199671]
+
+### 2026-12-02 (Connor, chat)
+- Time set: Mon 12/7 3:00 PM — same call covers the 6pm-service Q1 2027 topics
+- → meeting: 2026-12-07 → 2026-12-07 15:00

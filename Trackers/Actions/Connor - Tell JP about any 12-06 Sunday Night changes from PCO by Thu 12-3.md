@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-01
 deadline: 2026-12-03
 needs_by: 2026-12-03
-last_mentioned: "2026-12-01"
+last_mentioned: "2026-12-02"
 source: "Text from Jean Paul Tauler, 2026-12-01"
 projects:
   - "Sunday Night Launch"
@@ -29,3 +29,8 @@ blocks: []
 ### 2026-12-01 (quick refresh, text)
 - 2:04 PM · Seth (THEM): 12/6 setup = paddle + acoustic only, answering JP's keep-it-simple ask [199647]
 [Source: iMessage, group w/ Seth & JP, 2026-12-01]
+
+### 2026-12-02 (text)
+- 10:17 PM · Connor → Seth: confirm JP has what he needs for 12/6 [199736]
+- 10:18 PM · Seth: all good, JP has the setup [199739]
+[Source: iMessage, Seth Addison, 2026-12-02]

@@ -444,3 +444,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-02 04:25 ET | rowid 199656–199684 | 28 msgs in scope, 8 Grace-relevant across 2 findings | 1 new action (John Monday 12/7 Felipe/street-interviews call), 2 appends (Kieran, security) | 1 closure candidate (John greeters reminder), Kieran 863-956-6801 added to Phone-Index | elapsed ~3m
 
 - 2026-12-02 12:06 ET | agent-hub-visit-local (noon): probe 0 new since ROWID 199684; no scan, no findings, marker unchanged
+
+- 2026-12-02 22:02 ET | quick refresh | rowids 199685–199735 | 43 in scope | 3 Grace-relevant (Cheryl Brew 12/13 worship cover + Derek budget OK; Vacca out 12/10–12/14 → slides backup via Brian Parker; Brian Parker on Sulc/PCO + Kieran for security) | 2 new notes, 2 updated | 1 closure candidate (John Slye 12/13 worship leader) | 1 resolved by self-ID (240-643-9451 Cheryl Brew), 1 spam unresolved (640-644-3975) | elapsed <1m

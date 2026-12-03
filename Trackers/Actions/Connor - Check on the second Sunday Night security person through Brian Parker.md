@@ -7,7 +7,7 @@ owner: "Connor"
 added: 2026-10-21
 deadline: none
 needs_by: none
-last_mentioned: "2026-12-01"
+last_mentioned: "2026-12-02"
 source: "[[Transcripts/2026-10-07 17.09 Connor–Derek Weekly Sync — 160 Attendance, Host Pool & Survey Sundays]]"
 projects:
   - "Sunday Night Launch"
@@ -60,3 +60,12 @@ blocks: []
 ### 2026-12-01 (text, agent-hub-visit-local)
 - 11:18 PM · Kieran Sequin (THEM): Derek connected him with Brian; interested in evening security when available [199683]. Which Brian not stated. Possible second security person — not Brian Parker's report-back, so status left on-hold for Connor
 [Source: iMessage, Kieran Sequin, 2026-12-01, rowid 199683]
+
+### 2026-12-02 (quick refresh, text)
+- 8:23 AM · Connor → Brian Parker: Kieran a good security option? Push Sulc to schedule via PCO? [199688]
+- 8:40 AM · Brian: yes, Jennifer has met Sulc on PCO; he'll raise it again; considering a security admin person; connect Kieran + Sulc meanwhile [199689]
+- Status left on-hold — whether this is the report-back trigger is Connor's call
+[Source: iMessage, Brian Parker, 2026-12-02]
+
+### 2026-12-02 (Connor, chat)
+- Connor: connecting Kieran with Sulc is between Brian Parker and Sulc, not Connor — no Connor action
