@@ -450,3 +450,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-02 22:46 ET | quick refresh: ROWID 199736–199740, 5 msgs; Seth/JP exchange already in Tell-JP note; 0 writes
 
 - 2026-12-03 04:53 ET | agent-hub-visit-local 4am: ROWID 199741–199750, 10 msgs; 1 note updated (12-06 build: hosts QOTN text); 0 closure candidates
+
+- 2026-12-03 12:30 ET | agent-hub-visit-local noon: ROWID 199751–199767, 15 msgs; 0 Grace-relevant (reactions, family/small-group chatter); 0 notes changed; 0 closure candidates
