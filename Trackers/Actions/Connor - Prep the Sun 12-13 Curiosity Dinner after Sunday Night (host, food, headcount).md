@@ -1,0 +1,29 @@
+---
+name: "🍽️ Connor: Prep the Sun 12/13 Curiosity Dinner after Sunday Night (host, food, headcount)"
+status: active
+priority: P3
+owner: "Connor"
+added: 2026-12-02
+deadline: 2026-12-11
+needs_by: 2026-12-11
+last_mentioned: "2026-12-03"
+source: "Added by Personal Claude from the Grace Calendar (Notion task 109, 2026-12-02); vault note created by cloud 5am run 2026-12-03"
+projects:
+  - "Sunday Night Launch"
+people:
+  - "[[People/Connor Frey]]"
+  - "[[People/John Slye]]"
+blocked_by: []
+blocks: []
+---
+# 🍽️ Connor: Prep the Sun 12/13 Curiosity Dinner after Sunday Night (host, food, headcount)
+
+- [ ] Confirm host, food and headcount for the Curiosity Dinner Sun 12/13, 7:30–9:30 PM at Grace, after Sunday Night. Drop if someone else owns it.
+
+- **Source**: Personal Claude via Grace Tasks (Notion task 109); Calendar-Window shows a Connor solo block set on the 11/13 call with John Slye.
+- **Deadline rationale**: Personal Claude's proposed date (Fri 12/11), two days before the dinner.
+- **Priority rationale**: P3. Same day Connor is on the 9 AM stage and possibly driving back from Lancaster.
+- **Status**: Active — no prep owner found yet; check with John who owns it.
+
+### 2026-12-03 (cloud 5am, agent hub)
+- Vault note created for the Notion task that had none
