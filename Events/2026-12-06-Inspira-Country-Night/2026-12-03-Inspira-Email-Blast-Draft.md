@@ -1,7 +1,7 @@
 ---
 title: "Inspira Country Night (12/6) — email blast draft"
 date: 2026-12-06
-tags: [event, draft]
+tags: [event, sent]
 event: "Sunday Night Launch — 12/6 Inspira off-ramp"
 participants:
   - "[[People/Connor Frey]]"
@@ -9,7 +9,7 @@ participants:
 
 # Inspira Country Night (12/6) — email blast draft
 
-> **Status: DRAFT, not sent.** Audience: Rock "Grace Young Professionals" communication list (Connor, 2026-12-02), Default template, Bulk on — same setup as [[Events/2026-09-20-Sunday-Night-Service/2026-10-18-Dinner-for-12-YP-Rock-Message-Draft]]. Momence re-checked 2026-12-02 10:3x PM: all details match. Facts come from [[Events/2026-12-06-Inspira-Country-Night/2026-12-06-Inspira-Country-Night-Comms-Request]] (live Momence page, read 2026-10-25) and the Outlook calendar entry. Re-check the Momence page before sending.
+> **Status: SUBMITTED FOR APPROVAL in Rock 2026-12-02 ~10:40 PM** ("YP - Inspira Country Night 12/6", 340 recipients; test sent to Connor first). Not delivered until a Rock approver approves. Discord post (short version) went to #announcements and #social-dancing in Grace Young Professionals, 10:39 PM. Audience: Rock "Grace Young Professionals" communication list (Connor, 2026-12-02), Default template, Bulk on — same setup as [[Events/2026-09-20-Sunday-Night-Service/2026-10-18-Dinner-for-12-YP-Rock-Message-Draft]]. Momence re-checked 2026-12-02 10:3x PM: all details match. Facts come from [[Events/2026-12-06-Inspira-Country-Night/2026-12-06-Inspira-Country-Night-Comms-Request]] (live Momence page, read 2026-10-25) and the Outlook calendar entry. Re-check the Momence page before sending.
 
 **Subject:** Country Night at Inspira - this Sunday!
 
