@@ -6,7 +6,7 @@ owner: "Cheryl Brew"
 added: 2026-12-02
 deadline: 2026-12-13
 needs_by: 2026-12-09
-last_mentioned: "2026-12-03"
+last_mentioned: "2026-12-04"
 waiting_on: "Cheryl Brew since 2026-12-02 — lining up musicians (husband on drums); said she'll report back"
 source: "Text from Cheryl Brew, 2026-12-02"
 projects:
@@ -40,3 +40,7 @@ blocks: []
 - 4:03 PM · Connor asks Steve Coy (Derek cc'd) what to quote [199775]; 4:17 PM Steve: morning players get $300, start at $200 [199776]
 - 6:20 PM · Connor offers $200/person [199779]; 6:38 PM Cheryl: works; names to Connor or Steve? [199781] — unanswered
 [Source: iMessage, Cheryl Brew (240-643-9451) + Steve Coy/Derek Adye group, 2026-12-03]
+
+### 2026-12-04 (agent-hub-visit-local noon, text)
+- 9:45 AM · Connor answers the names question: Steve processes them [199800 ME]; Cheryl acks [199801]
+[Source: iMessage, Cheryl Brew (240-643-9451), 2026-12-04]
