@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-27
 deadline: none
 needs_by: 2026-12-13
-last_mentioned: "2026-11-27"
+last_mentioned: "2026-12-04"
 waiting_on: "Maggie Dozier since 2026-11-27 — 1/24 Momence link"
 source: "Connor, chat 2026-11-27 — dashboard review (Inspira had no task for 1/24)"
 workstream: "Inspira"
@@ -35,3 +35,8 @@ blocks: []
 ### 2026-11-27 (Connor, chat)
 - Connor: assume same as 12/6 less the Momence link → request drafted, ClickUp form filled + screenshot; not submitted
 - Connor: hold the submit for the Momence link → waiting-on Maggie Dozier
+
+### 2026-12-04 (email, cloud 5am)
+- Dec 3 · Gina Baucom approved the 12/6 Country Night comms request; blast went out 1:30 PM (precedent for 1/24)
+- Dec 3 · Callie to All Staff: Kim Walker-Smith leads all four services 1/24, Night of Worship 1/23
+[Source: Outlook, "Your Communication Has Been Approved"; "A Look Ahead", 2026-12-03]

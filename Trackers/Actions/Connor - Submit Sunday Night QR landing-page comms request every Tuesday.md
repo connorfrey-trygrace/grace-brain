@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-11-04
 deadline: 2026-12-08
 needs_by: none
-last_mentioned: "2026-12-02"
+last_mentioned: "2026-12-03"
 source: "Outlook, \"QR Code Request Each Tuesday\", Derek Adye, 2026-11-04"
 projects:
   - "Sunday Night Launch"
@@ -101,3 +101,8 @@ blocks: []
 ### 2026-12-02 (Connor, chat)
 - 12/6 request sent (Connor); flag cleared
 - deadline rolled 12/1 → 12/8 (recurring)
+
+### 2026-12-03 (email, cloud 5am)
+- 9:26 AM · Heather asks Connor to submit weekly QR changes via ClickUp "Grace Comms Request - Other" form, not email
+- 9:28 AM · Connor agrees ("Can do")
+[Source: Outlook, "Re: Sunday Night QR landing page - 12/6", Heather Noble, 2026-12-03]

@@ -1,7 +1,7 @@
 ---
 name: "🍽️ Connor: Prep the Sun 12/13 Curiosity Dinner after Sunday Night (host, food, headcount)"
 status: active
-priority: P3
+priority: P1
 owner: "Connor"
 added: 2026-12-02
 deadline: 2026-12-11
@@ -22,8 +22,11 @@ blocks: []
 
 - **Source**: Personal Claude via Grace Tasks (Notion task 109); Calendar-Window shows a Connor solo block set on the 11/13 call with John Slye.
 - **Deadline rationale**: Personal Claude's proposed date (Fri 12/11), two days before the dinner.
-- **Priority rationale**: P3. Same day Connor is on the 9 AM stage and possibly driving back from Lancaster.
+- **Priority rationale**: P1 — 7 days to needs_by (escalation window). Same day Connor is on the 9 AM stage and possibly driving back from Lancaster.
 - **Status**: Active — no prep owner found yet; check with John who owns it.
 
 ### 2026-12-03 (cloud 5am, agent hub)
 - Vault note created for the Notion task that had none
+
+### 2026-12-04 (cloud 5am, sweep, Step 3.5)
+- → priority: P3 → P1 (≤7 days to needs_by)
