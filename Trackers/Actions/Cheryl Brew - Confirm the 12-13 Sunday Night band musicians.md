@@ -1,12 +1,12 @@
 ---
 name: "🎸 Cheryl Brew: Confirm the 12/13 Sunday Night band musicians"
-status: waiting-on
+status: closure-candidate
 priority: P1
 owner: "Cheryl Brew"
 added: 2026-12-02
 deadline: 2026-12-13
 needs_by: 2026-12-09
-last_mentioned: "2026-12-02"
+last_mentioned: "2026-12-03"
 waiting_on: "Cheryl Brew since 2026-12-02 — lining up musicians (husband on drums); said she'll report back"
 source: "Text from Cheryl Brew, 2026-12-02"
 projects:
@@ -25,6 +25,7 @@ blocks: []
 
 - **Status**: Waiting on Cheryl — confirmed as 12/13 leader by Connor; band budget OK'd by Derek. No chase set: she said she'll report back.
 - **Needs-by rationale**: Sunday Night PCO due Wednesday 12/9 (guest worship leader → Connor enters worship items).
+- **Closure candidate (2026-12-04 text scan)**: Cheryl confirmed a 4-piece band + herself for 12/13 [199769]; $200/person agreed [199779 ME, 199781 THEM]. Verify: names received, and answer her open question — submit names to Connor or Steve? [199781]
 - **Related**: [[Trackers/Actions/John Slye - Find a replacement Sunday Night worship leader for 12-13]]
 
 ### 2026-12-02 (quick refresh, text) — created
@@ -33,3 +34,9 @@ blocks: []
 - 1:58 PM · Connor confirms; asks to hear once musicians confirmed [199713]
 - 2:00 PM · Connor: Sunday Night is intimate, full stage not required [199716]
 [Source: iMessage, Cheryl Brew (240-643-9451) + Derek Adye, 2026-12-02]
+
+### 2026-12-03 (agent-hub-visit-local, text)
+- 12:47 PM · Cheryl: 4-piece band + herself confirmed for 12/13; asks per-musician budget [199769]
+- 4:03 PM · Connor asks Steve Coy (Derek cc'd) what to quote [199775]; 4:17 PM Steve: morning players get $300, start at $200 [199776]
+- 6:20 PM · Connor offers $200/person [199779]; 6:38 PM Cheryl: works; names to Connor or Steve? [199781] — unanswered
+[Source: iMessage, Cheryl Brew (240-643-9451) + Steve Coy/Derek Adye group, 2026-12-03]

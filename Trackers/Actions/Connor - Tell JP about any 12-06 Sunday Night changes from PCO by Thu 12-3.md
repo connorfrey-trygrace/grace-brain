@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-01
 deadline: 2026-12-03
 needs_by: 2026-12-03
-last_mentioned: "2026-12-02"
+last_mentioned: "2026-12-03"
 source: "Text from Jean Paul Tauler, 2026-12-01"
 projects:
   - "Sunday Night Launch"
@@ -34,3 +34,6 @@ blocks: []
 - 10:17 PM · Connor → Seth: confirm JP has what he needs for 12/6 [199736]
 - 10:18 PM · Seth: all good, JP has the setup [199739]
 [Source: iMessage, Seth Addison, 2026-12-02]
+
+### 2026-12-03 (agent-hub-visit-local, text)
+- 7:38 PM · JP opened a Joel + Connor thread for Sunday night: official Christmas playlist; new iPad set up via Bluetooth adapter [199784]
