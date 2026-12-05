@@ -456,3 +456,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-04 05:56 ET | ROWID 199768–199794 | 24 msgs | 0 created, 2 updated (Cheryl band → closure-candidate; JP 12-06 note) | 1 unresolved (770-845-1489, non-Grace)
 
 - 2026-12-04 12:27 ET | agent-hub-visit-local noon: ROWID 199795–199812, 15 msgs; 2 Grace-relevant (Cheryl names→Steve; Derek suggests John Farah for Sunday Night); 0 created, 2 updated (Cheryl band note, Good Noodles); 0 new closure candidates; 0 unresolved; elapsed 3m
+
+- 2026-12-05 05:45 ET | agent-hub-visit-local 4am: ROWID 199814–199865, 52 msgs; 1 Grace-relevant (Connor sent David the Sunday Night feedback form); 0 created, 1 updated (Text David → closure-candidate); Phone-Index +1 (267-306-7109 David); 1 unresolved (617-866-7214, non-Grace)
