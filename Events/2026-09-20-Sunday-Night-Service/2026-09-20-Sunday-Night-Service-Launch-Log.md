@@ -764,3 +764,5 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-12-01 · PCO 92214547 (12/6): QOTN block moved after Message (reorder verified, 13 items); Host - Welcome program line + signpost order updated. Signposts + peer discussion slide shipped to Sunday Visuals. PCO 93289804 (12/20): JP Audio + Seth Acoustic Guitar added, emails unsent.
 
 - 2026-12-01 10:59 PM → 12/2 12:26 AM ET (email) · Connor asked Kay to rename Rock form 'Evening Volunteering Interest Form' (volunteer confusion); Kay confirmed done 12/2 12:04 AM; PCO: Joel Osmandjian confirmed Audio 12/6
+
+- 2026-12-04 4:51 PM (email) · Seth confirmed Acoustic Guitar 12/20 (PCO 93289804)
