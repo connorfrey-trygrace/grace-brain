@@ -30,3 +30,6 @@ blocks: []
 
 ### 2026-12-04 (cloud 5am, sweep, Step 3.5)
 - → priority: P3 → P1 (≤7 days to needs_by)
+
+### 2026-12-06 (Rock)
+- 14:18 · Rock instance 578 (trygrace.rockcloud.com/RegistrationInstance/578): 0 registrants / 12 seats; open 11/27 → 12/13; $5. Menu: Noodles & Co (pasta + salad), per Callie 11/30

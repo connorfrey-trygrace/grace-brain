@@ -1,0 +1,5 @@
+# Merge rules for the two-writer vault (Mac + cloud 5 AM run). See Changelog/2026-12-06-sync-conflict-prevention.md
+# Append-only run logs: keep both sides' lines, never conflict.
+Logs/*.md merge=union
+# m365 run marker: keep the later timestamp (driver in Workflows/merge-marker.py; Mac git config registers it).
+Workflows/m365-to-obsidian-sync.md merge=grace-marker

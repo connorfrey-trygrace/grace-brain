@@ -37,3 +37,6 @@ blocks: []
 ### 2026-12-02 (Connor, chat)
 - Time set: Mon 12/7 3:00 PM — same call covers the 6pm-service Q1 2027 topics
 - → meeting: 2026-12-07 → 2026-12-07 15:00
+
+### 2026-12-06 (Connor, chat → Outlook)
+- 14:18 · Added "Call with John Slye" to Outlook, Mon 12/7 3–4 PM (no invite sent)

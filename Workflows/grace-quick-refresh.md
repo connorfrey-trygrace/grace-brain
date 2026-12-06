@@ -8,6 +8,10 @@ The on-demand counterpart to `grace-weekly-refresh` (see [[Trackers/Automation]]
 
 Five phases (0–4). **Phase 1's two jobs run concurrently** — changed 2026-08-10; they had been serialized for no reason other than list order.
 
+### Pre-flight — sync with GitHub before touching anything
+
+Run `bash "Workflows/vault-git-sync.sh"`, then `git status -sb`. Start Phase 0 only if the first line reads `## main...origin/main` with no `[behind N]` and the last line of `~/Library/Logs/grace-brain-sync.log` is not `CONFLICT` or `STOPPED`. Otherwise merge first (ask-first, per CLAUDE.md) — a refresh on a stale copy re-logs mail the cloud 5 AM run already logged and guarantees the next conflict. Why: [[Changelog/2026-12-06-sync-conflict-prevention]].
+
 ### Phase 0 — process new transcripts (runs first, sequential)
 
 Scan `/Transcripts/` for any note still tagged `unprocessed`. For each, run speaker-identification then synthesis per [[Workflows/speaker-identification]] and [[Workflows/transcript-synthesis]] — rename to a titled filename + repoint wikilinks, fill frontmatter (summary, action items, tags, `processed`, `processed_date`, `people:`), update /People and any matching /Events note, and register new action items in `/Trackers/Actions/`. **Nothing else in the vault promotes `unprocessed` → `processed`** — the transcribe pipeline only creates the `unprocessed` file, and weekly-synthesis merely *consumes* already-processed ones. So if this phase doesn't run, transcripts sit indefinitely (exactly what happened to three of them, 7/22–7/30, until 2026-08-10).
