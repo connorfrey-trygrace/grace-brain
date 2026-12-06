@@ -102,6 +102,7 @@ blocks: []
 - 12/6 request sent (Connor); flag cleared
 - deadline rolled 12/1 → 12/8 (recurring)
 
-### 2026-12-03 (quick refresh, email)
-- 9:26 AM · Heather: weekly landing-page changes go through the "Grace Comms Request - Other" ClickUp form from now on (link also in Rock); 9:27 AM Connor: can do
+### 2026-12-03 (email, cloud 5am)
+- 9:26 AM · Heather asks Connor to submit weekly QR changes via ClickUp "Grace Comms Request - Other" form, not email
+- 9:28 AM · Connor agrees ("Can do")
 [Source: Outlook, "Re: Sunday Night QR landing page - 12/6", Heather Noble, 2026-12-03]

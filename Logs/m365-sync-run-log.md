@@ -406,4 +406,10 @@ Log the line even when N=M=0 and K=J=0 — a logged "found nothing" run is exact
 
 - 2026-12-03 05:05 ET | 2026-12-03 cloud 5am: inbox 1 (Outlook reaction digest, Alexis on Henry Cloud thread; already tracked), sent 1 ([Test] Country Night self-send); 0 notes changed, 0 closed, dups 0, elapsed 8m
 
+- 2026-12-04 05:05 ET | 2026-12-04 5am cloud: inbox 10, sent 1; 2 notes updated (QR Tuesday, 1-24 Inspira); 0 closed; dups 0; elapsed 0m
+
+- 2026-12-05 05:04 ET | 2026-12-05 cloud 5am: inbox 1 (PCO Seth confirmed 12/20 guitar), sent 0; 1 note updated (roster gaps) + launch log; 0 closed; dups 0; elapsed 5m
+
+- 2026-12-06 05:04 ET | emails 2 (inbox 1 / sent 0, 1 thread), notes 1 updated, completed 0, dups 0, elapsed 5m (cloud 5am)
+
 - 2026-12-06 14:05 ET | inbox 13 / sent 2 (15) · window 12/03 04:35 → 12/06 14:03 ET · notes touched: QR Tuesday (ClickUp form), Inspira blast draft (approved/delivered), Brew band (invoices 2/5), Boot Camp S4 (food ratio) · 0 auto-closes · 0 YP cards · elapsed 1.4m

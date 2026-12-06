@@ -167,3 +167,7 @@ blocks: []
 - 12/6 (12 on, 7 open): Audio filled (Joel Osmandjian, confirmed). Hosts Simba + Brandon both unconfirmed. Vacca Slides unconfirmed. Auditorium Doors open (Mikka declined); Hall 1 of 2 (Cameron declined, Shannon confirmed). Ushers 3 confirmed. Front Doors 2 confirmed
 - 12/13 (9 on, 10 open): hosts Simba + Brandon unconfirmed; Slides = Vacca, but he's out 12/13; Ushers 1 (Sean); band not in PCO (Cheryl Brew); Front Doors 1 (Victory)
 [Source: PCO Services 1804248, plans 92214547, 92214548]
+
+### 2026-12-05 (cloud 5am, email)
+- 4:51 PM (12/4) · Seth confirmed Acoustic Guitar 12/20 (PCO)
+[Source: Outlook Inbox, PCO "Seth Addison has confirmed times for the December 20, 2026 plan", 2026-12-04]

@@ -52,5 +52,5 @@ blocks: []
 - 2:00 PM · John's staff email: Connor announces Bible Labs + Curiosity Dinners during 12/13 message; Hallelujah chorus teaser (Steve, Connor, JP)
 - 2:11 PM · John adds JP plays Hallelujah chorus mid-message
 
-### 2026-12-06 (quick refresh, sweep)
-- → priority: P2 → P1 (7 days to deadline)
+### 2026-12-06 (cloud 5am, agent hub)
+- → priority: P2 → P1 (deadline within 7 days)

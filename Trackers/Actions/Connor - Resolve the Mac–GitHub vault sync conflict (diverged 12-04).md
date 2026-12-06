@@ -1,13 +1,13 @@
 ---
 name: "🤖 Connor: Resolve the Mac–GitHub vault sync conflict (diverged 12-04)"
-status: active
+status: completed
+resolved: 2026-12-06
 priority: P1
 owner: "Connor"
 added: 2026-12-04
 deadline: none
 needs_by: none
-last_mentioned: "2026-12-04"
-flagged: "2026-12-04 — reason: scheduler heartbeat — vault-git-sync has aborted on a merge conflict every run since 2026-12-04 06:47 ET"
+last_mentioned: "2026-12-06"
 source: "[[Workflows/weekly-synthesis]] scheduler heartbeat, 2026-12-04"
 projects: []
 people:
@@ -19,7 +19,7 @@ blocks: []
 
 - [ ] Merge `origin/main` into the Mac vault, resolve the one conflicting file, push.
 
-- **Status**: Active. Second occurrence; the first was [[Trackers/Actions/Connor - Resolve the Mac–GitHub vault sync conflict (diverged since 11-23)]] (resolved 11/27). `~/Library/Logs/grace-brain-sync.log` shows `CONFLICT with GitHub, merge aborted` at 06:47, 12:11, 13:07 and 16:25 ET on 12/04. Local `main` is 2 ahead, 1 behind `origin/main`; the missing commit is `28560e7` "Cloud 5am run 2026-12-04: 6 notes".
+- **Status**: **Completed 2026-12-06** — merged `origin/main` into the Mac vault (10 conflicts resolved) and pushed.
 - **Conflicting file (1)**: `Trackers/Actions/Connor - Tell JP about any 12-06 Sunday Night changes from PCO by Thu 12-3.md`. Both sides edited it:
   - Mac (agent-hub-visit-local, 12/3): `last_mentioned` → 12-03, appended a `### 2026-12-03` entry: JP opened a Joel + Connor thread for Sunday night (Christmas playlist; iPad via Bluetooth adapter).
   - Cloud 5am (12/4): `status` active → closure-candidate, rewrote the Status bullet ("no Connor → JP text is on record"), appended a `### 2026-12-04` sweep entry.
