@@ -460,3 +460,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-05 05:45 ET | agent-hub-visit-local 4am: ROWID 199814–199865, 52 msgs; 1 Grace-relevant (Connor sent David the Sunday Night feedback form); 0 created, 1 updated (Text David → closure-candidate); Phone-Index +1 (267-306-7109 David); 1 unresolved (617-866-7214, non-Grace)
 
 - 2026-12-05 12:53 ET | agent-hub-visit-local noon: ROWID 199866–199887, 22 msgs; 2 Grace-relevant (Jeff Brady meetup underway; Maggie Dozier shared match.box mixer idea — report only); 0 created, 1 updated (Meet Jeff Brady → closure-candidate); 0 unresolved; elapsed 3m
+
+- 2026-12-06 04:16 ET | rowids 199888-199980 (91 in scope); 2 new action notes (Cheryl Brew musician pay; Jennifer Claffey cocoa cups); 0 closure candidates
