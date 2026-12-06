@@ -36,7 +36,7 @@ participants:
 - **Russ has gone quiet.** The planned 11/5 call never happened. Connor texted Russ 11/6 with no reply, and Derek hadn't heard from him either as of 11/6, though he said the staff run-through was "awesome."
 - The 11/15 plan in PCO is empty (0 items as of 11/9).
 - **Ask:** does Derek have a better channel to Russ? And does the Q&A replace the question of the night again, as on 11/8?
-- Ref: [[Archive/Actions/Connor - Take Russ Sullivan's call 11-05 after his staff run-through]] · [[Trackers/Actions/Connor - Build the 11-15 Sunday Night plan content in PCO]]
+- Ref: [[Archive/Actions/Connor - Take Russ Sullivan's call 11-05 after his staff run-through]] · [[Archive/Actions/Connor - Build the 11-15 Sunday Night plan content in PCO]]
 
 ## 2. 11/22: Anna Maia's Sunday, Friendsgiving, and the dinner
 - **Q&A:** Derek recommended the same post-sermon format with Anna, fielding questions about the Do Good partners and Grace's compassion and justice work (11/5 email).

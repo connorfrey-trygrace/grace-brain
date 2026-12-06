@@ -405,3 +405,5 @@ Log the line even when N=M=0 and K=J=0 — a logged "found nothing" run is exact
 - 2026-12-02 22:46 ET | quick refresh: window 21:30–22:46 ET, 2 emails (1 sent, 1 inbox test), both already captured; 0 writes
 
 - 2026-12-03 05:05 ET | 2026-12-03 cloud 5am: inbox 1 (Outlook reaction digest, Alexis on Henry Cloud thread; already tracked), sent 1 ([Test] Country Night self-send); 0 notes changed, 0 closed, dups 0, elapsed 8m
+
+- 2026-12-06 14:05 ET | inbox 13 / sent 2 (15) · window 12/03 04:35 → 12/06 14:03 ET · notes touched: QR Tuesday (ClickUp form), Inspira blast draft (approved/delivered), Brew band (invoices 2/5), Boot Camp S4 (food ratio) · 0 auto-closes · 0 YP cards · elapsed 1.4m

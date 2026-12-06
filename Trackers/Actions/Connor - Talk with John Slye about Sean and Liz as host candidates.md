@@ -18,7 +18,7 @@ people:
   - "[[People/Liz Goodiel]]"
 blocked_by: []
 blocks: []
-flagged: ""
+flagged: "2026-12-06 — reason: no follow-up in 9 days"
 ---
 
 # 📞 Connor: Talk with John Slye about Sean Liesegang + Liz Goodiel as host candidates
@@ -34,3 +34,6 @@ flagged: ""
 
 ### 2026-11-27 (Connor, chat)
 - Connor: no need to text John → flag cleared, no chase
+
+### 2026-12-06 (quick refresh, sweep)
+- Flagged: no follow-up in 9 days

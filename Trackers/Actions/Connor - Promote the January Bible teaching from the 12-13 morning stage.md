@@ -1,7 +1,7 @@
 ---
 name: "📣 Connor: Promote the January Bible teaching from the 12/13 morning stage"
 status: active
-priority: P2
+priority: P1
 owner: "Connor"
 added: 2026-11-13
 deadline: 2026-12-13
@@ -51,3 +51,6 @@ blocks: []
 ### 2026-11-30 (email, cloud 5am)
 - 2:00 PM · John's staff email: Connor announces Bible Labs + Curiosity Dinners during 12/13 message; Hallelujah chorus teaser (Steve, Connor, JP)
 - 2:11 PM · John adds JP plays Hallelujah chorus mid-message
+
+### 2026-12-06 (quick refresh, sweep)
+- → priority: P2 → P1 (7 days to deadline)

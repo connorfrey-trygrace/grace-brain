@@ -464,3 +464,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-06 04:16 ET | rowids 199888-199980 (91 in scope); 2 new action notes (Cheryl Brew musician pay; Jennifer Claffey cocoa cups); 0 closure candidates
 
 - 2026-12-06 12:37 ET | rowids 199981-200008 (28 in scope); 0 new action notes; 1 closure candidate (Cheryl Brew musician pay); Steve says name is Shirell (surfaced, not changed); Step 2b skipped (not first run today); Notion: 0 plans added, 0 FYIs; elapsed 3m
+
+- 2026-12-06 14:05 ET | ROWID 200009→200022 (14 msgs, 12/06 12:35–1:53 PM) · Brew pay + band notes appended; Phone-Index +William Brew (202-210-2905) · open: Derek 'milk inventory' context · elapsed 0.8m

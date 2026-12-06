@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-11-04
 deadline: 2026-12-08
 needs_by: none
-last_mentioned: "2026-12-02"
+last_mentioned: "2026-12-03"
 source: "Outlook, \"QR Code Request Each Tuesday\", Derek Adye, 2026-11-04"
 projects:
   - "Sunday Night Launch"
@@ -20,7 +20,7 @@ blocks: []
 ---
 # 🔳 Connor: Submit Sunday Night QR landing-page comms request (every Tuesday)
 
-- [ ] Tuesday: submit that Sunday's Sunday Night QR landing-page comms request to marketing.
+- [ ] Tuesday: submit that Sunday's Sunday Night QR landing-page changes via the "Grace Comms Request - Other" ClickUp form (not email): https://forms.clickup.com/1221526/f/158wp-4017/7B5SCFYB27I9LV5D1X
 
 - **Source**: Derek Adye, 2026-11-04 — Brian Parker now submits the Sunday-morning QR request after the Tuesday 11 AM PCO meeting so marketing can change it before Thursday run-through; Derek asked Connor to use Tuesday for the Sunday Night QR. Connor: "Tuesday has been my mental deadline."
 - **Deadline rationale**: recurring. Each Tuesday, roll `deadline` forward to the next Tuesday. Never close it.
@@ -101,3 +101,7 @@ blocks: []
 ### 2026-12-02 (Connor, chat)
 - 12/6 request sent (Connor); flag cleared
 - deadline rolled 12/1 → 12/8 (recurring)
+
+### 2026-12-03 (quick refresh, email)
+- 9:26 AM · Heather: weekly landing-page changes go through the "Grace Comms Request - Other" ClickUp form from now on (link also in Rock); 9:27 AM Connor: can do
+[Source: Outlook, "Re: Sunday Night QR landing page - 12/6", Heather Noble, 2026-12-03]

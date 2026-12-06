@@ -24,7 +24,7 @@ blocks: []
 
 - **Status**: **Completed 2026-11-27** — doc updated, Inspira moved to 1/24 in Outlook; Connor: no invites, calendar only.
 - **Source**: Text to John Slye / Simba Kanjanda group, 2026-11-19.
-- **Related**: [[Trackers/Actions/Connor - Lock the 2-7-2027 Inspira collab date with Maggie]] · [[Archive/Actions/Connor - Text the Jan–Mar Sunday Night calendar to the huddle group]]
+- **Related**: [[Archive/Actions/Connor - Lock the 2-7-2027 Inspira collab date with Maggie]] · [[Archive/Actions/Connor - Text the Jan–Mar Sunday Night calendar to the huddle group]]
 
 ### 2026-11-19 — created (text, agent-hub-visit-local)
 - 9:19 AM · Connor (ME): Inspira changing to 1/24; will send updated doc and cal invites [198823]

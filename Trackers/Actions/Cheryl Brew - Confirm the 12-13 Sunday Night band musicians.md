@@ -6,7 +6,7 @@ owner: "Cheryl Brew"
 added: 2026-12-02
 deadline: 2026-12-13
 needs_by: 2026-12-09
-last_mentioned: "2026-12-04"
+last_mentioned: "2026-12-06"
 waiting_on: "Cheryl Brew since 2026-12-02 — lining up musicians (husband on drums); said she'll report back"
 source: "Text from Cheryl Brew, 2026-12-02"
 projects:
@@ -44,3 +44,8 @@ blocks: []
 ### 2026-12-04 (agent-hub-visit-local noon, text)
 - 9:45 AM · Connor answers the names question: Steve processes them [199800 ME]; Cheryl acks [199801]
 [Source: iMessage, Cheryl Brew (240-643-9451), 2026-12-04]
+
+### 2026-12-06 (quick refresh, email + text)
+- 1:53 PM · Connor asks Brew (Shirell's husband, drums) what rehearsal time the band needs [200022 ME] — no reply yet
+- 1:56–1:58 PM · William Brew emails invoices: William (drums) $200, Shirell (vocals) $200 for 12/13 — 2 of 5 so far
+[Source: iMessage, William Brew (202-210-2905), 2026-12-06; Outlook, "William Brew's Invoice for 12/13/26 6p" / "Shirell Brew Invoice 12/13/26 6p", 2026-12-06]

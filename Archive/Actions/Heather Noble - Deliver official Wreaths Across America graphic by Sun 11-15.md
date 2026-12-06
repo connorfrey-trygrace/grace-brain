@@ -25,7 +25,7 @@ blocks: []
 - **Priority rationale**: P1 (escalated 11/12 sweep, ≤7d to date); was P2 — placeholder slide already exists, so Sunday isn't at risk if it's late.
 - **Source**: 11/12 7:00 AM Connor asked Heather if his placeholder could run Sunday while comms builds the real one; 10:33 AM Heather: "We should have one by then. I'll keep you updated."
 - **Status**: **Completed 2026-11-20** — Heather emailed the official graphic and said the event goes on the website and app today; Connor thanked her. Swap it into the 11/22 PCO plan.
-- **Related**: [[Events/2026-12-19-Wreaths-Across-America/2026-12-19-Wreaths-Across-America-Comms-Request]] · [[Trackers/Actions/Connor - Build the 11-15 Sunday Night plan content in PCO]]
+- **Related**: [[Events/2026-12-19-Wreaths-Across-America/2026-12-19-Wreaths-Across-America-Comms-Request]] · [[Archive/Actions/Connor - Build the 11-15 Sunday Night plan content in PCO]]
 
 ### 2026-11-12 (quick refresh, sweep, Step 3.5)
 - P2 → P1: within 7 days of needs_by/deadline

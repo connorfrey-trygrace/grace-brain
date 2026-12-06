@@ -81,7 +81,7 @@ blocks: []
 [Source: iMessage 198092–198137, chat 2440]
 
 ### 2026-11-09 (weekly SNL service-prep check)
-- 11/8 date passed; unlinked-worship gap carried to [[Trackers/Actions/Connor - Build the 11-15 Sunday Night plan content in PCO]]
+- 11/8 date passed; unlinked-worship gap carried to [[Archive/Actions/Connor - Build the 11-15 Sunday Night plan content in PCO]]
 - → status: active → closure-candidate. Verify: 11/8 ran; close if so
 [Source: PCO services_plans 1804248, 2026-11-09]
 

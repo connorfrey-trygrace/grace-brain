@@ -1,6 +1,6 @@
 ---
 name: "🎚️ Connor: Tell JP about any 12-06 Sunday Night changes from PCO by Thu 12-3"
-status: active
+status: closure-candidate
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-01
@@ -20,7 +20,7 @@ blocks: []
 
 - [ ] Thu 12/3: text JP anything for 12/6 that differs from PCO plan 92214547 (he briefs audio sub Joel that day off PCO)
 
-- **Status**: Active — the 12/6 build still has open pieces (Seth's worship set, Advent reader, discussion slide); whatever lands after JP's Thursday briefing must reach him directly.
+- **Status**: Closure candidate — Seth confirmed JP has the 12/6 setup (12/2 [199739]); service is tonight. Verify nothing else owed to JP.
 - **Priority rationale**: JP is away 12/6; Joel runs audio from what JP passes on Thursday.
 - **Source**: Jean Paul Tauler (THEM), group text w/ Connor, Seth, Alexis, 2026-12-01 11:38 AM — reminder he's out 12/6, Joel covers audio, asks for anything different from PCO by Thursday and asks Seth for the band setup.
 - **Related**: [[Trackers/Actions/Connor - Build the 12-06 Sunday Night plan content in PCO]] · [[Trackers/Actions/Jean Paul - Line up an audio replacement for Dec 6 (Sabaton tickets)]]
@@ -37,3 +37,6 @@ blocks: []
 
 ### 2026-12-03 (agent-hub-visit-local, text)
 - 7:38 PM · JP opened a Joel + Connor thread for Sunday night: official Christmas playlist; new iPad set up via Bluetooth adapter [199784]
+
+### 2026-12-06 (quick refresh, sweep)
+- → status: active → closure-candidate — Seth confirmed JP has the 12/6 setup (12/2 [199739]); verify no other PCO changes owed

@@ -35,3 +35,8 @@ blocks: []
 - 10:06 AM · Steve: individual invoices; bill.com = electronic, else mailed check; offers template [200001 THEM]
 - 10:15–10:17 AM · Connor to Cheryl: OK to share number; sample invoice; individual invoices; bill.com electronic, else checks [200003, 200004 ME]
 [Source: iMessage, Steve Coy (757-310-2972) + Cheryl Brew (240-643-9451), 2026-12-06]
+
+### 2026-12-06 (quick refresh, text + email)
+- 1:49 PM · Brew (Shirell's husband, drums) asks Connor's email for invoices [200019 THEM]; 1:50 PM Connor sends it [200020 ME]
+- 1:56–1:58 PM · first 2 individual invoices arrive by email (template followed)
+[Source: iMessage, William Brew (202-210-2905), 2026-12-06; Outlook, 2026-12-06]

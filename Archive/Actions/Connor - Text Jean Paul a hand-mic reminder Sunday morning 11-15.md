@@ -24,7 +24,7 @@ blocks: []
 - **Priority rationale**: JP asked for the reminder; Live Q&A depends on the mics.
 - **Source**: Text thread with Jean Paul, 2026-11-12 9:51–10:01 PM.
 - **Deadline rationale**: JP asked for a text Sunday morning [198439].
-- **Related**: [[Trackers/Actions/Connor - Build the 11-15 Sunday Night plan content in PCO]]
+- **Related**: [[Archive/Actions/Connor - Build the 11-15 Sunday Night plan content in PCO]]
 - **Status**: Completed 2026-11-15 — reminder sent 9:18 AM; JP acked.
 - **Notes**:
   - 2026-11-15 — Connor's text said "all 6" mics; JP's 11/12 count was 6 with 1 for Seth. JP replied "Gucci."

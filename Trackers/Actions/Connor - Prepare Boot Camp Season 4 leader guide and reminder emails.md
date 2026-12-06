@@ -15,6 +15,7 @@ people:
   - "[[People/John Slye]]"
 blocked_by: []
 blocks: []
+flagged: "2026-12-06 — reason: no follow-up in 10 days"
 ---
 # 🥾 Connor: Prepare Boot Camp Season 4 leader guide and reminder emails
 
@@ -27,3 +28,6 @@ blocks: []
 
 ### 2026-11-26 (cloud 5am, agent hub)
 - Created from MSG-80 plan
+
+### 2026-12-06 (quick refresh, sweep)
+- Flagged: no follow-up in 10 days

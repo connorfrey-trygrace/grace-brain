@@ -1,7 +1,7 @@
 ---
 name: "🍽️ Connor: Prep the Sun 12/13 Curiosity Dinner after Sunday Night (host, food, headcount)"
 status: active
-priority: P3
+priority: P1
 owner: "Connor"
 added: 2026-12-02
 deadline: 2026-12-11
@@ -27,3 +27,6 @@ blocks: []
 
 ### 2026-12-03 (cloud 5am, agent hub)
 - Vault note created for the Notion task that had none
+
+### 2026-12-06 (quick refresh, sweep)
+- → priority: P3 → P1 (5 days to needs_by)

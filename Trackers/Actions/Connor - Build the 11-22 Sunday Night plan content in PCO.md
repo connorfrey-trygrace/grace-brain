@@ -36,7 +36,7 @@ blocks: []
 - **Source**: weekly SNL service-prep check, 2026-11-16 — `services_plan_items` on plan 92214545.
 - **Needs-by rationale**: Wednesday PCO cadence (Vacca renders Thursday AM).
 - **Notes**: Song links are not used (Connor, 11/11) — none of the worship items link a PCO song, which isn't a gap. Romans 8:38-39 matches the NIV.
-- **Related**: prior week [[Trackers/Actions/Connor - Build the 11-15 Sunday Night plan content in PCO]] · [[Trackers/Actions/Heather Noble - Deliver official Wreaths Across America graphic by Sun 11-15]] · [[Trackers/Actions/Connor - Submit Sunday Night QR landing-page comms request every Tuesday]]
+- **Related**: prior week [[Archive/Actions/Connor - Build the 11-15 Sunday Night plan content in PCO]] · [[Archive/Actions/Heather Noble - Deliver official Wreaths Across America graphic by Sun 11-15]] · [[Trackers/Actions/Connor - Submit Sunday Night QR landing-page comms request every Tuesday]]
 
 ### 2026-11-16 (weekly SNL service-prep check) — created
 - Plan 92214545 (Nov 22): 6 items, all Seth's worship (Worship header, Intro To Worship + Psalm 100, The Joy, New Song / Part 2, Scripture Reading Rom 8:38-39 + testimony, Relentless); last edited 11/13
