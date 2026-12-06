@@ -1,12 +1,12 @@
 ---
 name: "💵 Connor: Answer Cheryl Brew on 12/13 musician pay logistics"
-status: active
+status: closure-candidate
 priority: P2
 owner: "Connor Frey"
 added: 2026-12-06
 deadline:
 needs_by: 2026-12-09
-last_mentioned: "2026-12-05"
+last_mentioned: "2026-12-06"
 source: "Text from Cheryl Brew, 2026-12-05"
 projects:
   - "Sunday Night Launch"
@@ -20,7 +20,8 @@ blocks: []
 
 - [ ] Reply to Cheryl: OK to give her husband Connor's number; one invoice or one per musician; electronic or paper check.
 
-- **Status**: Active — Cheryl's questions unanswered as of the 12/6 4 AM scan. Steve sent her to Connor for pay [199934].
+- **Status**: Closure candidate — Connor answered all three questions by text 12/6 10:15–10:17 AM [200003, 200004 ME]. Verify: nothing further owed (template sent; Steve offered his own invoice template [200001]).
+- **Notes**: Steve says her name is spelled **Shirell**, not Cheryl (voice-to-text) [200001 THEM, 200005 ME]. Phone-Index/note titles still say Cheryl — Connor's call whether to rename.
 - **Needs-by rationale**: Settle before the 12/9 PCO deadline so the band isn't chasing it the week of 12/13.
 - **Related**: [[Trackers/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]]
 
@@ -28,3 +29,9 @@ blocks: []
 - 12/5 6:32 PM · Cheryl: Steve says pay goes through Connor; husband handles musicians [199934 THEM]
 - Asks: share Connor's number with husband? one invoice or individual? electronic or check? [199934]
 [Source: iMessage, Cheryl Brew (240-643-9451), 2026-12-05]
+
+### 2026-12-06 (agent-hub-visit-local, text) — closure candidate
+- 9:48 AM · Connor asked Steve Coy: one invoice vs individual; electronic vs check [199994, 199999 ME]
+- 10:06 AM · Steve: individual invoices; bill.com = electronic, else mailed check; offers template [200001 THEM]
+- 10:15–10:17 AM · Connor to Cheryl: OK to share number; sample invoice; individual invoices; bill.com electronic, else checks [200003, 200004 ME]
+[Source: iMessage, Steve Coy (757-310-2972) + Cheryl Brew (240-643-9451), 2026-12-06]

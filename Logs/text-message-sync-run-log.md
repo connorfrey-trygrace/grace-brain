@@ -462,3 +462,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-05 12:53 ET | agent-hub-visit-local noon: ROWID 199866–199887, 22 msgs; 2 Grace-relevant (Jeff Brady meetup underway; Maggie Dozier shared match.box mixer idea — report only); 0 created, 1 updated (Meet Jeff Brady → closure-candidate); 0 unresolved; elapsed 3m
 
 - 2026-12-06 04:16 ET | rowids 199888-199980 (91 in scope); 2 new action notes (Cheryl Brew musician pay; Jennifer Claffey cocoa cups); 0 closure candidates
+
+- 2026-12-06 12:37 ET | rowids 199981-200008 (28 in scope); 0 new action notes; 1 closure candidate (Cheryl Brew musician pay); Steve says name is Shirell (surfaced, not changed); Step 2b skipped (not first run today); Notion: 0 plans added, 0 FYIs; elapsed 3m
