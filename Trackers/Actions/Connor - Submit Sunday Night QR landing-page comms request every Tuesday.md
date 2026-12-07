@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-11-04
 deadline: 2026-12-08
 needs_by: none
-last_mentioned: "2026-12-03"
+last_mentioned: "2026-12-07"
 source: "Outlook, \"QR Code Request Each Tuesday\", Derek Adye, 2026-11-04"
 projects:
   - "Sunday Night Launch"
@@ -109,3 +109,7 @@ blocks: []
 
 ### 2026-12-06 (Connor, chat)
 - 12/13 request content: Curiosity Dinner 12/13 first (curiosity-dinner-dec26, right after the service); Winter Social Fri 12/18. Drop Inspira (past) and Boundaries. Jan Bible teaching needs no registration, so no tile. Submit via ClickUp Tue 12/8
+
+### 2026-12-07 (weekly SNL service-prep check)
+- No 12/13 send yet (Outlook since 12/2: only the 12/6 thread; channel is now ClickUp). Content change implied: Curiosity Dinner 12/13 first, drop Inspira + Boundaries (Connor, 12/6). Due Tue 12/8 (deadline already 12/8)
+[Source: Outlook 2026-12-02 → 12-07; PCO 1804248/92214548]
