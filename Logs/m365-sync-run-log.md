@@ -407,3 +407,5 @@ Log the line even when N=M=0 and K=J=0 — a logged "found nothing" run is exact
 - 2026-12-03 05:05 ET | 2026-12-03 cloud 5am: inbox 1 (Outlook reaction digest, Alexis on Henry Cloud thread; already tracked), sent 1 ([Test] Country Night self-send); 0 notes changed, 0 closed, dups 0, elapsed 8m
 
 - 2026-12-04 05:05 ET | 2026-12-04 5am cloud: inbox 10, sent 1; 2 notes updated (QR Tuesday, 1-24 Inspira); 0 closed; dups 0; elapsed 0m
+
+- 2026-12-07 05:04 ET | 2026-12-07 cloud 5am: inbox 8 (6 Brew invoice emails, Advent reading, 1 dup), sent 1; 2 notes updated; 0 closed, 1 closure-candidate (Cheryl Brew band); dups 0; elapsed 5m

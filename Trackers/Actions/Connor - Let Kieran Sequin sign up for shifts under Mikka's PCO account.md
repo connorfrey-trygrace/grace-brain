@@ -1,12 +1,13 @@
 ---
 name: "🙋 Connor: Let Kieran Sequin sign up for shifts under Mikka's PCO account"
-status: active
-priority: P1
+status: on-hold
+on_hold_since: "2026-12-05 — Connor (Notion note): on hold until we figure out how to schedule security volunteers; re-activate when that's settled"
+priority: P4
 owner: "Connor"
 added: 2026-11-30
 deadline: 2026-12-04
 needs_by: none
-last_mentioned: "2026-12-01"
+last_mentioned: "2026-12-05"
 source: "Text from Mikka Mendoza, 2026-11-29"
 projects:
   - "Sunday Night Launch"
@@ -19,7 +20,7 @@ blocks: []
 
 - [ ] Figure out how Kieran Sequin (tied to Mikka Mendoza's volunteer account) can be signed up for Sunday Night shifts.
 
-- **Status**: Active — Mikka replied 12/1 (sent Kieran's number); Connor re-activated it. Kieran now has his own number to reach him directly.
+- **Status**: On hold since 2026-12-05 — Connor: wait until we figure out how to schedule security volunteers.
 - **Source**: Text from Mikka Mendoza, 2026-11-29 (chat2660).
 - **Deadline rationale**: Connor committed to "later this week" [199537] → Fri 12/4.
 - **Priority rationale**: P1 by escalation window (deadline Fri 12/4); Kieran can serve meanwhile without being scheduled [199537].
@@ -48,3 +49,6 @@ blocks: []
 - 11:18 PM · Kieran (THEM): Derek connected him with Brian; interested in helping with evening security when available [199683]; 11:50 PM · Connor (ME): "perfect" [199684]
 - PCO-account question not addressed — status unchanged
 [Source: iMessage, Kieran Sequin (863-956-6801), 2026-12-01]
+
+### 2026-12-07 (cloud 5am, agent hub)
+- Mirrors Connor's 12-5 Notion note → status: active → on-hold; priority: P1 → P4
