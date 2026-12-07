@@ -115,4 +115,4 @@ blocks: []
 [Source: Outlook 2026-12-02 → 12-07; PCO 1804248/92214548]
 
 ### 2026-12-07 (Connor, chat → ClickUp)
-- 12/13 request filled in the ClickUp "Other Design Requests" form (Chrome tab): Curiosity Dinner first, keep Winter Social, drop Inspira + Boundaries; needed Thu 12/10; billing N/A. Not submitted — Connor clicks Submit
+- 12/13 request filled in the ClickUp "Other Design Requests" form (Chrome tab): Curiosity Dinner first, keep Winter Social, drop Inspira + Boundaries; needed Sat 12/12 (Connor); billing N/A. Not submitted — Connor clicks Submit

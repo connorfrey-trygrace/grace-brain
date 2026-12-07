@@ -40,3 +40,7 @@ blocks: []
 ### 2026-12-07 (quick refresh, text)
 - 9:36 AM · Curiosity Dinner dates on John's 3 PM call agenda [200081]
 [Source: iMessage, John Slye (571-334-6892), 2026-12-07]
+
+### 2026-12-07 (Connor, chat → Rock)
+- Rock 578: 3 of 12 seats, all paid $5 — Alexander Aurin (12/6 6:58 PM), Jeremy Jarman (12/7 12:40 PM), Shannon Coen (12/7 1:11 PM)
+[Source: trygrace.rockcloud.com/RegistrationInstance/578, 2026-12-07]

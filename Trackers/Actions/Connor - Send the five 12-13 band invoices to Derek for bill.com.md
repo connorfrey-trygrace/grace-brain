@@ -35,3 +35,4 @@ blocks: []
 ### 2026-12-07 (Connor, chat → Outlook Drafts)
 - Derek 10/1 email confirmed: "email all invoices to me"; forwarded invoices hide detail in bill pay
 - Draft to Derek ("12/13 band invoices"): OK to forward, or have the band re-send direct? In Drafts, not sent
+- Connor: ask Derek in person instead → item 1 on [[Agendas/2026-12-07 Connor–Derek Bi-weekly Sync Agenda]] (4 PM). Outlook draft not needed
