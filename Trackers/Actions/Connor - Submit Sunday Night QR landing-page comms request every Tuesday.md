@@ -113,3 +113,6 @@ blocks: []
 ### 2026-12-07 (weekly SNL service-prep check)
 - No 12/13 send yet (Outlook since 12/2: only the 12/6 thread; channel is now ClickUp). Content change implied: Curiosity Dinner 12/13 first, drop Inspira + Boundaries (Connor, 12/6). Due Tue 12/8 (deadline already 12/8)
 [Source: Outlook 2026-12-02 → 12-07; PCO 1804248/92214548]
+
+### 2026-12-07 (Connor, chat → ClickUp)
+- 12/13 request filled in the ClickUp "Other Design Requests" form (Chrome tab): Curiosity Dinner first, keep Winter Social, drop Inspira + Boundaries; needed Thu 12/10; billing N/A. Not submitted — Connor clicks Submit

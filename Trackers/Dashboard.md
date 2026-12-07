@@ -57,7 +57,7 @@ Health: 🔴 a P1 past its date or a flagged P1/P2 · 🟡 flagged, or a wait ov
 ## 🟢 Inspira
 
 **Connor's next actions**
-- P2 [[Trackers/Actions/Connor - Send Inspira the final 12-6 Country Night attendance|Send Inspira the final 12-6 Country Night attendance]] — next: Text the Inspira group the final Grace headcount for 12/6 Country Night
+- P3 [[Trackers/Actions/Inspira - Send Grace the final 12-6 Country Night attendance|Inspira: send Grace the final 12-6 Country Night attendance]] — waiting on Inspira
 
 **Waiting on others**
 - Maggie Dozier — [[Trackers/Actions/Connor - Submit comms request for 1-24 Inspira night|Submit comms request for 1-24 Inspira night]] · 10d

@@ -31,3 +31,7 @@ blocks: []
 
 ### 2026-12-07 (quick refresh, sweep)
 - Step 3.5: P2 → P1 (6 days to 12/13 needs_by)
+
+### 2026-12-07 (Connor, chat → Outlook Drafts)
+- Derek 10/1 email confirmed: "email all invoices to me"; forwarded invoices hide detail in bill pay
+- Draft to Derek ("12/13 band invoices"): OK to forward, or have the band re-send direct? In Drafts, not sent

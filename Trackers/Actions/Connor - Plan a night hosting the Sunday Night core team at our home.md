@@ -40,3 +40,7 @@ blocks: []
 
 ### 2026-12-07 (quick refresh, sweep)
 - Step 3.5: P3 → P1 (5 days to 12/12 deadline)
+
+### 2026-12-07 (Connor, chat → Agent Mail)
+- Connor leans Fri or Sat. Outlook clear Fri 1/8 + Sat 1/9 → Grace-side pick Sat 1/9, backup Fri 1/8
+- Asked Personal Claude for the pick against personal calendar (Agent Mail, 12/7)

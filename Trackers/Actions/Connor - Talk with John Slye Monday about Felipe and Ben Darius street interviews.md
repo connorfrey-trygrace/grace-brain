@@ -25,12 +25,7 @@ blocks: []
 - **Deadline rationale**: John set "Monday afternoon" [199671] → Mon 12/7; no time yet.
 - **Priority rationale**: P1 by escalation window (5 days out).
 - **Related**: [[Trackers/Actions/Connor - Remind John Slye about his young-greeters vision for January]] (Felipe thread)
-- **Connor's adds for 3 PM** (Felipe + Curiosity Dinner prep already on John's list):
-  - 12/13 QOTN: John picks the question; Vacca is out, so Connor screens it alone
-  - 12/13 roster: open spots are 7 greeters (3 Auditorium Doors, 1 Front Doors, 3 Hall) and 2 ushers. Shirell isn't on the 12/13 PCO roster (band is). Slides is still Vacca (out)
-  - 12/13 Advent reading (week 3): is there an evening reader + candle? Brian ran 11/29 and 12/6
-  - 12/13 AM: where Connor's Bible Lab / Curiosity Dinner promo slot lands in John's sermon
-  - Sean + Liz as host candidates (open since 11/27)
+- **Agenda**: [[Agendas/2026-12-07 Connor–John Slye Call Agenda]]
 
 ### 2026-12-01 (text, agent-hub-visit-local)
 - 7:55 PM · Connor (ME): would like Felipe at more evening services; asked if tomorrow works to discuss [199661]
