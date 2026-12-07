@@ -106,3 +106,6 @@ blocks: []
 - 9:26 AM · Heather asks Connor to submit weekly QR changes via ClickUp "Grace Comms Request - Other" form, not email
 - 9:28 AM · Connor agrees ("Can do")
 [Source: Outlook, "Re: Sunday Night QR landing page - 12/6", Heather Noble, 2026-12-03]
+
+### 2026-12-06 (Connor, chat)
+- 12/13 request content: Curiosity Dinner 12/13 first (curiosity-dinner-dec26, right after the service); Winter Social Fri 12/18. Drop Inspira (past) and Boundaries. Jan Bible teaching needs no registration, so no tile. Submit via ClickUp Tue 12/8

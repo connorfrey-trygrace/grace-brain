@@ -40,3 +40,7 @@ blocks: []
 - 1:49 PM · Brew (Shirell's husband, drums) asks Connor's email for invoices [200019 THEM]; 1:50 PM Connor sends it [200020 ME]
 - 1:56–1:58 PM · first 2 individual invoices arrive by email (template followed)
 [Source: iMessage, William Brew (202-210-2905), 2026-12-06; Outlook, 2026-12-06]
+
+### 2026-12-06 (email history, chat)
+- Routing found: Jen Lonero 9/23 → send approvals to graceccbills@bill.com; Derek 10/1 (to Seth, cc Connor) → vendors email invoices to derek.adye@trygrace.org, since forwarded invoices hide detail in bill pay. Jen sets up payment in bill.com; Derek authorizes (Derek 9/2)
+[Source: Outlook, "Re: You received a new invoice (#02367)" 2026-09-23; "Re: Invoice Confirmation" 2026-10-01]
