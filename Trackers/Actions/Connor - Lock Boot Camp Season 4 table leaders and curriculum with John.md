@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-26
 deadline: none
 needs_by: 2026-12-16
-last_mentioned: "2026-12-01"
+last_mentioned: "2026-12-07"
 source: "Agent Mail MSG-80 from Personal Claude (Connor's 11/25 ask); plan in [[Events/2027-01-20-Boot-Camp-Season-4/2027-01-20-Boot-Camp-Season-4]]"
 projects:
   - "Boot Camp Season 4"
@@ -45,3 +45,7 @@ blocks: []
 ### 2026-12-01 (quick refresh, email)
 - 1:48 PM · Connor → John: happy to let John handle the 1/6 room (Callie) + leader email; Connor on standby
 [Source: Outlook Sent Items, "Re: Sunday Night + Boot Camp - a few open items", 2026-12-01]
+
+### 2026-12-07 (quick refresh, text)
+- 9:36 AM · 1/6 leader dinner on John's 3 PM call agenda [200081]
+[Source: iMessage, John Slye (571-334-6892), 2026-12-07]

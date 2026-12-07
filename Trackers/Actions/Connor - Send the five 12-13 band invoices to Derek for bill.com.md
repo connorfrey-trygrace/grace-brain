@@ -1,0 +1,33 @@
+---
+name: "🧾 Connor: Send the five 12/13 band invoices to Derek for bill.com"
+status: active
+priority: P1
+owner: "Connor Frey"
+added: 2026-12-07
+deadline:
+needs_by: 2026-12-13
+last_mentioned: "2026-12-07"
+source: "Outlook, William Brew invoices, 2026-12-06"
+projects:
+  - "Sunday Night Launch"
+people:
+  - "[[People/Connor Frey]]"
+  - "[[People/Derek Adye]]"
+  - "[[People/Steve Coy]]"
+blocked_by: []
+blocks: []
+---
+# 🧾 Connor: Send the five 12/13 band invoices to Derek for bill.com
+
+- [ ] Get the 5 invoices to derek.adye@trygrace.org — William, Shirell (2:12 PM copy), Jonathan Mark, Fred Mason III (corrected 5:14 PM copy), Jason Seiler; $200 each, $1,000
+
+- **Notes**: Routing per Derek 10/1 — vendors email invoices to Derek directly (forwarded invoices hide detail in bill pay); Jen sets up bill.com, Derek authorizes. These came to Connor instead.
+- **Needs-by rationale**: before the band plays 12/13.
+- **Related**: [[Trackers/Actions/Connor - Answer Cheryl Brew on 12-13 musician pay logistics]] · [[Trackers/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]]
+
+### 2026-12-07 (quick refresh, email) — created
+- 12/6 1:56–7:08 PM · William Brew emails 5 individual invoices to Connor; none forwarded yet
+[Source: Outlook, William Brew invoices, 2026-12-06]
+
+### 2026-12-07 (quick refresh, sweep)
+- Step 3.5: P2 → P1 (6 days to 12/13 needs_by)

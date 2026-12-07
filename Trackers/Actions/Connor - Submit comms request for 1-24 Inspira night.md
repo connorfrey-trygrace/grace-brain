@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-27
 deadline: none
 needs_by: 2026-12-13
-last_mentioned: "2026-12-04"
+last_mentioned: "2026-12-07"
 waiting_on: "Maggie Dozier since 2026-11-27 — 1/24 Momence link"
 source: "Connor, chat 2026-11-27 — dashboard review (Inspira had no task for 1/24)"
 workstream: "Inspira"
@@ -43,3 +43,7 @@ blocks: []
 
 ### 2026-12-06 (cloud 5am, agent hub)
 - → priority: P2 → P1 (needs_by within 7 days)
+
+### 2026-12-07 (quick refresh, text)
+- 12/6 10:26 PM · Maggie: 12/6 went great, "run it back Jan 24" [200072] — Momence link still not received
+[Source: iMessage, Inspira group (chat2595), 2026-12-06]

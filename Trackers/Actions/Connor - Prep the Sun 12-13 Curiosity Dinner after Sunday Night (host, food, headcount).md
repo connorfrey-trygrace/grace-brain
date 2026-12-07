@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-12-02
 deadline: 2026-12-11
 needs_by: 2026-12-11
-last_mentioned: "2026-12-03"
+last_mentioned: "2026-12-07"
 source: "Added by Personal Claude from the Grace Calendar (Notion task 109, 2026-12-02); vault note created by cloud 5am run 2026-12-03"
 projects:
   - "Sunday Night Launch"
@@ -36,3 +36,7 @@ blocks: []
 
 ### 2026-12-07 (Rock)
 - Invite email + SMS (from SMS Pipeline) submitted to Grace Young Professionals (338), both pending Rock approval
+
+### 2026-12-07 (quick refresh, text)
+- 9:36 AM · Curiosity Dinner dates on John's 3 PM call agenda [200081]
+[Source: iMessage, John Slye (571-334-6892), 2026-12-07]

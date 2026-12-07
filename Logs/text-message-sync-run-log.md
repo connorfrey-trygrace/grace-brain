@@ -468,3 +468,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-06 14:05 ET | ROWID 200009→200022 (14 msgs, 12/06 12:35–1:53 PM) · Brew pay + band notes appended; Phone-Index +William Brew (202-210-2905) · open: Derek 'milk inventory' context · elapsed 0.8m
 
 - 2026-12-07 05:19 ET | ROWID 200023→200074 (50 msgs, 12/06 2:18–10:26 PM) · Brew band logistics appended; cocoa note → closure-candidate; +action Seth recap meeting; Launch-Log 12/6 debrief · surfaced: Brian Parker filming policy, Inspira Jan 24 (no plan note) · elapsed 38m
+
+- 2026-12-07 11:58 ET | quick refresh | ROWID 200075–200091 · 17 scanned, 9 Grace-relevant (Steve Coy 12/13 PM set; John 3pm agenda; Inspira recap + numbers ask) · 1 new (Inspira attendance), 6 appends, 0 closures · 0 unresolved | elapsed 1m

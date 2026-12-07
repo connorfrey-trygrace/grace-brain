@@ -1,7 +1,7 @@
 ---
 name: "💬 Connor: Plan a night hosting the Sunday Night core team at our home"
 status: active
-priority: P3
+priority: P1
 owner: "Connor"
 added: 2026-11-19
 deadline: 2026-12-12
@@ -37,3 +37,6 @@ blocks: []
 ### 2026-12-05 (cloud 5am, agent hub)
 - Connor edited Notion #85 by hand 12/4 (Due 12/12, Status Inbox)
 - → deadline: none → 2026-12-12
+
+### 2026-12-07 (quick refresh, sweep)
+- Step 3.5: P3 → P1 (5 days to 12/12 deadline)

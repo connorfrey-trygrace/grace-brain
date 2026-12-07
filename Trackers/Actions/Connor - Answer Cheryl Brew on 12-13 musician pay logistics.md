@@ -1,12 +1,12 @@
 ---
 name: "💵 Connor: Answer Cheryl Brew on 12/13 musician pay logistics"
-status: closure-candidate
+status: completed
 priority: P2
 owner: "Connor Frey"
 added: 2026-12-06
 deadline:
 needs_by: 2026-12-09
-last_mentioned: "2026-12-06"
+last_mentioned: "2026-12-07"
 source: "Text from Cheryl Brew, 2026-12-05"
 projects:
   - "Sunday Night Launch"
@@ -15,12 +15,13 @@ people:
   - "[[People/Steve Coy]]"
 blocked_by: []
 blocks: []
+resolved: 2026-12-07
 ---
 # 💵 Connor: Answer Cheryl Brew on 12/13 musician pay logistics
 
-- [ ] Reply to Cheryl: OK to give her husband Connor's number; one invoice or one per musician; electronic or paper check.
+- [x] Reply to Cheryl: OK to give her husband Connor's number; one invoice or one per musician; electronic or paper check.
 
-- **Status**: Closure candidate — Connor answered all three questions by text 12/6 10:15–10:17 AM [200003, 200004 ME]. Verify: nothing further owed (template sent; Steve offered his own invoice template [200001]).
+- **Status**: **Completed 2026-12-07** — Connor answered all three questions 12/6 [200003, 200004]; band followed the template (5 individual invoices). Forwarding to Derek tracked in [[Trackers/Actions/Connor - Send the five 12-13 band invoices to Derek for bill.com]].
 - **Notes**: Steve says her name is spelled **Shirell**, not Cheryl (voice-to-text) [200001 THEM, 200005 ME]. Phone-Index/note titles still say Cheryl — Connor's call whether to rename.
 - **Needs-by rationale**: Settle before the 12/9 PCO deadline so the band isn't chasing it the week of 12/13.
 - **Related**: [[Trackers/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]]
@@ -44,3 +45,8 @@ blocks: []
 ### 2026-12-06 (email history, chat)
 - Routing found: Jen Lonero 9/23 → send approvals to graceccbills@bill.com; Derek 10/1 (to Seth, cc Connor) → vendors email invoices to derek.adye@trygrace.org, since forwarded invoices hide detail in bill pay. Jen sets up payment in bill.com; Derek authorizes (Derek 9/2)
 [Source: Outlook, "Re: You received a new invoice (#02367)" 2026-09-23; "Re: Invoice Confirmation" 2026-10-01]
+
+### 2026-12-07 (quick refresh, email)
+- 12/6 2:12–7:08 PM · remaining invoices arrive → 5/5 in, $1,000
+- → status: closure-candidate → completed
+[Source: Outlook, William Brew invoices, 2026-12-06]

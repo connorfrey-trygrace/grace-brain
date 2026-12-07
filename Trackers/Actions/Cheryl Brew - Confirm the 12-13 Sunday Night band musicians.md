@@ -1,12 +1,12 @@
 ---
 name: "🎸 Cheryl Brew: Confirm the 12/13 Sunday Night band musicians"
-status: closure-candidate
+status: completed
 priority: P1
 owner: "Cheryl Brew"
 added: 2026-12-02
 deadline: 2026-12-13
 needs_by: 2026-12-09
-last_mentioned: "2026-12-06"
+last_mentioned: "2026-12-07"
 waiting_on: "Cheryl Brew since 2026-12-02 — lining up musicians (husband on drums); said she'll report back"
 source: "Text from Cheryl Brew, 2026-12-02"
 projects:
@@ -18,14 +18,14 @@ people:
   - "[[People/Steve Coy]]"
 blocked_by: []
 blocks: []
+resolved: 2026-12-07
 ---
 # 🎸 Cheryl Brew: Confirm the 12/13 Sunday Night band musicians
 
-- [ ] Cheryl confirms the full 12/13 band (Seth out) and tells Connor.
+- [x] Cheryl confirms the full 12/13 band (Seth out) and tells Connor.
 
-- **Status**: Waiting on Cheryl — confirmed as 12/13 leader by Connor; band budget OK'd by Derek. No chase set: she said she'll report back.
+- **Status**: **Completed 2026-12-07** — all 5 musicians named via individual invoices (William drums, Shirell vocals, Jonathan Mark bass, Fred Mason III keys, Jason Seiler guitar), $1,000.
 - **Needs-by rationale**: Sunday Night PCO due Wednesday 12/9 (guest worship leader → Connor enters worship items).
-- **Closure candidate (2026-12-04 text scan)**: Cheryl confirmed a 4-piece band + herself for 12/13 [199769]; $200/person agreed [199779 ME, 199781 THEM]. Verify: names received, and answer her open question — submit names to Connor or Steve? [199781]
 - **Related**: [[Trackers/Actions/John Slye - Find a replacement Sunday Night worship leader for 12-13]]
 
 ### 2026-12-02 (quick refresh, text) — created
@@ -56,3 +56,12 @@ blocks: []
 - 3:05 PM · Connor proposes 3:30 arrival, rehearse by 4, non-worship run-through pushed to 5 [200029 ME]; 4:04 PM Brew: 3:30 works, confirming with band [200030 THEM]
 - Band locking Christmas songs 12/6 evening [200028 THEM] — worship items for PCO 12/13 still due Wed 12/9
 [Source: iMessage, William Brew (202-210-2905), 2026-12-06]
+
+### 2026-12-07 (quick refresh, email + text)
+- 12/6 2:12 PM · Shirell invoice re-sent (vocals, $200)
+- 12/6 4:03 PM · Jonathan Mark (bass) $200
+- 12/6 5:14 PM · Fred Mason III (keys) $200 — corrected copy supersedes 5:12 PM
+- 12/6 7:08 PM · Jason Seiler (guitar) $200 → 5/5 in, $1,000
+- 9:56 AM · Steve Coy relays the 4-song set [200086] (see 12-13 PCO note)
+- → status: closure-candidate → completed
+[Source: Outlook, William Brew invoices, 2026-12-06; iMessage, Steve Coy (757-310-2972), 2026-12-07]

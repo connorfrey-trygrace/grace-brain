@@ -35,3 +35,9 @@ blocks: []
 ### 2026-12-07 (weekly SNL service-prep check) — created
 - Plan 92214548 (Dec 13): 1 item — "Worship" header, no description, no song → checks 1–5 all open
 [Source: PCO Services 1804248, plan 92214548]
+
+### 2026-12-07 (quick refresh, text)
+- 6:09 AM · Steve Coy: Shirell wants the 12/13 PM music in PCO; Steve lacks PM access [200075, 200080]
+- 9:38 AM · Connor: Brian is best [200082]; 9:53 AM Steve: done, uploading today [200084]
+- 9:56 AM · Set: O Come O Come Emmanuel · What Child Is This? · O Holy Night · Holy Forever [200086]
+[Source: iMessage, Steve Coy (757-310-2972), 2026-12-07]

@@ -7,7 +7,7 @@ added: 2026-12-02
 deadline: 2026-12-07
 needs_by: none
 meeting: "2026-12-07 15:00"
-last_mentioned: "2026-12-02"
+last_mentioned: "2026-12-07"
 source: "Text from John Slye, 2026-12-01"
 projects:
   - "Sunday Night Launch"
@@ -40,3 +40,7 @@ blocks: []
 
 ### 2026-12-06 (Connor, chat → Outlook)
 - 14:18 · Added "Call with John Slye" to Outlook, Mon 12/7 3–4 PM (no invite sent)
+
+### 2026-12-07 (quick refresh, text)
+- 9:36 AM · John's agenda for 3 PM: Bible Lab / Curiosity Dinner / dancing dates; churchwide broadcast text per Bible Lab or 6pm food; greeters; 12/13 music; Revelation street interviews; 1/6 Boot Camp leader dinner — asks Connor to add items [200081]
+[Source: iMessage, John Slye (571-334-6892), 2026-12-07]

@@ -769,3 +769,4 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 
 - 2026-12-06 (text) · 12/6 debrief: 90 in attendance; hot cocoa well received, will repeat (200065 ME to Slyes); audio great once Alexis's mic was found ~4:45 (200058 ME to JP); Seth used only his guitar (200063 Joel)
 - 2026-12-06 3:05–4:04 PM (text) · 12/13 band (Brew): 3:30 arrival, rehearse 4, Christmas music only, no closing song (200027, 200029 ME; 200030)
+- 2026-12-06 4:27 PM (email) · Brian sent 12/6 Advent reader script (wk 2, Candle of Peace; reader name blank) [Outlook, "12/6 Advent Reading"]
