@@ -49,3 +49,10 @@ blocks: []
 - 1:53 PM · Connor asks Brew (Shirell's husband, drums) what rehearsal time the band needs [200022 ME] — no reply yet
 - 1:56–1:58 PM · William Brew emails invoices: William (drums) $200, Shirell (vocals) $200 for 12/13 — 2 of 5 so far
 [Source: iMessage, William Brew (202-210-2905), 2026-12-06; Outlook, "William Brew's Invoice for 12/13/26 6p" / "Shirell Brew Invoice 12/13/26 6p", 2026-12-06]
+
+### 2026-12-07 (agent-hub-visit-local, text)
+- 12/6 2:34 PM · Brew: set ~45–60 min incl. setup + play; 2 invoices sent, waiting on 3 home addresses [200025 THEM]
+- 2:46 PM · Connor: Christmas music only; no closing song required [200027 ME]
+- 3:05 PM · Connor proposes 3:30 arrival, rehearse by 4, non-worship run-through pushed to 5 [200029 ME]; 4:04 PM Brew: 3:30 works, confirming with band [200030 THEM]
+- Band locking Christmas songs 12/6 evening [200028 THEM] — worship items for PCO 12/13 still due Wed 12/9
+[Source: iMessage, William Brew (202-210-2905), 2026-12-06]

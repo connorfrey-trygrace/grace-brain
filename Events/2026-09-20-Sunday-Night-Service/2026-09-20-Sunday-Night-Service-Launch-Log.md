@@ -766,3 +766,6 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-12-01 10:59 PM → 12/2 12:26 AM ET (email) · Connor asked Kay to rename Rock form 'Evening Volunteering Interest Form' (volunteer confusion); Kay confirmed done 12/2 12:04 AM; PCO: Joel Osmandjian confirmed Audio 12/6
 
 - 2026-12-04 4:51 PM (email) · Seth confirmed Acoustic Guitar 12/20 (PCO 93289804)
+
+- 2026-12-06 (text) · 12/6 debrief: 90 in attendance; hot cocoa well received, will repeat (200065 ME to Slyes); audio great once Alexis's mic was found ~4:45 (200058 ME to JP); Seth used only his guitar (200063 Joel)
+- 2026-12-06 3:05–4:04 PM (text) · 12/13 band (Brew): 3:30 arrival, rehearse 4, Christmas music only, no closing song (200027, 200029 ME; 200030)

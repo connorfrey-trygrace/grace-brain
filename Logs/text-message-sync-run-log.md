@@ -466,3 +466,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-06 12:37 ET | rowids 199981-200008 (28 in scope); 0 new action notes; 1 closure candidate (Cheryl Brew musician pay); Steve says name is Shirell (surfaced, not changed); Step 2b skipped (not first run today); Notion: 0 plans added, 0 FYIs; elapsed 3m
 
 - 2026-12-06 14:05 ET | ROWID 200009→200022 (14 msgs, 12/06 12:35–1:53 PM) · Brew pay + band notes appended; Phone-Index +William Brew (202-210-2905) · open: Derek 'milk inventory' context · elapsed 0.8m
+
+- 2026-12-07 05:19 ET | ROWID 200023→200074 (50 msgs, 12/06 2:18–10:26 PM) · Brew band logistics appended; cocoa note → closure-candidate; +action Seth recap meeting; Launch-Log 12/6 debrief · surfaced: Brian Parker filming policy, Inspira Jan 24 (no plan note) · elapsed 38m
