@@ -2,7 +2,7 @@
 title: Curiosity Dinner 12/13 — YP Rock message draft
 date: 2026-12-06
 event: Sunday Night Service
-status: draft
+status: email + SMS submitted (pending Rock approval)
 send_date: 2026-12-07
 based_on: "[[Events/2026-09-20-Sunday-Night-Service/2026-10-18-Dinner-for-12-YP-Rock-Message-Draft]] (sent 10/13; the 10/18 dinner filled)"
 sources: trygrace.org/registration/curiosity-dinner-dec26 (live page, 2026-12-06); Rock instance 578 (12 seats, $5, closes 12/13, 0 registered 12/6); Callie 11/30 (Noodles & Co pasta + garden salad); Connor 11/13 Rock request (7:30 PM, Flex Room)
@@ -42,3 +42,9 @@ Curiosity Dinner after the service this Sun 12/13, 7:30 PM at Grace. 12 seats, r
 - Adds where and what's for dinner, so a first-timer can picture the night
 - Pastor John mentioned casually: joining to share his thoughts and ask his own questions
 - Swaps "Claim your seat today!" for a bring-a-friend ask, which doubles reach on a 12-seat event
+
+## Send log
+
+- 2026-12-07 11:44 ET · Email submitted in Rock: "Curiosity Dinner 12/13 invite - YP email", Grace Young Professionals list, 338 recipients, Default template, Bulk on, send immediately. Rock returned "submitted for approval", so not delivered yet
+- SMS not created: the From number has to be chosen (options: Pastor's sermon, Derek, Women, Groups, Teams, Music, Children, Youth (Matt), SMS Pipeline)
+- 2026-12-07 11:47 ET · SMS submitted in Rock: "Curiosity Dinner 12/13 invite - YP SMS", from SMS Pipeline (+15712002028), Grace Young Professionals, 338 recipients, send immediately; 172 chars = 2 segments. Rock: "submitted for approval"

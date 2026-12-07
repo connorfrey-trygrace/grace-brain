@@ -33,3 +33,6 @@ blocks: []
 
 ### 2026-12-06 (Rock)
 - 14:18 · Rock instance 578 (trygrace.rockcloud.com/RegistrationInstance/578): 0 registrants / 12 seats; open 11/27 → 12/13; $5. Menu: Noodles & Co (pasta + salad), per Callie 11/30
+
+### 2026-12-07 (Rock)
+- Invite email + SMS (from SMS Pipeline) submitted to Grace Young Professionals (338), both pending Rock approval
