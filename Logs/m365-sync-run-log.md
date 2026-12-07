@@ -415,3 +415,5 @@ Log the line even when N=M=0 and K=J=0 — a logged "found nothing" run is exact
 - 2026-12-06 14:05 ET | inbox 13 / sent 2 (15) · window 12/03 04:35 → 12/06 14:03 ET · notes touched: QR Tuesday (ClickUp form), Inspira blast draft (approved/delivered), Brew band (invoices 2/5), Boot Camp S4 (food ratio) · 0 auto-closes · 0 YP cards · elapsed 1.4m
 
 - 2026-12-07 11:58 ET | quick refresh | inbox 9 / sent 0 · window 12/06 13:33 → 12/07 11:55 ET · Brew band 5/5 invoices ($1,000) → 2 auto-closes (musicians, pay logistics); NEW invoices→Derek, NEW Nov CC coding (due 12/10); Launch-Log +1 (12/6 Advent script) · dups 2 · 0 YP cards · OK | elapsed 2m
+
+- 2026-12-07 17:32 ET | quick refresh Phase 2 — window 11:25–17:20 ET; inbox 8 / sent 6; 4 notes updated, 1 closed (band invoices → bill.com; Shirell double-forward flagged); elapsed ~12 min

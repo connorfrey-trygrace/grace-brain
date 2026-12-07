@@ -35,6 +35,8 @@ tags: [person, grace-staff]
 - [[Transcripts/2026-09-25 16.03 Derek Sync — Sunday Night Week 1 Debrief & Chair Plan]] — week-1 debrief; he's taking the chair reset to custodial and pointed Connor to Brian Sulc for security
 - [[Transcripts/2026-10-07 17.09 Connor–Derek Weekly Sync — 160 Attendance, Host Pool & Survey Sundays]]: flagged the 10/11 and 10/18 church-wide survey at Sunday Night, added Connor to sermonoutline@, told him to talk to Jennifer about Emily and to work security through Brian Parker, gave the Callie YP update, and assigned the Deep and Wide service-flow skim
 - [[Transcripts/2026-10-26 17.04 Connor–Derek Bi-weekly Sync — Baptism, Tony Visit, Lighting & Dinners]]
+- [[Transcripts/2026-11-25 17.17 Connor–Derek Bi-weekly Sync — Host Vetting, Survey Data & Advent Invites]] — host vetting (Kaymin carefully, Cam yes, Sean/Liz hold), reimbursed post-service meal play + secret shoppers, survey data/Kay respondent list, Advent dress-up + invite cards, 10:15 rebalancing from 11/29
+- [[Transcripts/2026-12-07 17.16 Connor–Derek Bi-weekly Sync — Selfie-Stick Policy & Band Invoices]] — ⚠️ truncated recording (only Connor's side after ~4 min; Derek's Zoom AI notes exist). Selfie-stick policy, 12/13 band invoices
 
 ## Agendas
 - [[Agendas/2026-06-16 Connor–Derek Weekly Sync Agenda]] · [[Agendas/2026-06-16 John–Derek–Connor Check-in Agenda]] · [[Agendas/2026-06-25 4th Service Worship Download Agenda]]

@@ -472,3 +472,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-07 11:58 ET | quick refresh | ROWID 200075–200091 · 17 scanned, 9 Grace-relevant (Steve Coy 12/13 PM set; John 3pm agenda; Inspira recap + numbers ask) · 1 new (Inspira attendance), 6 appends, 0 closures · 0 unresolved | elapsed 1m
 
 - 2026-12-07 12:09 ET | agent-hub-visit-local (noon) | ROWID 200091 → 200091 · 0 new · no changes · calendar step skipped (4 AM ran today)
+
+- 2026-12-07 17:32 ET | quick refresh | ROWID 200092–200142 · 42 scanned, 6 Grace-relevant (12/13 slides op: Becky tentative, Brian checking; Inspira ~100 final; Curiosity SMS delivered; Jan trivia theme; John call; unnamed event Q from Callie) · 0 new, 4 appends, 1 closure candidate (Inspira attendance) · 1 unresolved (571-200-2028, likely Rock SMS sender) | elapsed <1m

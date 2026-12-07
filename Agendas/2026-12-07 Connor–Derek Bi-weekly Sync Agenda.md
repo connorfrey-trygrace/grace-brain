@@ -69,7 +69,7 @@ participants:
 ---
 
 ## Notes
-*(fill in live)*
+- #1 discussed; #2–#5 not captured (recording incomplete). Source: [[Transcripts/2026-12-07 17.16 Connor–Derek Bi-weekly Sync — Selfie-Stick Policy & Band Invoices]]
 
 ---
 

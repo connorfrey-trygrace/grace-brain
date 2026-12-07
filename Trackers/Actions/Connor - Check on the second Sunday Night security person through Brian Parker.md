@@ -69,3 +69,7 @@ blocks: []
 
 ### 2026-12-02 (Connor, chat)
 - Connor: connecting Kieran with Sulc is between Brian Parker and Sulc, not Connor — no Connor action
+
+### 2026-12-07 (transcript)
+- Selfie-stick person didn't come 12/6; Derek: staff mobilized to get a policy in place; Brian briefed Connor at the door. Policy owner/status not captured (recording incomplete). Status unchanged
+[Source: [[Transcripts/2026-12-07 17.16 Connor–Derek Bi-weekly Sync — Selfie-Stick Policy & Band Invoices]]]

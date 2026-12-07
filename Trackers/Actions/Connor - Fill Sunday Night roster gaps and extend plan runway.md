@@ -180,3 +180,12 @@ blocks: []
 - Unconfirmed: Simba (Host 12/13, 12/20), Brandon (Host 12/13), Vacca (Slides 12/13 — he's out; see slides-operator note). No declines
 - → deadline: 2026-12-06 → 2026-12-13 · → needs_by: 2026-12-02 → 2026-12-09
 [Source: PCO Services 1804248, plans 92214548, 93289804, 93638916]
+
+### 2026-12-07 (transcript)
+- Connor to John: 12/13 hosts Brandon + Simba; Jean Paul back on sound; band = Cheryl + William Brew + 3 outside musicians
+[Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]]
+
+### 2026-12-07 (quick refresh, email)
+- 2:19 PM · Renae Mittelmeier declined Auditorium Doors 12/20 (PCO); 12/20 Greeters gap unchanged
+- 5:16 PM · William Brew IV confirmed Drums 12/13 (PCO) — band now partly in PCO
+[Source: Outlook Inbox, PCO decline (×2) + confirm notices, 2026-12-07]

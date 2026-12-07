@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-26
 deadline: none
 needs_by: 2027-01-06
-last_mentioned: "2026-12-06"
+last_mentioned: "2026-12-07"
 source: "Agent Mail MSG-80 from Personal Claude (Connor's 11/25 ask); plan in [[Events/2027-01-20-Boot-Camp-Season-4/2027-01-20-Boot-Camp-Season-4]]"
 projects:
   - "Boot Camp Season 4"
@@ -35,3 +35,9 @@ blocks: []
 ### 2026-12-06 (email)
 - John Slye fwd'd Derek/Callie thread: fall Boot Camp meal donations $2,204 (57 gifts, 38 donors) vs ~$5,600 dinner spend; Anna asked for Alpha cost
 - John: "under half… brainstorm how to improve" — food funding for Season 4 now an open question
+
+### 2026-12-07 (transcript)
+- John sends the 1/6 roundup invite himself → [[Trackers/Actions/John Slye - Send the 1-6 Boot Camp leader roundup invitation]]
+- Food headcount: Rock group roster (~70) is a poor indicator of attendance (Connor)
+- S4 starts 1/20, skips Ash Wednesday (confirmed)
+[Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]]

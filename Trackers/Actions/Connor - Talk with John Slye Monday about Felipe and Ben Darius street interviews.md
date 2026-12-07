@@ -1,6 +1,7 @@
 ---
 name: "📞 Connor: Talk with John Slye Monday (12/7) about Felipe + Ben Darius street interviews"
-status: active
+status: completed
+resolved: 2026-12-07
 priority: P1
 owner: "Connor"
 added: 2026-12-02
@@ -26,6 +27,7 @@ blocks: []
 - **Priority rationale**: P1 by escalation window (5 days out).
 - **Related**: [[Trackers/Actions/Connor - Remind John Slye about his young-greeters vision for January]] (Felipe thread)
 - **Agenda**: [[Agendas/2026-12-07 Connor–John Slye Call Agenda]]
+- **Status**: **Completed 2026-12-07** — call held 3 PM; follow-on work → [[Trackers/Actions/Connor - Shape the Revelation street-interview plan]]
 
 ### 2026-12-01 (text, agent-hub-visit-local)
 - 7:55 PM · Connor (ME): would like Felipe at more evening services; asked if tomorrow works to discuss [199661]
@@ -45,3 +47,11 @@ blocks: []
 ### 2026-12-07 (quick refresh, text)
 - 9:36 AM · John's agenda for 3 PM: Bible Lab / Curiosity Dinner / dancing dates; churchwide broadcast text per Bible Lab or 6pm food; greeters; 12/13 music; Revelation street interviews; 1/6 Boot Camp leader dinner — asks Connor to add items [200081]
 [Source: iMessage, John Slye (571-334-6892), 2026-12-07]
+
+### 2026-12-07 (transcript)
+- Call held. John: street interviews on Revelation (Felipe + Ben Darias), plus a lobby interview "studio" around series weeks 3–4
+- Goal agreed: collect people's thoughts on Revelation, lower guards before the series
+- Connor suggested Will (improv, social following); John liked it
+- Felipe at more evenings: Connor needs to see him attend Sunday Night first
+- → status: active → completed · follow-on → [[Trackers/Actions/Connor - Shape the Revelation street-interview plan]]
+[Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]]

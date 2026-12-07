@@ -6,7 +6,7 @@ owner: "Kay Carter-Corker"
 added: 2026-09-23
 deadline: none
 needs_by: none
-last_mentioned: "2026-09-25"
+last_mentioned: "2026-12-07"
 source: "Transcript, Adult Attendance Metrics Zoom (Connor + Kay), 2026-09-23 4:00 PM"
 projects:
   - "Boot Camp Fall Relaunch"
@@ -41,3 +41,9 @@ blocks: []
 
 ### 2026-10-08 (text)
 - Wk 3 (9/30) = 55 and Wk 4 (10/7) = 53 collected by text → [[Events/2026-09-16-Boot-Camp-Fall-Relaunch/2026-09-16-Boot-Camp-Attendance]]
+
+### 2026-12-07 (transcript)
+- Connor to John: Kay was to consult Derek, Brian and Alexis on Boot Camp in small-group metrics; table headcounts simplest; table leaders should be consulted before any per-table groups
+- Connor will resurface it with Kay
+- John: open to whatever's simple
+[Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]]

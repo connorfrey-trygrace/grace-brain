@@ -30,6 +30,8 @@ participants:
   - "[[People/Brian Sulc]]"
   - "[[People/Simba Kanjanda]]"
   - "[[People/Good Noodles]]"
+  - "[[People/Sean Liesegang]]"
+  - "[[People/Liz Goodiel]]"
 ---
 
 # 🙏 Sunday Night Service Launch
@@ -319,6 +321,9 @@ Connor walked the full morning-service component list and proposed what's in or 
 > - **Service length** — partially set: longer/slower (worship ~20–22 min); total target duration still open.
 > - **Q&A persistence — should questions persist through the app/website?** *(2026-09-02, text)* Connor: already discussed with Derek making submitted questions persist somewhere accessible via the app/website rather than disappearing after the night. Flagged as a longer-term idea, not urgent — no owner, no date. [Source: Text, Connor → group ("Dream team" message), 2026-09-02]
 > - **YP-ministry flywheel** *(Derek 6/23)* — what's the first post-service hangout, who hosts it, and on-site vs. third-party venue (e.g. a "Sunday-night" game night vs. Punch Bowl Social at 8:30)? Open by design; sequenced **after** the fourth-service format experiments so committed regulars and "magnetic" hosts can be identified first.
+> - **Host pipeline — names and who gets them** *(John call 2026-12-07)* — John wants the names of two Colombian women in the women's cohort (they know Felipe Gomez; "superstars") and suggested asking Derek Adye who the cohort standouts are. No owner named. Prospects so far: Cameron Wagner (go), Cayman (possibly the Kaymin Dixon from the 11/25 Derek sync; unverified), Felipe Gomez, Jacob Garcia, John Farah. Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]
+> - **Greeter refresh — no owner** *(John call 2026-12-07)* — John wants young, energetic greeters alongside the older crew (Peter Erbland, Brian Wilson, Bobby, David), mornings and nights, plus directional signage: sidewalk between True Food and Ted's (Brian Wilson's ask) and a banner on garage level 3. John offered to help; no one took it.
+> - **Spring dating event / mixer** *(John call 2026-12-07)* — John plans a spring speaker with a big social following; the open problem is a non-awkward mixer (AI-matching idea; Maggie's matching software went to Callie Taylor). Connor suggested setting an internal target date; none set.
 >
 > *Resolved 2026-06-16 (see Launch Scope): country line dancing is now one of several experimental add-ons rather than a standalone yes/no; translation, "New to Grace," guest services table, prayer team, police/security, Grace Kids, coffee bar, and newcomers lunch all settled as deferred/out for launch.*
 
@@ -401,6 +406,32 @@ Use [[Workflows/Internal-Event-Checklist]] — copy in at active status (by ~Sep
 
 ---
 
+## 🧭 Hosts, survey data + Advent — Derek sync 2026-11-25
+
+Source: [[Transcripts/2026-11-25 17.17 Connor–Derek Bi-weekly Sync — Host Vetting, Survey Data & Advent Invites]]
+- **Host vetting**: no formal policy; Derek removes barriers. Kaymin Dixon: try once, carefully. Cameron Wagner: yes. Jacob Garcia suggested (Derek offered to tap him). Sean Liesegang + Liz Goodiel: hold off on stage roles for now; John may override → [[Trackers/Actions/Connor - Talk with John Slye about Sean and Liz as host candidates]]
+- **Recruiting plays (Derek)**: pitch the endgame up front ("come one night, then let's talk"); "secret shopper" guests for feedback; Grace reimburses a regular's meal (Cam, Emily Horneffer, Simba) for taking newcomers to dinner — receipt photo to Derek
+- **Length**: Derek prefers about an hour; optional segments (e.g. Seth's live songwriting, Q&A) at the end so people can leave. Connor now announces a 7:15 end at the top
+- **Attendance**: ~70 on Russ's night (he brought ~20), 60 the next week, about half of them new. Derek: the average attender comes about once a month
+- **Food**: Connor's "break glass" option. Derek: Boot Camp suggested donations recouped little; budget matters only if food becomes every week. Occasional extras (pizza, hot cocoa, photo booth) are "dollars worth spending"
+- **Survey**: 2026 survey data all in; findings at the 12/6 annual meeting. Kay can pull 6 PM respondents → [[Trackers/Actions/Connor - Ask Kay Carter-Corker for a Rock list of 6 PM survey respondents]]. Derek to send raw file (see [[Trackers/Actions/Connor - Design new ways to collect Sunday Night feedback]])
+- **Advent**: forward-facing team dresses one level up (dressier casual). Starting 11/29 Derek steers people out of 10:15 and plugs the 6 PM; invite cards targeted for 12/6
+- **Chairs**: setup stays as is; Connor may pull rows behind the curtain himself on holiday weekends
+- **12/13 AM stage**: Connor to check PCO for his slot → [[Trackers/Actions/Connor - Promote the January Bible teaching from the 12-13 morning stage]]
+
+
+## 🎤 Hosts, QOTN, 12/13 + Revelation — John Slye call 2026-12-07
+
+Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]
+- **Hosts**: Sean Liesegang + Liz Goodiel on hold (John: energy/shyness on stage; cohabitation secondary). Cameron Wagner: go (Derek agrees). Requirement for any new host: attend Sunday Night first, then debrief what they saw. People who can't come every week aren't disqualified from hosting sometimes
+- **12/13**: QOTN = discernment without clear direction / "be still" vs. "go" (15 votes) + calling question (9 votes). Message "Does God Hear Me?". Band: Cheryl + William Brew, Jason Seiler, Fred Mason III, Jonathan Mark; 4 songs; rehearsal 3:30. Hosts Brandon Geddes + Simba Kanjanda. Jean Paul on sound. Slides operator still short
+- **12/13 AM stage**: Hallelujah Chorus trivia → Revelation → Connor ~90 s on Bible Lab as the path (second person TBD)
+- **Hot cocoa**: every Sunday night in December (12/13, 12/20) — Skylar's idea
+- **Church-wide texts**: tentatively Saturday morning before each Bible Lab (1/9, 1/30, 3/6); John times the cocoa blast
+- **Attendance 12/6**: 90 (Connor). John flagged a morning imbalance (middle service tight) and wants gentle nudges, including to 6 PM
+- **Revelation**: Rev 1:18 keyring gift on 1/3 (Jennifer Claffey; price TBD), banner, lobby curiosity questions also used Sunday night; street interviews → [[Trackers/Actions/Connor - Shape the Revelation street-interview plan]]
+- **Renae Mittelmeier**: back at the 12/6 evening service and the Inspira night; declined the 12/20 schedule request
+
 ## 📝 Notes
 - **2026-10-26**: the PCO welcome email is live (adding someone to a team in Rock fires it), and Connor now has Services admin access ([[Transcripts/2026-10-26 14.15 Connor–Kay Call — PCO Welcome Email Live & Services Admin Access]]). The Derek sync covered the 11/1 baptism (Ahmad Freeman, a lobby moment rather than a reception, Connor away), the food-request policy (point to the county and Thrive), testing dimmer worship lighting (Q-SYS preset 8 works again), and a turn-to-your-neighbor prompt for 11/8 ([[Transcripts/2026-10-26 17.04 Connor–Derek Bi-weekly Sync — Baptism, Tony Visit, Lighting & Dinners]]).
 
@@ -430,6 +461,8 @@ Use [[Workflows/Internal-Event-Checklist]] — copy in at active status (by ~Sep
 - Source: [[Transcripts/2026-10-07 17.09 Connor–Derek Weekly Sync — 160 Attendance, Host Pool & Survey Sundays]]: 10/4 drew ~160 with chairs added; setup held for the 10/11 holiday weekend; church-wide survey at Sunday Night 10/11 + 10/18; host pool thinning; Derek's guidance on anonymous one-off questions and a disruptive first-time attendee. Processed 2026-10-21.
 - Source: [[Transcripts/2026-11-15 20.17 Sunday Night Huddle — Revelation Series Plan & Host Availability]]: 2027 series titled "Revelation" (12 weeks, 1/3 → Palm Sunday); team channel for the series = text (Connor, John, Simba, Brandon Geddes); John sends 12-week overview this week; Brandon + Simba send availability through Easter; peer-discussion breakouts during the series get a lighter non-Revelation option (Skylar). Processed 2026-11-15.
 - Source: [[Transcripts/2026-10-14 17.34 Connor–Kay Call — PCO Welcome Email for New Volunteers]]: spec for Kay's automated PCO welcome email to new team members. Processed 2026-10-21.
+- Source: [[Transcripts/2026-11-25 17.17 Connor–Derek Bi-weekly Sync — Host Vetting, Survey Data & Advent Invites]]: host vetting, recruiting plays, survey data, Advent dress + invite cards. Processed 2026-12-07.
+- Source: [[Transcripts/2026-12-07 17.16 Connor–Derek Bi-weekly Sync — Selfie-Stick Policy & Band Invoices]]: incomplete recording (only Connor's side after ~4 min). Selfie-stick person absent 12/6; Derek says staff mobilized on a policy (owner/status not captured); 12/13 band invoices (agenda #1); band arrives 3:30, Christmas songs. Processed 2026-12-07.
 - Date confirmed 2026-06-07
 - AVL separation from Sunday morning is a hard rule — John was explicit about this
 - Jean Paul confirmed as sound tech (staff, wants more hours — not a volunteer exception concern)

@@ -24,6 +24,14 @@ Source: Email — Derek Adye → AllStaff, "Staff Mtg Recap 8/11/26", 2026-08-11
 
 ---
 
+### Status updates — 2026-12-07 (transcript — Connor–John Slye call)
+
+Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]
+- Sean + Liz host hold decided; Cameron Wagner go; attend-first requirement for hosts
+- 12/13 QOTN picked; band + hosts confirmed to John; slides operator still short
+- Cocoa every December Sunday; Saturday-morning blasts before Bible Labs (tentative)
+- Folded into plan note § Hosts, QOTN, 12/13 + Revelation and Open Questions
+
 ### Status updates — 2026-09-20 (manual — PCO call-time email to greeters + ushers)
 
 Source: Planning Center Services, plan 91130954 (9.20.2026 PM), team email sent 2026-09-20.
@@ -770,3 +778,5 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-12-06 (text) · 12/6 debrief: 90 in attendance; hot cocoa well received, will repeat (200065 ME to Slyes); audio great once Alexis's mic was found ~4:45 (200058 ME to JP); Seth used only his guitar (200063 Joel)
 - 2026-12-06 3:05–4:04 PM (text) · 12/13 band (Brew): 3:30 arrival, rehearse 4, Christmas music only, no closing song (200027, 200029 ME; 200030)
 - 2026-12-06 4:27 PM (email) · Brian sent 12/6 Advent reader script (wk 2, Candle of Peace; reader name blank) [Outlook, "12/6 Advent Reading"]
+- 2026-11-25 (transcript) · Derek sync: host vetting, survey respondent list via Kay, Advent dress + invite cards → plan note § Hosts, survey data + Advent [[[Transcripts/2026-11-25 17.17 Connor–Derek Bi-weekly Sync — Host Vetting, Survey Data & Advent Invites]]]
+- 2026-12-07 4:45 PM (text) · Callie: trivia night will be January's YP event theme (Connor pitched it 12/5) (199954 ME; 200137)

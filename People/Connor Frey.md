@@ -36,6 +36,8 @@ Host or participant in essentially every transcript; only ones with a distinct d
 - [[Transcripts/2026-10-26 14.15 Connor–Kay Call — PCO Welcome Email Live & Services Admin Access]] — PCO welcome email confirmed live; Connor gets Services admin + People manager
 - [[Transcripts/2026-11-15 20.17 Sunday Night Huddle — Revelation Series Plan & Host Availability]] — walked the Jan–Mar extras with John, Simba, Brandon and Skylar; team channel set to text; asked Brandon and Simba for availability through Easter.
 - [[Transcripts/2026-11-18 18.41 Connor–Emily Horneffer Call — Off the Sunday Night Core Team]] — settled Emily Horneffer off the Sunday Night core team; took on telling John Slye.
+- [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]] — QOTN and 12/13 plan with John; host pipeline (Sean/Liz on hold, Cameron Wagner go); owes QOTN list, cocoa reminder, AM-pitch thoughts, 1/6 points
+- [[Transcripts/2026-12-07 17.16 Connor–Derek Bi-weekly Sync — Selfie-Stick Policy & Band Invoices]] — truncated recording; band invoices (agenda #1), selfie-stick policy
 
 ## Hubs
 - [[Trackers/Open Actions.base]] — most action items are his

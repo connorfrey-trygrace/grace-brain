@@ -1,6 +1,6 @@
 ---
 name: "💃 Inspira: Send Grace the final 12/6 Country Night attendance"
-status: waiting-on
+status: closure-candidate
 priority: P3
 owner: "Inspira"
 waiting_on: "Inspira since 2026-12-07 — Sky asked them for final numbers (Connor's request)"
@@ -30,4 +30,13 @@ blocks: []
 ### 2026-12-07 (Connor, chat)
 - Correction: [200076] is Sky (Grace side), sent at Connor's request, asking **Inspira** for final numbers. Reversed → owner Inspira, waiting-on
 - → status: active → waiting-on; owner Connor → Inspira; P2 → P3
+[Source: iMessage, Inspira group (chat2595), 2026-12-07]
+
+### 2026-12-07 (transcript)
+- Connor to John: ~40 there while Connor attended; Maggie texted that night it went well, people excited for 1/24; first Inspira night ~140
+[Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]]
+
+### 2026-12-07 (quick refresh, text)
+- 5:13 PM · Maggie Dozier: final attendance ~100, good for Inspira [200141]
+- → status: waiting-on → closure-candidate. Verify: count + "good enough" both answered → close
 [Source: iMessage, Inspira group (chat2595), 2026-12-07]

@@ -44,3 +44,11 @@ blocks: []
 ### 2026-12-07 (Connor, chat → Rock)
 - Rock 578: 3 of 12 seats, all paid $5 — Alexander Aurin (12/6 6:58 PM), Jeremy Jarman (12/7 12:40 PM), Shannon Coen (12/7 1:11 PM)
 [Source: trygrace.rockcloud.com/RegistrationInstance/578, 2026-12-07]
+
+### 2026-12-07 (quick refresh, email)
+- 11:55 AM · Rock: Gina Baucom approved "You're invited: 12/13 curiosity dinner" email; blank-subject companion (likely the SMS) approved same minute
+[Source: Outlook Inbox, Rock "Your Communication Has Been Approved" ×2, 2026-12-07]
+
+### 2026-12-07 (quick refresh, text)
+- 12:32 PM · YP SMS invite delivered (received on Connor's phone) [200107]
+[Source: iMessage, Rock SMS (chat2452), 2026-12-07]

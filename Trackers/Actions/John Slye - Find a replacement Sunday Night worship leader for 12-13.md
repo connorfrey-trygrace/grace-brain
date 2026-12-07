@@ -1,12 +1,12 @@
 ---
 name: "🎸 John Slye: Find a replacement Sunday Night worship leader for 12/13"
-status: waiting-on
+status: closure-candidate
 priority: P1
 owner: "John Slye"
 added: 2026-11-13
 deadline: none
 needs_by: 2026-12-09
-last_mentioned: "2026-12-02"
+last_mentioned: "2026-12-07"
 waiting_on: "John Slye since 2026-11-13 — said he'll find someone (call)"
 source: "[[Transcripts/2026-11-13 15.40 Connor–John Slye Call — Jan–Mar 2027 Sunday Night Calendar]]"
 projects:
@@ -24,7 +24,7 @@ blocks: []
 
 - **Priority rationale**: no leader yet for a Sunday 4 weeks out; John said it had dropped off his radar.
 - **Needs-by rationale**: Wednesday before 12/13 — Sunday Night PCO is due Wednesday so Vacca/JP can build.
-- **Status**: Waiting on John — Cheryl Brew confirmed for 12/13 by Connor 12/2 (via Steve Coy); Connor kept this open. No chase set.
+- **Status**: Closure candidate — Cheryl Brew's band set for 12/13 (discussed with John 12/7); awaiting Connor's confirm to close.
 
 ### 2026-11-13 (transcript) — created
 - Connor raised it; John: "I will have to find somebody for sure… I'll find out where we are"
@@ -52,3 +52,8 @@ blocks: []
 ### 2026-12-02 (Connor, chat)
 - Closure candidate dismissed — Connor: leave it open
 - → status: closure-candidate → waiting-on
+
+### 2026-12-07 (transcript)
+- Connor briefed John: Cheryl + William Brew, 3 outside musicians, 4 songs, 3:30 rehearsal; John: came via Steve
+- → status: waiting-on → closure-candidate
+[Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]]

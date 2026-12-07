@@ -38,6 +38,10 @@ flagged: ""
 - HoverCode "Auditorium Seatbacks" (hovqr.to/10b72531) destination: bit.ly/QR_SunNight → trygrace.org/sundaynightserviceconnectcard (Sunday Night feedback/connect card); scan-tested OK
 - Connor: needs_by passing is fine
 
+### 2026-11-25 (transcript)
+- Derek committed to send Connor the raw 2026 survey data file
+[Source: [[Transcripts/2026-11-25 17.17 Connor–Derek Bi-weekly Sync — Host Vetting, Survey Data & Advent Invites]]]
+
 ### 2026-11-27 (quick refresh, email)
 - 11/25 5:19 PM · Derek sent "Data from 2026 survey" (attachment; analysis only, don't distribute)
 - 11/27 7:15 PM · Connor: it's 2025 data — asked if Derek meant 2026. Awaiting Derek
@@ -45,3 +49,7 @@ flagged: ""
 
 ### 2026-11-28 (cloud 5am, agent hub)
 - Notion GRC-84 is Done (Connor, 11/25) → status: active → completed
+
+### 2026-12-07 (transcript synthesis)
+- Derek's 11/25 raw-file commitment = the 5:19 PM email; 2026 data still awaited (Connor's 11/27 ask unanswered)
+

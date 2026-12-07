@@ -22,6 +22,7 @@ blocks: []
 - [ ] Order of service built — plan has only a "Worship" header (1 item, no description)
   - [ ] Host items + Confidence Monitor Notes (Welcome, Transition/Announcements, QOTN hand-off, Close)
   - [ ] QOTN set (John Slye picks; Connor + Vacca screen)
+    - [ ] Send John the top purpose/discernment QOTN (15 votes) + calling question (9 votes) + related purpose/calling questions, in a readable format
   - [ ] Worship items — Cheryl Brew leading (Seth out) → Connor enters the set
   - [ ] Message + scripture item (NIV, verbatim)
   - [ ] Closing Host item: discussion prompts + "optional — no pressure to stay" off-ramp
@@ -41,3 +42,10 @@ blocks: []
 - 9:38 AM · Connor: Brian is best [200082]; 9:53 AM Steve: done, uploading today [200084]
 - 9:56 AM · Set: O Come O Come Emmanuel · What Child Is This? · O Holy Night · Holy Forever [200086]
 [Source: iMessage, Steve Coy (757-310-2972), 2026-12-07]
+
+### 2026-12-07 (transcript)
+- QOTN picked with John: discernment without clear direction / "be still" vs. "go" (15 votes), paired with the 9-vote calling question
+- Connor committed to send John the questions in a readable format
+- Message: "Does God Hear Me?" (Zechariah, prayer life); outline via sermon-outline email today → [[Trackers/Actions/John Slye - Send Connor the 12-13 sermon outline and stage notes]]
+- Hosts 12/13: Brandon + Simba; Jean Paul back on sound; band rehearses 3:30
+[Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]]

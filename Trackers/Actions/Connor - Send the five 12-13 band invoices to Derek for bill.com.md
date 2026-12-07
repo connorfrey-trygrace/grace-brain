@@ -1,6 +1,6 @@
 ---
 name: "🧾 Connor: Send the five 12/13 band invoices to Derek for bill.com"
-status: active
+status: completed
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-07
@@ -16,10 +16,11 @@ people:
   - "[[People/Steve Coy]]"
 blocked_by: []
 blocks: []
+resolved: 2026-12-07
 ---
 # 🧾 Connor: Send the five 12/13 band invoices to Derek for bill.com
 
-- [ ] Get the 5 invoices to derek.adye@trygrace.org — William, Shirell (2:12 PM copy), Jonathan Mark, Fred Mason III (corrected 5:14 PM copy), Jason Seiler; $200 each, $1,000
+- [x] Get the 5 invoices to derek.adye@trygrace.org — William, Shirell (2:12 PM copy), Jonathan Mark, Fred Mason III (corrected 5:14 PM copy), Jason Seiler; $200 each, $1,000
 
 - **Notes**: Routing per Derek 10/1 — vendors email invoices to Derek directly (forwarded invoices hide detail in bill pay); Jen sets up bill.com, Derek authorizes. These came to Connor instead.
 - **Needs-by rationale**: before the band plays 12/13.
@@ -36,3 +37,13 @@ blocks: []
 - Derek 10/1 email confirmed: "email all invoices to me"; forwarded invoices hide detail in bill pay
 - Draft to Derek ("12/13 band invoices"): OK to forward, or have the band re-send direct? In Drafts, not sent
 - Connor: ask Derek in person instead → item 1 on [[Agendas/2026-12-07 Connor–Derek Bi-weekly Sync Agenda]] (4 PM). Outlook draft not needed
+
+### 2026-12-07 (transcript)
+- Discussed as agenda #1 at the Derek sync. Connor: will open the attachments before forwarding to Derek. Derek's answer (forward vs. re-send) not captured, recording incomplete
+[Source: [[Transcripts/2026-12-07 17.16 Connor–Derek Bi-weekly Sync — Selfie-Stick Policy & Band Invoices]]]
+
+### 2026-12-07 (quick refresh, email) — completed
+- 4:46–4:56 PM · Connor forwards all 5 invoices to graceccbills@bill.com, "bill to 7400"
+- Open question for Connor: Shirell forwarded twice (1:58 PM + 2:12 PM copies) — possible duplicate $200; void the 1:58 copy?
+- → status: active → completed (resolved 2026-12-07)
+[Source: Outlook Sent Items, "FW: … Invoice 12/13/26" ×6 to graceccbills@bill.com, 2026-12-07]

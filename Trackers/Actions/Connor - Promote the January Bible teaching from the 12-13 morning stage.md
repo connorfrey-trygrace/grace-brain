@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-13
 deadline: 2026-12-13
 needs_by: none
-last_mentioned: "2026-11-30"
+last_mentioned: "2026-12-07"
 source: "[[Transcripts/2026-11-13 15.40 Connor–John Slye Call — Jan–Mar 2027 Sunday Night Calendar]]"
 projects:
   - "Sunday Night Launch"
@@ -44,6 +44,10 @@ blocks: []
 ### 2026-11-23 (quick refresh, sweep, Step 3.5)
 - → priority: P3 → P2 (deadline 12/13 within 21 days)
 
+### 2026-11-25 (transcript)
+- Derek unsure John told him; Connor to check PCO for the 12/13 AM slot, add it if missing
+[Source: [[Transcripts/2026-11-25 17.17 Connor–Derek Bi-weekly Sync — Host Vetting, Survey Data & Advent Invites]]]
+
 ### 2026-11-27 (Connor, chat)
 - John's script not needed (Connor) → unblocked; Connor promotes from the 12/13 AM stage without it
 - Sent 11/27 by Connor (Outlook, "Sunday Night + Boot Camp - a few open items")
@@ -54,3 +58,14 @@ blocks: []
 
 ### 2026-12-06 (cloud 5am, agent hub)
 - → priority: P2 → P1 (deadline within 7 days)
+
+### 2026-12-07 (transcript)
+- John's flow: Ugly Sweater Sunday wrap → Hallelujah Chorus trivia (Jean Paul plays) → "it's Revelation" → 2026 survey #1 ask → hands to Connor
+- Connor's slot ~90 seconds; one message: Bible Lab is the path
+- Open: a second person on stage (Simba, Brandon or Skylar), timing of Connor's entry
+- Connor sends John his thoughts after John's notes/outline arrive → [[Trackers/Actions/John Slye - Send Connor the 12-13 sermon outline and stage notes]]
+[Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]]
+
+### 2026-12-07 (quick refresh, email)
+- 3:32 PM · John fwd (FYI): Heather's Revelation invite-card plan (50 "intriguing things", "Revelation: Fact or Fiction") + Jennifer's keychain giveaway (order 12/7 for 1/3)
+[Source: Outlook Inbox, John Slye "Fw: Revelation Promotions" + "Fw: Keychain options", 2026-12-07]

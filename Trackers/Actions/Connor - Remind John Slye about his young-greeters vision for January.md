@@ -1,6 +1,7 @@
 ---
 name: "🙋 Connor: Remind John Slye about his young-greeters vision for January"
-status: closure-candidate
+status: completed
+resolved: 2026-12-07
 priority: P2
 owner: "Connor Frey"
 added: 2026-12-01
@@ -20,7 +21,7 @@ blocks: []
 
 - [ ] Text John back his idea: cast vision to a few extroverted young greeters (maybe discussion leaders) for set Sundays in the Revelation series — Felipe + a couple of current-cohort women Felipe knows
 
-- **Status**: Active — John asked Connor to remind him of his ideas.
+- **Status**: **Completed 2026-12-07** — John raised greeters himself on the 12/7 call; vision discussed. No owner set for next steps (see Sunday Night note Open Questions).
 - **Source**: John Slye (THEM), 1:1 text, 2026-12-01 1:59 PM [199646] and 3:13 PM [199653].
 - **Related**: [[Trackers/Actions/John Slye - Set up a meeting with Seth and Connor on the 6pm service for early 2027]] (natural agenda item)
 [Source: iMessage, John Slye, 2026-12-01, rowids 199646, 199653]
@@ -33,3 +34,8 @@ blocks: []
 ### 2026-12-07 (quick refresh, text)
 - 9:36 AM · John put "greeters" on today's 3 PM agenda himself [200081]
 [Source: iMessage, John Slye (571-334-6892), 2026-12-07]
+
+### 2026-12-07 (transcript)
+- John: wants young, energetic greeters with the older crew, mornings and nights; directional signage (sidewalk between True Food and Ted's, banner on garage level 3)
+- → status: closure-candidate → completed
+[Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]]

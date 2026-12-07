@@ -29,6 +29,7 @@ Drives **Grace Concerts** and the broader event/worship vision; a key sounding b
 - [[Transcripts/2026-11-13 15.40 Connor–John Slye Call — Jan–Mar 2027 Sunday Night Calendar]] — set the Jan–Mar Sunday Night extras around his 12-week Daniel/Revelation series (dinners 12/13, 1/17, 2/28, 3/14; teachings 1/10, 1/31, 3/7; Super Bowl 2/14); owes a 12/13 evening worship replacement and the 12/13 morning promo script.
 - [[Transcripts/2026-11-15 20.17 Sunday Night Huddle — Revelation Series Plan & Host Availability]] — by phone: series will be titled "Revelation" (Antichrist, Rapture, Mark of the Beast as sermon titles); answered Simba on interpretations (Victorinus recapitulation) and Brandon on "why now"; owes the 12-week overview this week.
 - [[Transcripts/2026-11-18 18.41 Connor–Emily Horneffer Call — Off the Sunday Night Core Team]]: mentioned only. Connor will tell him Emily Horneffer is off the Sunday Night core team.
+- [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]] — 12/13 QOTN + AM Bible Lab pitch; Sean/Liz host hold; Revelation street-interview idea; sends 1/6 roundup invite and 12/8 meeting notes
 
 ## Agendas
 - [[Agendas/2026-06-16 John–Derek–Connor Check-in Agenda]] · [[Agendas/2026-06-25 4th Service Worship Download Agenda]] · [[Agendas/2026-11-13 Connor–John Slye Jan 2027 Planning Call Agenda]]

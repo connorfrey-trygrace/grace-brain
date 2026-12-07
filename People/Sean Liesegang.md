@@ -19,6 +19,7 @@ This is the thing to know about him. Each was made, none was answered on the rec
 1. **Host pair with [[People/Liz Goodiel]]** — one of the four circulating pairs from 8/17. Both deferred their answer to the 8/30 formation lunch, and **the question was never actually put to them in the room.** Still open.
    - 2026-11-16 · Derek: hold off on Sean + Liz as host candidates for now (living situation); Connor raised it 11/13 [Source: Outlook, "Re: Hosts as leaders", Derek Adye, 2026-11-16]
    - 2026-11-17 · John Slye: "let's discuss" — the hold stands; no date set [Source: Outlook, "Re: Hosts as leaders", John Slye, 2026-11-17]
+   - 2026-11-25 · Derek (sync): still hold off on stage/host roles; John may override [Source: [[Transcripts/2026-11-25 17.17 Connor–Derek Bi-weekly Sync — Host Vetting, Survey Data & Advent Invites]]]
 2. **Question synthesis** — his own idea, texted the night of 8/30: group related questions under umbrella questions so someone whose question goes repeatedly unanswered isn't driven away. Nobody picked it up. It is arguably the same problem [[Archive/Actions/Connor - Build question-list pruning into the AhaSlides system]] is now trying to solve.
 3. **Usher team lead** — Connor raised it with Derek Adye on 9/1; Derek's response was *"they did not say no."* Never converted into an ask to Sean himself.
 
@@ -36,6 +37,7 @@ He also got floated from the front at the formation lunch as a plausible **board
 ## Meetings
 - [[Transcripts/2026-07-30 19.08 Post-NYC Sunday Night Structure Call — Connect-Time Experiments]]
 - [[Transcripts/2026-08-30 13.10 Sunday Night Formation Lunch — Team Assembled, Captain Roles Unfilled]]
+- [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]: mentioned only. John + Connor: hold off on hosting
 
 ## Events & threads
 - [[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]] · [[Events/2026-09-20-Sunday-Night-Service/4th-Service-Volunteer-Signups]]
