@@ -4,9 +4,9 @@ status: active
 priority: P1
 owner: "Connor"
 added: 2026-11-09
-deadline: 2026-12-06
-needs_by: 2026-12-02
-last_mentioned: "2026-12-02"
+deadline: 2026-12-13
+needs_by: 2026-12-09
+last_mentioned: "2026-12-07"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
 projects:
   - "Sunday Night Launch"
@@ -21,12 +21,12 @@ blocks: []
 - [x] Send PCO schedule requests for 11/15, 11/22, 11/29: Connection (hosts), Captain, Greeters, Band
 - [x] Run **`snl-extend-plans`** ("Run now") again — done 11/27: runway → 2/14/27
 - [x] Fill 11/29 host + Captain 11/29–12/13 — Connor himself (scheduled confirmed in PCO 11/27)
-- [ ] Fill 12/6 Audio + Auditorium Doors; 12/13 Band (see worship-leader note) + Ushers; 12/20 Captain, Band, A/V
+- [ ] Fill 12/13 Band (see worship-leader + band notes), Ushers 2, Greeters 7; 12/20 Captain, Slides, Greeters 8, Usher 1; 1/3 entire roster (0 scheduled)
 
-- **Priority rationale**: 12/6 is 6 days out with 8 positions open, no Audio; 12/13 has no band.
-- **Deadline rationale**: 12/6 is the next under-staffed Sunday.
+- **Priority rationale**: 12/13 is 6 days out with 13 open, no band in PCO; 1/3 has nobody scheduled.
+- **Deadline rationale**: 12/13 is the next under-staffed Sunday.
 - **Needs-by rationale**: requests out by Wed so volunteers can confirm before Sunday.
-- **Status**: Active 11/30 — runway healthy (2/14/27, 10.9 wks); open gaps 12/6–12/20 (see 11/30 entry). Standing note for the weekly `snl-week-ahead` check; supersedes [[Archive/Actions/Connor - Schedule Sunday Night volunteers for 10-18 onward]] (completed 11/7). Update this note weekly; don't mint a new one.
+- **Status**: Active 12/7 — runway healthy (2/14/27, 9.9 wks); open gaps 12/13, 12/20, 1/3 (see 12/7 entry). Standing note for the weekly `snl-week-ahead` check; supersedes [[Archive/Actions/Connor - Schedule Sunday Night volunteers for 10-18 onward]] (completed 11/7). Update this note weekly; don't mint a new one.
 - **Notes**: Set Up / Breakdown / Events teams are out of scope (Connor, 10/28). PCO read tool gives plan-level `needed_positions_count` only, not per team. Host blockouts: [[Trackers/Actions/Sunday Night hosts - Enter blockouts through November in PCO]].
 - **Blocked by**: none
 
@@ -171,3 +171,12 @@ blocks: []
 ### 2026-12-05 (cloud 5am, email)
 - 4:51 PM (12/4) · Seth confirmed Acoustic Guitar 12/20 (PCO)
 [Source: Outlook Inbox, PCO "Seth Addison has confirmed times for the December 20, 2026 plan", 2026-12-04]
+
+### 2026-12-07 (snl-week-ahead, PCO read)
+- Runway: furthest plan 2/14/27 (9.9 wks, 9 future plans; no 12/27 by design) — healthy
+- 12/13: 9 on, 13 open — Band 4 (Drums, Bass, Electric, Keys); Ushers 2 (Sean only); Greeters 7 (Aud Doors 3, Front 1, Hall 3)
+- 12/20: 7 on, 11 open — Captain 1; Slides 1; Greeters 8 (Aud Doors 4, Front 1, Hall 3); Ushers 1
+- 1/3: 0 on, 18 open — every team empty (Audio, Slides, Acoustic, Captain, Host, Greeters 10, Ushers 3)
+- Unconfirmed: Simba (Host 12/13, 12/20), Brandon (Host 12/13), Vacca (Slides 12/13 — he's out; see slides-operator note). No declines
+- → deadline: 2026-12-06 → 2026-12-13 · → needs_by: 2026-12-02 → 2026-12-09
+[Source: PCO Services 1804248, plans 92214548, 93289804, 93638916]
