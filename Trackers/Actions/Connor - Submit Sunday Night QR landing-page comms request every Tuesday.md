@@ -4,7 +4,7 @@ status: active
 priority: P1
 owner: "Connor Frey"
 added: 2026-11-04
-deadline: 2026-12-08
+deadline: 2026-12-15
 needs_by: none
 last_mentioned: "2026-12-07"
 source: "Outlook, \"QR Code Request Each Tuesday\", Derek Adye, 2026-11-04"
@@ -116,3 +116,6 @@ blocks: []
 
 ### 2026-12-07 (Connor, chat → ClickUp)
 - 12/13 request filled in the ClickUp "Other Design Requests" form (Chrome tab): Curiosity Dinner first, keep Winter Social, drop Inspira + Boundaries; needed Sat 12/12 (Connor); billing N/A. Not submitted — Connor clicks Submit
+
+### 2026-12-07 (Connor, chat)
+- 12/13 request submitted via ClickUp (Connor) · deadline rolled 12/08 → 12/15 (recurring)

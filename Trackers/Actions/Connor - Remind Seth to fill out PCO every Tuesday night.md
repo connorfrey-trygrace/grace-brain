@@ -4,9 +4,9 @@ status: active
 priority: P1
 owner: "Connor"
 added: 2026-10-22
-deadline: 2026-12-08
+deadline: 2026-12-15
 needs_by: none
-last_mentioned: "2026-12-01"
+last_mentioned: "2026-12-07"
 source: "Connor, chat request 2026-10-22"
 projects:
   - "Sunday Night Launch"
@@ -98,3 +98,6 @@ blocks: []
 ### 2026-11-24 (text, agent-hub-visit-local)
 - 11/23 11:20 PM · Connor (ME) asked Seth to update PCO with the 11/29 Christmas set ASAP so Brian can do slides Tue [199138]; no reply from Seth yet in this window. Recurring — not closed; deadline roll is Connor's
 [Source: Text, Seth Addison, rowid 199138]
+
+### 2026-12-07 (Connor, chat)
+- Seth isn't leading 12/13 (Brew band) → no 12/8 nudge needed; deadline rolled 12/08 → 12/15 (recurring)

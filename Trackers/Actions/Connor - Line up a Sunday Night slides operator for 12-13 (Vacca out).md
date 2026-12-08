@@ -7,7 +7,7 @@ added: 2026-12-02
 deadline: 2026-12-13
 needs_by: 2026-12-10
 last_mentioned: "2026-12-07"
-waiting_on: "Brian Parker since 2026-12-07 — Becky Brunner tentative fallback; Brian checking others"
+waiting_on: "Brian Parker since 2026-12-07 — Brian checking others (Becky Brunner tentative); Connor is backup"
 source: "Text from Michael Vacca, 2026-12-02"
 projects:
   - "Sunday Night Launch"
@@ -22,7 +22,7 @@ blocks: []
 
 - [ ] Confirm a slides operator for Sun 12/13 (and who renders slides Thu 12/10).
 
-- **Status**: Waiting on Brian Parker — checking Jessica Loyola / Alex. Fallback: Connor runs it himself (hosts covered).
+- **Status**: Waiting on Brian Parker (checking others; Becky Brunner tentative). Backup: Connor runs slides himself. Thu 12/10 render still unowned.
 - **Needs-by rationale**: Vacca normally renders Thursday AM; 12/10 build has no owner yet.
 
 ### 2026-12-02 (quick refresh, text) — created
@@ -43,3 +43,6 @@ blocks: []
 - 12:26–12:28 PM · Becky: also on slides 12/13 AM + working Sat concert; limited sleep but fine [200101–200105]
 - 12:30 PM · Brian: checking others to jump in instead; hold tight [200106]
 [Source: iMessage, Brian Parker + Becky Brunner (chat2736), 2026-12-07]
+
+### 2026-12-07 (Connor, chat)
+- Connor is the backup slides operator for 12/13 if Brian finds no one
