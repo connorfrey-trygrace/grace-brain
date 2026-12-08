@@ -29,3 +29,9 @@ blocks: []
 - Connor: "I'll send a reminder that we are doing cocoa again this week"
 - Cocoa every Sunday night in December (12/13, 12/20); John times the church-wide blast
 [Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]]
+
+### 2026-12-08 (agent-hub-visit-local, text)
+- 12/7 5:51 PM · John Slye setting up the church broadcast text for 12/13 6 PM cocoa; goes out Sat 12/12 late morning; asks what to include [200145 THEM]
+- 6:03 PM · Skylar replies in the group with toppings + placement (after the message, before QOTN) [200151 THEM]
+- 6:03 PM · Connor sends John an attachment (not decodable) [200150 ME]; John thanks him 8:08 PM [200173 THEM]
+[Source: iMessage, John Slye (571-334-6892) + Frey/Slye group, 2026-12-07]

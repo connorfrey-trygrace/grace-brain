@@ -1,0 +1,31 @@
+---
+name: "👥 Connor: Lead Keegan Lange's small group Thu 12/10"
+status: active
+priority: P2
+owner: "Connor Frey"
+added: 2026-12-08
+deadline: 2026-12-10
+needs_by: none
+last_mentioned: "2026-12-07"
+meeting: "2026-12-10"
+waiting_on: "Keegan Lange since 2026-12-07 — sending the discussion guide Tue night 12/8"
+source: "Text from Keegan Lange, 2026-12-07"
+projects: []
+people:
+  - "[[People/Connor Frey]]"
+blocked_by: []
+blocks: []
+---
+# 👥 Connor: Lead Keegan Lange's small group Thu 12/10
+
+- [ ] Lead the Thursday 12/10 small group in Keegan's place, using the guide Keegan sends
+
+- **Deadline rationale**: the group meets Thu 12/10.
+- **Priority rationale**: a firm commitment two days out; prep depends on Keegan's guide.
+- **Notes**: Keegan is away Thursday for a work event. The group is Keegan's young-couples cohort (see [[Contacts/Phone-Index]]). Time and location weren't in the text.
+- **Status**: Active. Waiting on Keegan's guide.
+
+### 2026-12-08 (agent-hub-visit-local, text) — created
+- 12/7 8:24 PM · Keegan asks Connor to lead small group Thu if he's attending; offers to send a guide Tue night [200174 THEM]
+- 9:41 PM · Connor agrees [200177 ME]
+[Source: iMessage, Keegan Lange (985-789-9137), 2026-12-07]
