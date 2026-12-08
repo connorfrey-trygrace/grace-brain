@@ -480,3 +480,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-08 10:24 ET | quick refresh | ROWID 200179–200184 · 6 scanned, 0 Grace-relevant (Nathan QOTN/short-service feedback ack; Alexis encouragement — no action) · 0 new, 0 appends, 0 closure candidates · 1 unresolved (838-934-9023, recruiting spam — not watchlisted) | elapsed <1m
 
 - 2026-12-08 12:09 ET | agent hub noon (local) | ROWID 200185–200205 · 21 scanned, 11 Grace-relevant (John Slye Curiosity Dinner promo/headcount; staff group 12/13 AM: Hallelujah via GFX mp3, incense, angels) · 0 new, 2 appends, 0 closure candidates · 0 unresolved; 1 phishing SMS (+212) ignored | elapsed 0m
+
+- 2026-12-08 15:51 ET | quick refresh | ROWID 200206–200209 · 2 scanned, 2 Grace-relevant (staff group: Hallelujah mp3 unsourced, Brian→JP) · 0 new, 1 append, 0 closure candidates · 0 unresolved | elapsed 1m

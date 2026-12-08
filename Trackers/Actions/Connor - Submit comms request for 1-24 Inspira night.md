@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-27
 deadline: none
 needs_by: 2026-12-13
-last_mentioned: "2026-12-07"
+last_mentioned: "2026-12-08"
 waiting_on: "Maggie Dozier since 2026-11-27 — 1/24 Momence link"
 source: "Connor, chat 2026-11-27 — dashboard review (Inspira had no task for 1/24)"
 workstream: "Inspira"
@@ -47,3 +47,7 @@ blocks: []
 ### 2026-12-07 (quick refresh, text)
 - 12/6 10:26 PM · Maggie: 12/6 went great, "run it back Jan 24" [200072] — Momence link still not received
 [Source: iMessage, Inspira group (chat2595), 2026-12-06]
+
+### 2026-12-08 (quick refresh, email)
+- 3:40 PM · Heather (all staff): events published before 1/4 must be set up by **Tue 12/15**. The 1/24 request probably needs Maggie's Momence link before then.
+[Source: Outlook Inbox, "Holiday Deadline: Emails and Events due Tuesday, December 15", 2026-12-08]

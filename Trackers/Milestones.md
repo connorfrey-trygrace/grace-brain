@@ -24,7 +24,7 @@
 | 2027-01-30 | Church-wide text blast before Bible Lab #2 (tentative, Sat AM) | Bible Labs |
 | 2027-01-31 | Bible Lab #2 | Bible Labs |
 | 2027-02-10 | Ash Wednesday (no Boot Camp) · idea: Boot Camp leader pairs serve ashes | Boot Camp |
-| 2027-02-14 | Super Bowl Sunday Night + party (tentative) | Off-ramps |
+| 2027-02-14 | Super Bowl Sunday Night + party (proposed by Derek 12/8: service at 5 or 5:30 PM, party after; Callie leads) | Off-ramps |
 | 2027-02-28 | Curiosity Dinner #3 | Curiosity Dinners |
 | 2027-03-06 | Church-wide text blast before Bible Lab #3 (tentative, Sat AM) | Bible Labs |
 | 2027-03-07 | Bible Lab #3 | Bible Labs |

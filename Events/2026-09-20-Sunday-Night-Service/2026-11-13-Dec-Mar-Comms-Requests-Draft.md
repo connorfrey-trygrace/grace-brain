@@ -48,7 +48,7 @@ Per [[Workflows/rock-event-request]]: dinners need registration → **Rock first
 
 ## Held back
 - **Inspira Night 2/7**: tentative until Inspira confirms it can staff the night.
-- **Super Bowl 2/14**: the format and times aren't set yet.
+- **Super Bowl 2/14**: the format and times aren't set yet. 12/8: Derek proposed a 5 or 5:30 PM service with a party after, and Callie takes the lead, so the request will be hers ([[Trackers/Actions/Connor - Loop Callie into the 2-14 Super Bowl party plan]]).
 - **Boot Camp roundup 1/6**: internal, so no comms request.
 
 ## Submission log
