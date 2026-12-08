@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-13
 deadline: 2026-12-13
 needs_by: none
-last_mentioned: "2026-12-07"
+last_mentioned: "2026-12-08"
 source: "[[Transcripts/2026-11-13 15.40 Connor–John Slye Call — Jan–Mar 2027 Sunday Night Calendar]]"
 projects:
   - "Sunday Night Launch"
@@ -69,3 +69,7 @@ blocks: []
 ### 2026-12-07 (quick refresh, email)
 - 3:32 PM · John fwd (FYI): Heather's Revelation invite-card plan (50 "intriguing things", "Revelation: Fact or Fiction") + Jennifer's keychain giveaway (order 12/7 for 1/3)
 [Source: Outlook Inbox, John Slye "Fw: Revelation Promotions" + "Fw: Keychain options", 2026-12-07]
+
+### 2026-12-08 (agent hub noon, text)
+- 11:31 AM · Brian Parker: JP plays the Hallelujah chorus through the GFX as an mp3 (answering Steve's live-vocals question) [200195]
+[Source: iMessage, staff group (chat2741), 2026-12-08]

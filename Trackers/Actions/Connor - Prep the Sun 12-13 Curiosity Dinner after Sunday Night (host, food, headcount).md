@@ -56,3 +56,9 @@ blocks: []
 ### 2026-12-08 (email, quick refresh)
 - 10:32 AM · Callie Taylor (cc John): 12/13 catered by Noodles & Company — GF pasta w/ protein + salad (narrowed per Connor); $155.13; could repeat monthly
 [Source: Outlook Inbox, "Curiosity Dinner Menu", 2026-12-08]
+
+### 2026-12-08 (agent hub noon, text)
+- 10:55 AM · John asked if table is full; Connor: 3 registrants, 2 repeats — spread the word; sent him the invite text + link [200188, 200190]
+- 11:33 AM · John sent it to staff + emailed Boot Camp men [200197]
+- 11:34 AM · John: new people first — bump repeat attendees if 12 register, keep them if short; Connor agreed [200199, 200200]
+[Source: iMessage, John Slye (571-334-6892), 2026-12-08]
