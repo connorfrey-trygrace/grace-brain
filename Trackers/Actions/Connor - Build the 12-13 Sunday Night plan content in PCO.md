@@ -59,3 +59,6 @@ blocks: []
 - Message item has title + Luke 1:5-17 only; John's outline quotes NLT, not NIV
 - Still open: 12.13.26 signposts + peer discussion slide (no files yet), advent reader
 [Source: PCO Services 1804248, plan 92214548, re-pulled 12/8]
+
+### 2026-12-08 (Connor, chat)
+- Signposts are generic (segment names only), so reuse the 12/6 set. Host - Welcome now points to the 12.6.26 signpost files (PCO PATCH, verified)

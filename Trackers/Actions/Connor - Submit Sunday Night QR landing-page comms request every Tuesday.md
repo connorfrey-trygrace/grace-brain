@@ -119,3 +119,6 @@ blocks: []
 
 ### 2026-12-07 (Connor, chat)
 - 12/13 request submitted via ClickUp (Connor) · deadline rolled 12/08 → 12/15 (recurring)
+
+### 2026-12-08 (Connor, chat)
+- 12/13 request confirmed done (Connor). 12/20 + 1/3 changes drafted ahead of Heather's 12/15 cutoff → [[Events/2026-09-20-Sunday-Night-Service/2026-12-08-QR-Landing-Dec-20-Jan-3-Draft]]

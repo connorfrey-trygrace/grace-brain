@@ -78,3 +78,6 @@ blocks: []
 - 2:00 PM · JP asked Brian whether he'd found a copyright-free Hallelujah chorus recording [200206]
 - 3:41 PM · Brian handed sourcing back to JP [200209]. The mp3 for 12/13 is not sourced yet (JP/Brian's item).
 [Source: iMessage, staff group (chat2741), 2026-12-08]
+
+### 2026-12-08 (Connor, chat)
+- ~90s two-voice script drafted → [[Events/2026-09-20-Sunday-Night-Service/2026-12-13-Bible-Lab-AM-Pitch-Draft]]; partner pick (Brandon/Simba/Skylar) open

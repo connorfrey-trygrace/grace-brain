@@ -35,3 +35,6 @@ blocks: []
 - 6:03 PM · Skylar replies in the group with toppings + placement (after the message, before QOTN) [200151 THEM]
 - 6:03 PM · Connor sends John an attachment (not decodable) [200150 ME]; John thanks him 8:08 PM [200173 THEM]
 [Source: iMessage, John Slye (571-334-6892) + Frey/Slye group, 2026-12-07]
+
+### 2026-12-08 (Connor, chat)
+- Connor: thought John is taking it — John's church broadcast text (Sat 12/12 late AM) covers 12/13 cocoa; Connor's 12/7 texts gave him the details

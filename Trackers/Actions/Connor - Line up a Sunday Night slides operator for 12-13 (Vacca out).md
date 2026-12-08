@@ -46,3 +46,6 @@ blocks: []
 
 ### 2026-12-07 (Connor, chat)
 - Connor is the backup slides operator for 12/13 if Brian finds no one
+
+### 2026-12-08 (Connor, chat)
+- Still waiting on Brian (Connor)

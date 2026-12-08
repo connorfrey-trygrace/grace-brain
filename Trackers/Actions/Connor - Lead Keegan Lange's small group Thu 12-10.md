@@ -32,3 +32,6 @@ blocks: []
 
 ### 2026-12-08 (cloud 5am, Step 3.5)
 - → priority: P2 → P1 (inside 7-day window)
+
+### 2026-12-08 (Connor, chat)
+- Prep requested; Keegan's guide not in texts as of 12/8 evening (promised Tue night) — prep once it arrives
