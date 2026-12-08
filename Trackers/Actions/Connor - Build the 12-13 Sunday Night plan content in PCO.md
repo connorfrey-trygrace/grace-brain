@@ -19,13 +19,13 @@ blocks: []
 ---
 # 📋 Connor: Build the 12-13 Sunday Night plan content in PCO
 
-- [ ] Order of service built — plan has only a "Worship" header (1 item, no description)
-  - [ ] Host items + Confidence Monitor Notes (Welcome, Transition/Announcements, QOTN hand-off, Close)
-  - [ ] QOTN set (John Slye picks; Connor + Vacca screen)
+- [x] Order of service built — 18 items, 12/6 template (12/8)
+  - [x] Host items + Confidence Monitor Notes (Welcome, Transition/Announcements, QOTN hand-off, Close)
+  - [x] QOTN set (John Slye picks; Connor + Vacca screen)
     - [x] Send John the top purpose/discernment QOTN (15 votes) + calling question (9 votes) + related purpose/calling questions, in a readable format
-  - [ ] Worship items — Cheryl Brew leading (Seth out) → Connor enters the set
+  - [x] Worship items — Cheryl Brew leading (Seth out) → Connor enters the set
   - [ ] Message + scripture item (NIV, verbatim)
-  - [ ] Closing Host item: discussion prompts + "optional — no pressure to stay" off-ramp
+  - [x] Closing Host item: discussion prompts + "optional — no pressure to stay" off-ramp
   - [ ] 12.13.26 peer discussion slide
 
 - **Priority rationale**: Vacca renders slides from PCO Thursday AM — and Vacca is out 12/13 (slides operator still unlined).
@@ -52,3 +52,10 @@ blocks: []
 
 ### 2026-12-07 (Connor, chat)
 - QOTN questions sent to John (Connor: done)
+
+### 2026-12-08 (Connor: "go for it") — plan built
+- Added 13 items around the 5 existing worship items: Opener, Host - Welcome, Advent Reading, Host Transition, Host - Announcements, Message, Message: John, Question of the Night, Host - Submit + Intro John, Host - QOTN, QOTN Answer: John, Auditorium Discussion, Host - Close
+- CM blocks pass cm-fit. QOTN = the 15-vote discernment Q (verbatim from 12/7 call); 9-vote calling Q is in John's answer item
+- Message item has title + Luke 1:5-17 only; John's outline quotes NLT, not NIV
+- Still open: 12.13.26 signposts + peer discussion slide (no files yet), advent reader
+[Source: PCO Services 1804248, plan 92214548, re-pulled 12/8]
