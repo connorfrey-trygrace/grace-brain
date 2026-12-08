@@ -1,0 +1,31 @@
+---
+name: "📊 Connor: Identify who said they'd come to the evening service in the 2026 survey"
+status: active
+priority: P3
+owner: "Connor"
+added: 2026-12-08
+deadline: none
+needs_by: none
+last_mentioned: 2026-12-08
+source: "[[Transcripts/2026-11-25 17.17 Connor–Derek Bi-weekly Sync — Host Vetting, Survey Data & Advent Invites]]"
+projects:
+  - "Sunday Night Launch"
+people:
+  - "[[People/Connor Frey]]"
+  - "[[People/Derek Adye]]"
+  - "[[People/Kay Carter-Corker]]"
+blocked_by: []
+blocks: []
+---
+# 📊 Connor: Identify who said they'd come to the evening service in the 2026 survey
+
+- [ ] Get the names: either Kay's Rock data view or Derek's raw 2026 survey file
+- [ ] Pull everyone who took the survey at a 6 PM service (10/11 or 10/18) or said they'd come to the evening service
+- [ ] Use the list: personal follow-ups with one-time attendees, plus a ~20-name core list for invites (Derek)
+
+- **Source**: In the 11/25 Derek sync, Derek said the survey has names for everyone who attended those two Sundays, and that Kay (Rock admin) can build a data view of the 6 PM respondents. Derek also committed to send Connor the raw survey file.
+- **Why**: Derek noted that the people on that list "have all been. They've come once." They're the warmest leads for coming back.
+- **Status**: Active. Replaces [[Trackers/Actions/Connor - Ask Kay Carter-Corker for a Rock list of 6 PM survey respondents]] (Connor, 12/8).
+
+### 2026-12-08 (Connor, chat) — created
+- Connor: turn the Kay ask into a task to identify who said they'd come to the evening service, per the 11/25 Derek call

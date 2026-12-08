@@ -1,7 +1,7 @@
 ---
 name: "📓 Connor: Plan a journaling workshop after a Sunday Night service"
-status: active
-priority: P3
+status: on-hold
+priority: P4
 owner: "Connor"
 added: 2026-10-25
 deadline: none
@@ -14,7 +14,6 @@ people:
   - "[[People/Connor Frey]]"
 blocked_by: []
 blocks: []
-flagged: "2026-11-03 — reason: no follow-up in 8 days (Brian Parker never replied to the Curiosity Dinner pitch)"
 ---
 # 📓 Connor: Plan a journaling workshop after a Sunday Night service
 
@@ -22,7 +21,7 @@ flagged: "2026-11-03 — reason: no follow-up in 8 days (Brian Parker never repl
 
 - **Source**: Connor, Claude chat 2026-10-25 — "we should do a journaling workshop after sunday night one night." Idea stage only; no date, leader, or format set.
 - **Priority rationale**: P3 — idea, no date or stakeholder ask yet.
-- **Status**: Idea — runs only as a replacement for one curiosity dinner (Connor, 11/12), never its own night. Next: Brian Parker's yes, then pick which dinner date it takes.
+- **Status**: On hold as an idea (Connor, 12/8). Lower priority than the Super Bowl party and the dating event. If it ever happens, it replaces one Curiosity Dinner and needs Brian Parker's yes.
 - **Blocked by**: none · **Blocks**: nothing
 
 ### 2026-10-25 (quick refresh, text)
@@ -38,3 +37,6 @@ flagged: "2026-11-03 — reason: no follow-up in 8 days (Brian Parker never repl
 
 ### 2026-11-12 (Connor, chat)
 - Journaling workshop only replaces a curiosity dinner; not a separate night
+
+### 2026-12-08 (Connor, chat)
+- Keep as idea; lower priority than Super Bowl or dating event → on-hold, P4, flag cleared

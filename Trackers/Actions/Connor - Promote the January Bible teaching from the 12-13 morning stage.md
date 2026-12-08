@@ -81,3 +81,6 @@ blocks: []
 
 ### 2026-12-08 (Connor, chat)
 - ~90s two-voice script drafted → [[Events/2026-09-20-Sunday-Night-Service/2026-12-13-Bible-Lab-AM-Pitch-Draft]]; partner pick (Brandon/Simba/Skylar) open
+
+### 2026-12-08 (Connor, chat)
+- Pitch cut to ~20s Bible Lab-only payoff off the Hallelujah Chorus reveal (v2)

@@ -1,6 +1,7 @@
 ---
 name: "📊 Connor: Ask Kay Carter-Corker for a Rock list of 6 PM survey respondents"
-status: active
+status: merged
+merged_into: "[[Trackers/Actions/Connor - Identify who said they'd come to the evening service in the 2026 survey]]"
 priority: P3
 owner: "Connor"
 added: 2026-12-07
@@ -14,7 +15,6 @@ people:
   - "[[People/Connor Frey]]"
   - "[[People/Kay Carter-Corker]]"
   - "[[People/Derek Adye]]"
-flagged: "2026-12-07 — reason: no follow-up in 12 days (committed 11/25 Derek sync)"
 blocked_by: []
 blocks: []
 ---
@@ -31,3 +31,6 @@ blocks: []
 ### 2026-11-25 (transcript) — created
 - Connor will ask Kay for the 6 PM survey-respondent list
 [Source: [[Transcripts/2026-11-25 17.17 Connor–Derek Bi-weekly Sync — Host Vetting, Survey Data & Advent Invites]]]
+
+### 2026-12-08 (Connor, chat)
+- Merged into [[Trackers/Actions/Connor - Identify who said they'd come to the evening service in the 2026 survey]]
