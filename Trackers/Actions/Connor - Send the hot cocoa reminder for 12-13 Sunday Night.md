@@ -1,6 +1,7 @@
 ---
 name: "☕ Connor: Send the hot cocoa reminder for 12/13 Sunday Night"
-status: active
+status: completed
+resolved: 2026-12-08
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-07
@@ -18,12 +19,12 @@ blocks: []
 ---
 # ☕ Connor: Send the hot cocoa reminder for 12/13 Sunday Night
 
-- [ ] Send the reminder that hot cocoa is on again at the 12/13 evening service
+- [x] Send the reminder that hot cocoa is on again at the 12/13 evening service
 
 - **Deadline rationale**: "cocoa again this week" → before Sun 12/13.
 - **Priority rationale**: due within the week.
 - **Notes**: Recipient not stated on the call. Context: John offered a church-wide broadcast text for food/beverage nights; Connor told John cocoa runs 12/13 and 12/20 and left blast timing to John.
-- **Status**: Active.
+- **Status**: Completed 2026-12-08 — covered by John's church broadcast text (Sat 12/12); Connor confirmed close.
 
 ### 2026-12-07 (transcript) — created
 - Connor: "I'll send a reminder that we are doing cocoa again this week"
@@ -38,3 +39,4 @@ blocks: []
 
 ### 2026-12-08 (Connor, chat)
 - Connor: thought John is taking it — John's church broadcast text (Sat 12/12 late AM) covers 12/13 cocoa; Connor's 12/7 texts gave him the details
+- Closed (Connor: "Yes, close it")
