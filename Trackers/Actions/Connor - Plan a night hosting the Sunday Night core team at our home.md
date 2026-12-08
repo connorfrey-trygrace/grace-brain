@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-19
 deadline: 2026-12-12
 needs_by: none
-last_mentioned: 2026-12-05
+last_mentioned: "2026-12-08"
 source: "Agent Hub Grace Tasks #85 (added by Personal Claude at Connor's request)"
 projects:
   - "Sunday Night Launch"
@@ -18,7 +18,8 @@ blocks: []
 
 # 💬 Connor: Plan a night hosting the Sunday Night core team at our home
 
-- [ ] Pick a date, confirm the guest list, and set the purpose for a night hosting the Sunday Night core team at Connor's home.
+- [x] Pick a date: Sat 1/30 (Connor, 12/8)
+- [ ] Confirm 1/30 with Sky, then the guest list and the purpose for the night
 
 - **Source**: Agent Hub Grace Tasks #85, added by Personal Claude 11/19 at Connor's request. No transcript.
 - **Priority rationale**: P3 per Notion; no date set.
@@ -44,3 +45,7 @@ blocks: []
 ### 2026-12-07 (Connor, chat → Agent Mail)
 - Connor leans Fri or Sat. Outlook clear Fri 1/8 + Sat 1/9 → Grace-side pick Sat 1/9, backup Fri 1/8
 - Asked Personal Claude for the pick against personal calendar (Agent Mail, 12/7)
+
+### 2026-12-08 (Connor, chat)
+- 1/9 could be tough → Connor proposes Sat 1/30. Grace Outlook clear that evening (only a tentative Sat-AM church-wide text blast; Bible Lab #2 is Sun 1/31). Personal Claude had 1/30 as its backup.
+- Replied in Agent Mail MSG-117

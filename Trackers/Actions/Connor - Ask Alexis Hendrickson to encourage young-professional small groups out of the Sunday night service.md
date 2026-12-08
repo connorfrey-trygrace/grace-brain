@@ -1,12 +1,13 @@
 ---
 name: "🤝 Connor: Ask Alexis Hendrickson to encourage young-professional small groups out of the Sunday night service"
-status: active
+status: completed
 priority: P1
 owner: "Connor"
 added: 2026-08-12
 deadline: "2026-12-31"
 needs_by: 2026-12-15
-last_mentioned: "2026-12-01"
+resolved: 2026-12-08
+last_mentioned: "2026-12-08"
 source: "Connor, 2026-08-12 (direct request while finalizing the Connect-portion 8-week plan)"
 projects:
   - "Sunday Night Launch"
@@ -16,11 +17,11 @@ people:
 
 # 🤝 Connor: Ask Alexis Hendrickson to encourage young-professional small groups out of the Sunday night service
 
-- [ ] Ask **Alexis Hendrickson** (Director of Small Groups) to actively encourage and support young-professional small groups formed out of the Sunday night service.
+- [x] Ask **Alexis Hendrickson** (Director of Small Groups) to actively encourage and support young-professional small groups formed out of the Sunday night service.
 
 - **Priority rationale**: no one is blocked, nothing downstream depends on it, and it is deliberately future-dated. Importance is real but the timing is the whole point.
 - **Status history**: **Owner**: Connor
-- **Status**: Active — date-locked hold released 2026-12-01 as planned; ask Alexis before needs_by 12/15.
+- **Status**: **Completed 2026-12-08**: Connor asked Alexis.
 - **Re-activate**: 2026-12-01.
 
 ## Why December and not now
@@ -85,3 +86,6 @@ Worth having ready when the conversation happens:
 
 ### 2026-12-08 (cloud 5am, Step 3.5)
 - → priority: P2 → P1 (inside 7-day window)
+
+### 2026-12-08 (Connor, chat) — completed
+- Connor: done
