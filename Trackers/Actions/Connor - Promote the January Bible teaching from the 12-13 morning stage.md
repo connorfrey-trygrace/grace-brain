@@ -90,3 +90,4 @@ blocks: []
 
 ### 2026-12-08 (Connor, chat)
 - Backup Bible Labs slide v4: dragon + angel icons from game-icons.net (Lorc, CC BY 3.0, recolored); rapture left off → Events/2026-09-20-Sunday-Night-Service/Discussion-Slides/12.13.26 - Bible Labs (backup) v4.png
+- v5: toned down (cut trumpet, Α/Ω bubbles, stars; smaller dragon); angel swapped for a Rev 4:8 seraph (six wings, full of eyes) assembled from game-icons "Feathered wing" + "Six eyes" (Lorc, CC BY 3.0) → …/Discussion-Slides/12.13.26 - Bible Labs (backup) v5.png
