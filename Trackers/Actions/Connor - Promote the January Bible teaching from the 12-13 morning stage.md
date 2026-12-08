@@ -84,3 +84,6 @@ blocks: []
 
 ### 2026-12-08 (Connor, chat)
 - Pitch cut to ~20s Bible Lab-only payoff off the Hallelujah Chorus reveal (v2)
+
+### 2026-12-08 (Connor, chat → ClickUp)
+- Bible Labs comms request submitted (all three dates, billing N/A) → [[Events/2027-01-10-Bible-Labs/2027-01-10-Bible-Labs-Comms-Request]]
