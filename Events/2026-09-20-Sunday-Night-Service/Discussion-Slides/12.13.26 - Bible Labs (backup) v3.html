@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!-- Backup Bible Labs slide v3 for the 12/13 AM pitch. v3 adds Revelation imagery (Connor 12/8): scroll with seven seals (Rev 5:1), trumpet (Rev 8), Alpha/Omega (Rev 22:13), seven stars (Rev 1:16), seven lampstands (Rev 1:12). Connor 12/8: "make the bible lab slide a LOT more fun". Element-tile motif: Bi (bismuth, 83) and La (lanthanum, 57) are real periodic-table symbols. Facts from the Bible Labs comms request submitted 2026-12-08. Brand: four colors + white, Lato. Render: Chrome headless 1920x1080. -->
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Lato';font-weight:300;src:url('file:///Users/connorfrey/Library/CloudStorage/Dropbox/Vaults/Grace Brain/Workflows/assets/fonts/Lato-Light.ttf')}
+@font-face{font-family:'Lato';font-weight:400;src:url('file:///Users/connorfrey/Library/CloudStorage/Dropbox/Vaults/Grace Brain/Workflows/assets/fonts/Lato-Regular.ttf')}
+@font-face{font-family:'Lato';font-weight:900;src:url('file:///Users/connorfrey/Library/CloudStorage/Dropbox/Vaults/Grace Brain/Workflows/assets/fonts/Lato-Black.ttf')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:radial-gradient(ellipse at 78% 55%,#25497f 0%,#1C3B6B 55%,#152d52 100%);font-family:'Lato';color:#fff;-webkit-font-smoothing:antialiased}
+.wrap{position:absolute;left:150px;top:0;bottom:110px;width:1150px;display:flex;flex-direction:column;justify-content:center}
+.kicker{font-weight:900;font-size:40px;letter-spacing:.14em;text-transform:uppercase;color:#2F97A0}
+.hero{display:flex;align-items:flex-end;gap:10px;margin-top:34px;line-height:1}
+.word{display:flex;align-items:flex-end;margin-right:44px}
+.tile{position:relative;width:210px;height:210px;border:7px solid #2F97A0;background:rgba(47,151,160,.22);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:150px;letter-spacing:-.02em;transform:rotate(-4deg);box-shadow:10px 10px 0 rgba(0,0,0,.18)}
+.tile.b{transform:rotate(3deg)}
+.tile .n{position:absolute;top:10px;left:14px;font-size:30px;font-weight:900;color:#E3E3E3;letter-spacing:0}
+.tile .m{position:absolute;bottom:10px;right:14px;font-size:20px;font-weight:400;color:#E3E3E3;letter-spacing:.04em}
+.rest{font-weight:900;font-size:180px;letter-spacing:-.02em;margin-left:16px;margin-bottom:6px}
+.when{margin-top:64px;font-weight:900;font-size:48px;letter-spacing:.12em;text-transform:uppercase}
+.when span{color:#2F97A0}
+.where{font-weight:400;font-size:42px;color:#E3E3E3;margin-top:18px}
+.cta{display:inline-block;margin-top:44px;background:#2F97A0;color:#fff;font-weight:900;font-size:36px;letter-spacing:.12em;text-transform:uppercase;padding:20px 34px;transform:rotate(-1.5deg);align-self:flex-start}
+.art{position:absolute;right:60px;top:70px;width:640px;height:760px}
+.lamps{position:absolute;left:150px;bottom:60px;width:560px;height:126px}
+.logo{position:absolute;right:120px;bottom:90px;height:80px}
+</style></head><body>
+<svg class="art" viewBox="0 0 640 760" xmlns="http://www.w3.org/2000/svg">
+  <!-- scroll with seven seals (Rev 5:1) -->
+  <g transform="translate(40 85) rotate(-12) scale(.92)">
+    <rect x="20" y="0" width="230" height="110" fill="rgba(227,227,227,.10)" stroke="#E3E3E3" stroke-width="6"/>
+    <rect x="0" y="-8" width="26" height="126" rx="13" fill="#1C3B6B" stroke="#E3E3E3" stroke-width="6"/>
+    <rect x="244" y="-8" width="26" height="126" rx="13" fill="#1C3B6B" stroke="#E3E3E3" stroke-width="6"/>
+    <g stroke="#ABABAB" stroke-width="4"><line x1="50" y1="30" x2="215" y2="30"/><line x1="50" y1="52" x2="200" y2="52"/></g>
+    <circle cx="48" cy="100" r="11" fill="#2F97A0" stroke="#E3E3E3" stroke-width="3"/><circle cx="76" cy="100" r="11" fill="#2F97A0" stroke="#E3E3E3" stroke-width="3"/><circle cx="104" cy="100" r="11" fill="#2F97A0" stroke="#E3E3E3" stroke-width="3"/><circle cx="132" cy="100" r="11" fill="#2F97A0" stroke="#E3E3E3" stroke-width="3"/><circle cx="160" cy="100" r="11" fill="#2F97A0" stroke="#E3E3E3" stroke-width="3"/><circle cx="188" cy="100" r="11" fill="#2F97A0" stroke="#E3E3E3" stroke-width="3"/><circle cx="216" cy="100" r="11" fill="#2F97A0" stroke="#E3E3E3" stroke-width="3"/>
+  </g>
+  <!-- trumpet (Rev 8) -->
+  <g transform="translate(450 315) rotate(-35) scale(1.0)" fill="none" stroke="#E3E3E3" stroke-width="7" stroke-linejoin="round">
+    <path d="M0 0 h110 l55 -32 v64 l-55 -32" fill="rgba(227,227,227,.08)"/>
+    <rect x="-22" y="-7" width="22" height="14" fill="#E3E3E3"/>
+    <path d="M185 -40 q20 40 0 80" stroke="#2F97A0"/><path d="M205 -58 q32 58 0 116" stroke="#2F97A0"/>
+  </g>
+  <!-- alpha + omega bubbles (Rev 22:13), plain bubbles, seven stars (Rev 1:16) -->
+  <g fill="none" stroke="#2F97A0" stroke-width="6">
+    <circle cx="330" cy="165" r="34"/><circle cx="410" cy="235" r="30"/>
+    <circle cx="370" cy="80" r="14"/><circle cx="300" cy="260" r="12"/>
+  </g>
+  <g font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <text x="330" y="180" font-size="40">Α</text><text x="410" y="249" font-size="36">Ω</text>
+  </g>
+  <path transform="translate(470 95) scale(1.3)" d="M0,-10 L2.4,-3.2 L9.5,-3.1 L3.8,1.2 L5.9,8.1 L0,4 L-5.9,8.1 L-3.8,1.2 L-9.5,-3.1 L-2.4,-3.2 Z" fill="#E3E3E3"/><path transform="translate(600 440) scale(1.0)" d="M0,-10 L2.4,-3.2 L9.5,-3.1 L3.8,1.2 L5.9,8.1 L0,4 L-5.9,8.1 L-3.8,1.2 L-9.5,-3.1 L-2.4,-3.2 Z" fill="#E3E3E3"/><path transform="translate(250 250) scale(1.1)" d="M0,-10 L2.4,-3.2 L9.5,-3.1 L3.8,1.2 L5.9,8.1 L0,4 L-5.9,8.1 L-3.8,1.2 L-9.5,-3.1 L-2.4,-3.2 Z" fill="#E3E3E3"/><path transform="translate(600 150) scale(0.9)" d="M0,-10 L2.4,-3.2 L9.5,-3.1 L3.8,1.2 L5.9,8.1 L0,4 L-5.9,8.1 L-3.8,1.2 L-9.5,-3.1 L-2.4,-3.2 Z" fill="#E3E3E3"/><path transform="translate(185 330) scale(0.8)" d="M0,-10 L2.4,-3.2 L9.5,-3.1 L3.8,1.2 L5.9,8.1 L0,4 L-5.9,8.1 L-3.8,1.2 L-9.5,-3.1 L-2.4,-3.2 Z" fill="#E3E3E3"/><path transform="translate(555 40) scale(1.0)" d="M0,-10 L2.4,-3.2 L9.5,-3.1 L3.8,1.2 L5.9,8.1 L0,4 L-5.9,8.1 L-3.8,1.2 L-9.5,-3.1 L-2.4,-3.2 Z" fill="#E3E3E3"/><path transform="translate(440 300) scale(0.8)" d="M0,-10 L2.4,-3.2 L9.5,-3.1 L3.8,1.2 L5.9,8.1 L0,4 L-5.9,8.1 L-3.8,1.2 L-9.5,-3.1 L-2.4,-3.2 Z" fill="#E3E3E3"/>
+  <!-- flask -->
+  <g transform="translate(130 300) rotate(8 190 230)">
+    <path d="M150 0 h80 v150 L370 420 q20 40 -20 40 H30 q-40 0 -20 -40 L150 150 Z" fill="rgba(227,227,227,.06)" stroke="#E3E3E3" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M95 260 Q190 230 285 260 L355 400 q14 30 -14 30 H39 q-28 0 -14 -30 Z" fill="#2F97A0" opacity=".9"/>
+    <circle cx="140" cy="360" r="16" fill="#E3E3E3" opacity=".7"/><circle cx="225" cy="330" r="11" fill="#E3E3E3" opacity=".7"/><circle cx="270" cy="385" r="8" fill="#E3E3E3" opacity=".7"/>
+    <rect x="135" y="-18" width="110" height="26" rx="6" fill="#E3E3E3"/>
+  </g>
+</svg>
+<div class="wrap">
+  <div class="kicker">Dragons. Trumpets. Seven seals.</div>
+  <div class="hero">
+    <div class="word"><div class="tile"><span class="n">83</span>Bi<span class="m">BIBLE</span></div><div class="rest">ble</div></div>
+    <div class="word"><div class="tile b"><span class="n">57</span>La<span class="m">LAB</span></div><div class="rest">bs</div></div>
+  </div>
+  <div class="when">Jan 10 <span>·</span> Jan 31 <span>·</span> Mar 7 <span>|</span> 7:15 PM</div>
+  <div class="where">Right after the 6 PM service. 20 minutes with Pastor John, then your questions.</div>
+  <div class="cta">No sign-up. Just come!</div>
+</div>
+<svg class="lamps" viewBox="0 0 400 90" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0 0)"><path d="M14 0 q-9 14 0 22 q9 -8 0 -22Z" fill="#2F97A0"/><rect x="6" y="24" width="16" height="8" fill="#ABABAB"/><rect x="12" y="32" width="4" height="44" fill="#ABABAB"/><path d="M0 86 h28 l-8 -10 h-12 Z" fill="#ABABAB"/></g><g transform="translate(56 0)"><path d="M14 0 q-9 14 0 22 q9 -8 0 -22Z" fill="#2F97A0"/><rect x="6" y="24" width="16" height="8" fill="#ABABAB"/><rect x="12" y="32" width="4" height="44" fill="#ABABAB"/><path d="M0 86 h28 l-8 -10 h-12 Z" fill="#ABABAB"/></g><g transform="translate(112 0)"><path d="M14 0 q-9 14 0 22 q9 -8 0 -22Z" fill="#2F97A0"/><rect x="6" y="24" width="16" height="8" fill="#ABABAB"/><rect x="12" y="32" width="4" height="44" fill="#ABABAB"/><path d="M0 86 h28 l-8 -10 h-12 Z" fill="#ABABAB"/></g><g transform="translate(168 0)"><path d="M14 0 q-9 14 0 22 q9 -8 0 -22Z" fill="#2F97A0"/><rect x="6" y="24" width="16" height="8" fill="#ABABAB"/><rect x="12" y="32" width="4" height="44" fill="#ABABAB"/><path d="M0 86 h28 l-8 -10 h-12 Z" fill="#ABABAB"/></g><g transform="translate(224 0)"><path d="M14 0 q-9 14 0 22 q9 -8 0 -22Z" fill="#2F97A0"/><rect x="6" y="24" width="16" height="8" fill="#ABABAB"/><rect x="12" y="32" width="4" height="44" fill="#ABABAB"/><path d="M0 86 h28 l-8 -10 h-12 Z" fill="#ABABAB"/></g><g transform="translate(280 0)"><path d="M14 0 q-9 14 0 22 q9 -8 0 -22Z" fill="#2F97A0"/><rect x="6" y="24" width="16" height="8" fill="#ABABAB"/><rect x="12" y="32" width="4" height="44" fill="#ABABAB"/><path d="M0 86 h28 l-8 -10 h-12 Z" fill="#ABABAB"/></g><g transform="translate(336 0)"><path d="M14 0 q-9 14 0 22 q9 -8 0 -22Z" fill="#2F97A0"/><rect x="6" y="24" width="16" height="8" fill="#ABABAB"/><rect x="12" y="32" width="4" height="44" fill="#ABABAB"/><path d="M0 86 h28 l-8 -10 h-12 Z" fill="#ABABAB"/></g></svg>
+<img class="logo" src="file:///Users/connorfrey/Library/CloudStorage/Dropbox/Vaults/Grace Brain/Workflows/assets/brand/grace-logo-white.png">
+</body></html>
