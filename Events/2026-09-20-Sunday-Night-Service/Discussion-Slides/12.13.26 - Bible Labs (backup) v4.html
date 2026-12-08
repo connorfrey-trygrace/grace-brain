@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!-- Backup Bible Labs slide v3 for the 12/13 AM pitch. v3 adds Revelation imagery (Connor 12/8): scroll with seven seals (Rev 5:1), trumpet (Rev 8), Alpha/Omega (Rev 22:13), seven stars (Rev 1:16), seven lampstands (Rev 1:12). Connor 12/8: "make the bible lab slide a LOT more fun". Element-tile motif: Bi (bismuth, 83) and La (lanthanum, 57) are real periodic-table symbols. Facts from the Bible Labs comms request submitted 2026-12-08. Brand: four colors + white, Lato. Render: Chrome headless 1920x1080. -->
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Lato';font-weight:300;src:url('file:///Users/connorfrey/Library/CloudStorage/Dropbox/Vaults/Grace Brain/Workflows/assets/fonts/Lato-Light.ttf')}
+@font-face{font-family:'Lato';font-weight:400;src:url('file:///Users/connorfrey/Library/CloudStorage/Dropbox/Vaults/Grace Brain/Workflows/assets/fonts/Lato-Regular.ttf')}
+@font-face{font-family:'Lato';font-weight:900;src:url('file:///Users/connorfrey/Library/CloudStorage/Dropbox/Vaults/Grace Brain/Workflows/assets/fonts/Lato-Black.ttf')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:radial-gradient(ellipse at 78% 55%,#25497f 0%,#1C3B6B 55%,#152d52 100%);font-family:'Lato';color:#fff;-webkit-font-smoothing:antialiased}
+.wrap{position:absolute;left:150px;top:0;bottom:110px;width:1150px;display:flex;flex-direction:column;justify-content:center}
+.kicker{font-weight:900;font-size:40px;letter-spacing:.14em;text-transform:uppercase;color:#2F97A0}
+.hero{display:flex;align-items:flex-end;gap:10px;margin-top:34px;line-height:1}
+.word{display:flex;align-items:flex-end;margin-right:44px}
+.tile{position:relative;width:210px;height:210px;border:7px solid #2F97A0;background:rgba(47,151,160,.22);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:150px;letter-spacing:-.02em;transform:rotate(-4deg);box-shadow:10px 10px 0 rgba(0,0,0,.18)}
+.tile.b{transform:rotate(3deg)}
+.tile .n{position:absolute;top:10px;left:14px;font-size:30px;font-weight:900;color:#E3E3E3;letter-spacing:0}
+.tile .m{position:absolute;bottom:10px;right:14px;font-size:20px;font-weight:400;color:#E3E3E3;letter-spacing:.04em}
+.rest{font-weight:900;font-size:180px;letter-spacing:-.02em;margin-left:16px;margin-bottom:6px}
+.when{margin-top:64px;font-weight:900;font-size:48px;letter-spacing:.12em;text-transform:uppercase}
+.when span{color:#2F97A0}
+.where{font-weight:400;font-size:42px;color:#E3E3E3;margin-top:18px}
+.cta{display:inline-block;margin-top:44px;background:#2F97A0;color:#fff;font-weight:900;font-size:36px;letter-spacing:.12em;text-transform:uppercase;padding:20px 34px;transform:rotate(-1.5deg);align-self:flex-start}
+.art{position:absolute;right:60px;top:70px;width:640px;height:760px}
+.lamps{position:absolute;left:150px;bottom:60px;width:560px;height:126px}
+.dragon{position:absolute;left:800px;top:700px;width:310px;height:310px;opacity:.95}
+.angel{position:absolute;left:1105px;top:320px;width:190px;height:190px}
+.logo{position:absolute;right:120px;bottom:90px;height:80px}
+</style></head><body>
+<svg class="art" viewBox="0 0 640 760" xmlns="http://www.w3.org/2000/svg">
+  <!-- scroll with seven seals (Rev 5:1) -->
+  <g transform="translate(40 85) rotate(-12) scale(.92)">
+    <rect x="20" y="0" width="230" height="110" fill="rgba(227,227,227,.10)" stroke="#E3E3E3" stroke-width="6"/>
+    <rect x="0" y="-8" width="26" height="126" rx="13" fill="#1C3B6B" stroke="#E3E3E3" stroke-width="6"/>
+    <rect x="244" y="-8" width="26" height="126" rx="13" fill="#1C3B6B" stroke="#E3E3E3" stroke-width="6"/>
+    <g stroke="#ABABAB" stroke-width="4"><line x1="50" y1="30" x2="215" y2="30"/><line x1="50" y1="52" x2="200" y2="52"/></g>
+    <circle cx="48" cy="100" r="11" fill="#2F97A0" stroke="#E3E3E3" stroke-width="3"/><circle cx="76" cy="100" r="11" fill="#2F97A0" stroke="#E3E3E3" stroke-width="3"/><circle cx="104" cy="100" r="11" fill="#2F97A0" stroke="#E3E3E3" stroke-width="3"/><circle cx="132" cy="100" r="11" fill="#2F97A0" stroke="#E3E3E3" stroke-width="3"/><circle cx="160" cy="100" r="11" fill="#2F97A0" stroke="#E3E3E3" stroke-width="3"/><circle cx="188" cy="100" r="11" fill="#2F97A0" stroke="#E3E3E3" stroke-width="3"/><circle cx="216" cy="100" r="11" fill="#2F97A0" stroke="#E3E3E3" stroke-width="3"/>
+  </g>
+  <!-- trumpet (Rev 8) -->
+  <g transform="translate(450 315) rotate(-35) scale(1.0)" fill="none" stroke="#E3E3E3" stroke-width="7" stroke-linejoin="round">
+    <path d="M0 0 h110 l55 -32 v64 l-55 -32" fill="rgba(227,227,227,.08)"/>
+    <rect x="-22" y="-7" width="22" height="14" fill="#E3E3E3"/>
+    <path d="M185 -40 q20 40 0 80" stroke="#2F97A0"/><path d="M205 -58 q32 58 0 116" stroke="#2F97A0"/>
+  </g>
+  <!-- alpha + omega bubbles (Rev 22:13), plain bubbles, seven stars (Rev 1:16) -->
+  <g fill="none" stroke="#2F97A0" stroke-width="6">
+    <circle cx="330" cy="165" r="34"/><circle cx="410" cy="235" r="30"/>
+    <circle cx="370" cy="80" r="14"/><circle cx="300" cy="260" r="12"/>
+  </g>
+  <g font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <text x="330" y="180" font-size="40">Α</text><text x="410" y="249" font-size="36">Ω</text>
+  </g>
+  <path transform="translate(470 95) scale(1.3)" d="M0,-10 L2.4,-3.2 L9.5,-3.1 L3.8,1.2 L5.9,8.1 L0,4 L-5.9,8.1 L-3.8,1.2 L-9.5,-3.1 L-2.4,-3.2 Z" fill="#E3E3E3"/><path transform="translate(600 440) scale(1.0)" d="M0,-10 L2.4,-3.2 L9.5,-3.1 L3.8,1.2 L5.9,8.1 L0,4 L-5.9,8.1 L-3.8,1.2 L-9.5,-3.1 L-2.4,-3.2 Z" fill="#E3E3E3"/><path transform="translate(250 250) scale(1.1)" d="M0,-10 L2.4,-3.2 L9.5,-3.1 L3.8,1.2 L5.9,8.1 L0,4 L-5.9,8.1 L-3.8,1.2 L-9.5,-3.1 L-2.4,-3.2 Z" fill="#E3E3E3"/><path transform="translate(600 150) scale(0.9)" d="M0,-10 L2.4,-3.2 L9.5,-3.1 L3.8,1.2 L5.9,8.1 L0,4 L-5.9,8.1 L-3.8,1.2 L-9.5,-3.1 L-2.4,-3.2 Z" fill="#E3E3E3"/><path transform="translate(185 330) scale(0.8)" d="M0,-10 L2.4,-3.2 L9.5,-3.1 L3.8,1.2 L5.9,8.1 L0,4 L-5.9,8.1 L-3.8,1.2 L-9.5,-3.1 L-2.4,-3.2 Z" fill="#E3E3E3"/><path transform="translate(555 40) scale(1.0)" d="M0,-10 L2.4,-3.2 L9.5,-3.1 L3.8,1.2 L5.9,8.1 L0,4 L-5.9,8.1 L-3.8,1.2 L-9.5,-3.1 L-2.4,-3.2 Z" fill="#E3E3E3"/><path transform="translate(440 300) scale(0.8)" d="M0,-10 L2.4,-3.2 L9.5,-3.1 L3.8,1.2 L5.9,8.1 L0,4 L-5.9,8.1 L-3.8,1.2 L-9.5,-3.1 L-2.4,-3.2 Z" fill="#E3E3E3"/>
+  <!-- flask -->
+  <g transform="translate(130 300) rotate(8 190 230)">
+    <path d="M150 0 h80 v150 L370 420 q20 40 -20 40 H30 q-40 0 -20 -40 L150 150 Z" fill="rgba(227,227,227,.06)" stroke="#E3E3E3" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M95 260 Q190 230 285 260 L355 400 q14 30 -14 30 H39 q-28 0 -14 -30 Z" fill="#2F97A0" opacity=".9"/>
+    <circle cx="140" cy="360" r="16" fill="#E3E3E3" opacity=".7"/><circle cx="225" cy="330" r="11" fill="#E3E3E3" opacity=".7"/><circle cx="270" cy="385" r="8" fill="#E3E3E3" opacity=".7"/>
+    <rect x="135" y="-18" width="110" height="26" rx="6" fill="#E3E3E3"/>
+  </g>
+</svg>
+<div class="wrap">
+  <div class="kicker">Dragons. Trumpets. Seven seals.</div>
+  <div class="hero">
+    <div class="word"><div class="tile"><span class="n">83</span>Bi<span class="m">BIBLE</span></div><div class="rest">ble</div></div>
+    <div class="word"><div class="tile b"><span class="n">57</span>La<span class="m">LAB</span></div><div class="rest">bs</div></div>
+  </div>
+  <div class="when">Jan 10 <span>·</span> Jan 31 <span>·</span> Mar 7 <span>|</span> 7:15 PM</div>
+  <div class="where">Right after the 6 PM service. 20 minutes with Pastor John, then your questions.</div>
+  <div class="cta">No sign-up. Just come!</div>
+</div>
+<svg class="lamps" viewBox="0 0 400 90" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0 0)"><path d="M14 0 q-9 14 0 22 q9 -8 0 -22Z" fill="#2F97A0"/><rect x="6" y="24" width="16" height="8" fill="#ABABAB"/><rect x="12" y="32" width="4" height="44" fill="#ABABAB"/><path d="M0 86 h28 l-8 -10 h-12 Z" fill="#ABABAB"/></g><g transform="translate(56 0)"><path d="M14 0 q-9 14 0 22 q9 -8 0 -22Z" fill="#2F97A0"/><rect x="6" y="24" width="16" height="8" fill="#ABABAB"/><rect x="12" y="32" width="4" height="44" fill="#ABABAB"/><path d="M0 86 h28 l-8 -10 h-12 Z" fill="#ABABAB"/></g><g transform="translate(112 0)"><path d="M14 0 q-9 14 0 22 q9 -8 0 -22Z" fill="#2F97A0"/><rect x="6" y="24" width="16" height="8" fill="#ABABAB"/><rect x="12" y="32" width="4" height="44" fill="#ABABAB"/><path d="M0 86 h28 l-8 -10 h-12 Z" fill="#ABABAB"/></g><g transform="translate(168 0)"><path d="M14 0 q-9 14 0 22 q9 -8 0 -22Z" fill="#2F97A0"/><rect x="6" y="24" width="16" height="8" fill="#ABABAB"/><rect x="12" y="32" width="4" height="44" fill="#ABABAB"/><path d="M0 86 h28 l-8 -10 h-12 Z" fill="#ABABAB"/></g><g transform="translate(224 0)"><path d="M14 0 q-9 14 0 22 q9 -8 0 -22Z" fill="#2F97A0"/><rect x="6" y="24" width="16" height="8" fill="#ABABAB"/><rect x="12" y="32" width="4" height="44" fill="#ABABAB"/><path d="M0 86 h28 l-8 -10 h-12 Z" fill="#ABABAB"/></g><g transform="translate(280 0)"><path d="M14 0 q-9 14 0 22 q9 -8 0 -22Z" fill="#2F97A0"/><rect x="6" y="24" width="16" height="8" fill="#ABABAB"/><rect x="12" y="32" width="4" height="44" fill="#ABABAB"/><path d="M0 86 h28 l-8 -10 h-12 Z" fill="#ABABAB"/></g><g transform="translate(336 0)"><path d="M14 0 q-9 14 0 22 q9 -8 0 -22Z" fill="#2F97A0"/><rect x="6" y="24" width="16" height="8" fill="#ABABAB"/><rect x="12" y="32" width="4" height="44" fill="#ABABAB"/><path d="M0 86 h28 l-8 -10 h-12 Z" fill="#ABABAB"/></g></svg>
+<!-- Dragon + angel icons: "Dragon head" and "Angel wings" by Lorc, game-icons.net, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/); recolored. -->
+<svg class="dragon" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path fill="#2F97A0" d="M200.947 18.686c-6.98.087-14.64.774-22.85 1.9 27.57 20.468 51.098 45.25 67.594 70.527 1.66 0 3.312.012 4.958.047 18.066.39 35.487 2.906 53.217 7.2-15.695-28.457-29.935-50.19-47.45-63.22-13.817-10.278-30.063-16.168-52.52-16.454-.967-.013-1.95-.013-2.948 0zm-91.66 22.96c-.73-.002-1.46.006-2.195.022-14.045.31-29.36 3.92-46.86 11.13 56.18 18.807 106.985 50.468 133.907 83.585 18.377-5.13 29.44-14.72 36.454-28.817C195.84 78.18 168.118 56.19 140.65 46.96c-10.168-3.418-20.433-5.306-31.363-5.315zm-.203 52.786c-39.42 6.758-74.73 31.854-87.822 74.19v322.345h212.73C100.352 442.58 61.19 206.49 187.115 230.104c5.838-14.164 9.92-28.027 11.018-41.465l18.627 1.522c-1.684 20.592-8.828 40.49-18.033 59.943-.732 2.035-1.472 4.12-2.186 6.063 32.842 85.24 113.77 160.69 169.495 168.197.915.033 1.905-.002 2.953-.09 17.016 1.035 35.86-4.222 52.21-22.304l7.984-8.83-10.473-5.658c-6.507-3.515-14.29-7.094-18.167-10.925-1.938-1.916-2.793-3.47-3.074-5.194-.282-1.725-.13-4.227 2.23-8.578l10.673-19.656-21.484 6.222c-6.304 1.825-17.305-3.032-23.224-10.71-2.96-3.84-4.408-7.907-4.387-10.843.02-2.938.72-5.125 4.747-8.05l19.453-14.125-23.884-2.72c-9.974-1.137-16.37-6.658-19.17-12.294-2.802-5.634-2.312-10.084 1.375-13.31l12.204-10.677-15.358-5.205c-6.717-2.276-10.296-7.555-10.357-10.633-.028-1.373.238-2.666 1.843-4.476 10.93-2.39 21.258-.45 28.088 6.374 6.154 6.146 8.35 15.128 6.977 24.832 8.55-2.254 16.985-1.616 24.112 2.494 9.34 5.387 14.647 15.692 15.67 27.965 15.212-10.132 32.152-12.725 45.262-5.164 15.467 8.92 21.36 29.513 16.805 51.75 23.992-33.355 34.588-75.717 5.617-120.43-46.726-4.442-81.693-30.676-93.293-67.64-5.026-16.016-21.284-28.67-42-37.904l-.08.217c-29.74-10.823-55.575-17.35-82.604-18.733l.08.155c-2.294-.093-4.56-.16-6.762-.172-9.537 22.874-28.662 39.9-57.436 46.054l-5.906 1.262-3.576-4.864c-14.216-19.33-41.23-40.452-74.002-58.074zm156.215 65.26c27.927-.073 44.874 11.617 42.09 44.45-35.844 3.39-51.933-16.683-63.074-42.632 7.507-1.155 14.538-1.8 20.983-1.817zm48.407 66.363c3.708.07 7.14.994 10.014 2.812-1.51 1.102-2.898 2.28-4.16 3.543-5.246 5.24-8.087 12.122-7.956 18.742.183 9.322 5.27 17.184 12.68 22.56-3.14 8.103-2.452 17.455 1.407 25.22 3.813 7.668 10.54 14.273 19.302 18.398-1.445 3.366-2.375 6.862-2.4 10.33-.062 8.407 3.38 16.042 8.273 22.39 6.792 8.81 16.862 15.936 28.026 17.91-.183 2.18-.204 4.333.133 6.407 1.05 6.444 4.515 11.66 8.38 15.48 3.41 3.37 7.19 5.892 10.798 7.993-6.345 4.792-12.414 7.056-18.618 7.79-6.515-7.937-9.71-19.084-9.41-31.454-11.767 6.177-24.21 7.156-34.12 1.44-14.668-8.46-19.393-29.036-13.187-50.33-11.336 2.77-22.13.92-29.187-6.132-8.875-8.865-9.535-23.626-3.094-37.95-3.676-.615-6.963-2.166-9.525-4.725-8.808-8.798-5.773-26.09 6.776-38.626 7.843-7.835 17.546-11.957 25.87-11.8z"/></svg>
+<svg class="angel" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path fill="#E3E3E3" d="M92.438 28.97C75.263 47.722 60.826 69.69 49.593 94L167.5 204.656l-12.78 13.625L41.905 112.407c-9.19 24.257-15.377 50.455-18.156 77.844l116.156 58.72-8.437 16.686L22.312 210.47c-.963 24.45.777 49.666 5.437 75.155l100.53 8.313-1.53 18.625-94.97-7.844c.743 3.09 1.515 6.185 2.345 9.28 4.43 16.51 9.94 32.34 16.375 47.438 8.757-1.615 17.808-3.274 27.813-5.157 26.754-5.033 53.093-10.06 53.093-10.06l3.5 18.342s-26.368 5.054-53.156 10.094c-8.012 1.508-15.797 2.97-23.188 4.344 8.65 17.507 18.62 33.887 29.657 49l60.843-34.28L158.22 410l-58.407 32.938c12.202 14.79 25.482 28.186 39.624 40l17.157-20.344c1.38-20.537 4.963-37.725 14.375-51.72 6.338-9.425 15.44-16.826 27.155-21.937C189.86 376.115 183.3 361.62 179 345.594c-14.526-54.15.58-108.49 36.406-138.094L92.436 28.97zm330.843 0L300.314 207.5c35.826 29.604 50.964 83.943 36.437 138.094-4.26 15.877-10.768 30.237-18.938 42.97 12.345 5.384 21.554 13.502 27.5 23.655 7.81 13.333 10.495 29.117 11.407 47.467l19.592 23.25c14.14-11.813 27.423-25.208 39.625-40L357.5 410l9.188-16.28L427.53 428c11.04-15.117 21.006-31.49 29.658-49-7.4-1.374-15.207-2.836-23.22-4.344-26.787-5.04-53.156-10.094-53.156-10.094l3.5-18.343s26.372 5.027 53.125 10.06c9.794 1.844 19.196 3.598 27.813 5.19 6.44-15.105 11.944-30.954 16.375-47.47.83-3.095 1.602-6.19 2.344-9.28L389 312.56l-1.53-18.625L488 285.625c4.66-25.49 6.37-50.705 5.406-75.156L384.25 265.655l-8.438-16.687L492 190.25c-2.783-27.4-8.956-53.61-18.156-77.875L361.03 218.28l-12.81-13.624L466.124 94c-11.236-24.31-25.668-46.277-42.844-65.03zM256.095 290.03c-10.452 0-20.172 5.342-27.78 15.126-7.61 9.784-12.658 23.895-12.658 39.688 0 15.793 5.047 29.903 12.656 39.687 7.61 9.785 17.33 15.158 27.782 15.158 10.452 0 20.14-5.373 27.75-15.157 7.61-9.783 12.656-23.893 12.656-39.686s-5.047-29.904-12.656-39.688c-7.61-9.784-17.298-15.125-27.75-15.125zm39.625 111.19c-10.36 11.14-24.236 18.342-39.626 18.342-14.957 0-28.49-6.798-38.75-17.406-2.662.66-5.147 1.384-7.438 2.188-11.464 4.02-18.388 9.46-23.437 16.97-9.19 13.66-11.542 37.05-11.907 69.248h163.812c-.135-31.55-1.154-55.19-9.188-68.906-4.42-7.55-10.596-12.946-21.562-17.062-3.467-1.302-7.433-2.437-11.906-3.375z"/></svg>
+<img class="logo" src="file:///Users/connorfrey/Library/CloudStorage/Dropbox/Vaults/Grace Brain/Workflows/assets/brand/grace-logo-white.png">
+</body></html>
