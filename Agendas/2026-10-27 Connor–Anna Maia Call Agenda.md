@@ -42,7 +42,7 @@ participants:
 - **Collateral:** What's the status of the comms request (Anna's) and Callie's graphics or sign-up link? Sunday Night needs a slide or link to promote it.
 - **Stage plug dates:** Connor is away 11/1, which is also Baptism Sunday. That leaves 11/8, 11/15 and 11/22.
 - **11/22 crossover:** Anna is on stage the night before Friendsgiving. Should she give the invite herself?
-- **Reverse plug:** At Friendsgiving's worship time, a short "if you like this, come Sunday nights" invite, maybe naming the next Sunday's hook. Who gives it, and is that OK with her? → [[Trackers/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]
+- **Reverse plug:** At Friendsgiving's worship time, a short "if you like this, come Sunday nights" invite, maybe naming the next Sunday's hook. Who gives it, and is that OK with her? → [[Archive/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]
 - **One message:** Agree on wording so YP and Sunday Night read as one front, which is what Anna asked for on 9/30.
 
 ---

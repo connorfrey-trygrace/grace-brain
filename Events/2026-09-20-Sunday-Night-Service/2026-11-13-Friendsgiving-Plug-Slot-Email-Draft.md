@@ -2,7 +2,7 @@
 title: "Email to Anna: Friendsgiving plug slot + marketing folder (draft)"
 date: 2026-11-13
 status: sent 2026-11-13 9:10 PM via Outlook (verified in Sent Items)
-action: "[[Trackers/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]"
+action: "[[Archive/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]"
 tags: [sunday-night-service, friendsgiving, email, sent]
 ---
 

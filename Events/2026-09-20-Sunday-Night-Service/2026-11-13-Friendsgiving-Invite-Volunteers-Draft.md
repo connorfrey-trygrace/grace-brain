@@ -3,7 +3,7 @@ title: "Friendsgiving invite to YP-age Sunday Night volunteers (draft)"
 date: 2026-11-13
 status: sent 2026-11-13 via PCO to 19
 event: "Friendsgiving (Mon 11/23)"
-action: "[[Trackers/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]"
+action: "[[Archive/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]"
 tags: [sunday-night-service, email, sent]
 ---
 

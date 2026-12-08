@@ -3,7 +3,7 @@ title: Friendsgiving prep pack: Sunday Night input
 date: 2026-11-23
 event: "Friendsgiving (Mon 11/23, 7 PM) → Sunday Night"
 status: ready
-action: "[[Trackers/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]"
+action: "[[Archive/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]"
 related:
   - "[[Trackers/Actions/Connor - Design new ways to collect Sunday Night feedback]]"
   - "[[Events/2026-09-20-Sunday-Night-Service/2026-11-23-Friendsgiving-Plug-Draft]]"

@@ -476,3 +476,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-07 17:32 ET | quick refresh | ROWID 200092–200142 · 42 scanned, 6 Grace-relevant (12/13 slides op: Becky tentative, Brian checking; Inspira ~100 final; Curiosity SMS delivered; Jan trivia theme; John call; unnamed event Q from Callie) · 0 new, 4 appends, 1 closure candidate (Inspira attendance) · 1 unresolved (571-200-2028, likely Rock SMS sender) | elapsed <1m
 
 - 2026-12-08 04:10 ET | agent-hub-visit-local (4 AM) | ROWID 200143–200178 · 34 scanned, 2 Grace-relevant (12/13 cocoa broadcast via John; Keegan small group 12/10) · 1 new, 1 append, 0 closure candidates · 0 unresolved
+
+- 2026-12-08 10:24 ET | quick refresh | ROWID 200179–200184 · 6 scanned, 0 Grace-relevant (Nathan QOTN/short-service feedback ack; Alexis encouragement — no action) · 0 new, 0 appends, 0 closure candidates · 1 unresolved (838-934-9023, recruiting spam — not watchlisted) | elapsed <1m

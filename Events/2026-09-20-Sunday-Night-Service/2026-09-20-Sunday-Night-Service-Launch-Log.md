@@ -738,7 +738,7 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-11-23 11:53 AM (text) · John Slye → Connor, Seth, Brian, Alexis: Advent starts 11/29 — lean into traditional Christmas music; candle lighting in the evening service like AM; Brian speaks 11/29, Alexis 12/6 [199045]
 - 2026-11-23 11:55 AM–12:01 PM (text) · Connor asked for candle-lighting procedure; John: Brian owns it. Brian lining up Advent readers + candle lighting (AM: between 2nd and 3rd song), has candles + wreath, will be there 11/29, sending details by email [199047–199049]
 - 2026-11-22 5:21 PM (email) · 4th Service Volunteering registration: Brittany Fraser (email-only row added to signups)
-- 2026-11-22 7:51 PM (email) · YP connect card: Naomi Shoger → [[Trackers/Actions/Connor - Invite Naomi Shoger (YP connect card) to Sunday Night]]
+- 2026-11-22 7:51 PM (email) · YP connect card: Naomi Shoger → [[Archive/Actions/Connor - Invite Naomi Shoger (YP connect card) to Sunday Night]]
 - 2026-11-23 11:02 AM (email) · John Slye (all-staff "Re: Rev. Ideas"): Seth's "He Is Lord" targeted for 1/10 (Dan. 3); Revelation Trivia idea (sign out front + coffee-bar screen) for next gathering
 - 2026-11-23 12:29 PM (text) · Seth: this week's PCO set isn't Christmas → bumped to after New Year; updated Christmas setlist to PCO Tue 11/24 + Word doc to Brian, Connor, Michael [199054]
 - 2026-11-23 1:08 PM (text) · Anna Maia: Friendsgiving program set — Connor shares about Sunday Evening [199062]

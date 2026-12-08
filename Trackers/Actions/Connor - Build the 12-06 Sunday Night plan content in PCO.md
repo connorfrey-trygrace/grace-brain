@@ -34,7 +34,7 @@ blocks: []
 - **Priority rationale**: Vacca renders slides from PCO Thursday AM.
 - **Needs-by rationale**: Wednesday PCO cadence (Vacca renders Thursday 12/3).
 - **Notes**: Winter Social stays in announcements only if Rock 577 isn't full (11/23 capacity gate) — re-check before Sunday. Boundaries book link goes on the 12/6 QR landing page (Tue 12/1 request).
-- **Related**: prior week [[Trackers/Actions/Connor - Build the 11-29 Sunday Night plan content in PCO]] · [[Trackers/Actions/Connor - Settle the 12-06 QOTN approach with John Slye and Alexis]] · [[Trackers/Actions/Connor - Submit Sunday Night QR landing-page comms request every Tuesday]]
+- **Related**: prior week [[Trackers/Actions/Connor - Build the 11-29 Sunday Night plan content in PCO]] · [[Archive/Actions/Connor - Settle the 12-06 QOTN approach with John Slye and Alexis]] · [[Trackers/Actions/Connor - Submit Sunday Night QR landing-page comms request every Tuesday]]
 
 ### 2026-11-27 (Connor, chat) — created + host items shipped
 - Plan 92214547 was empty (0 items, snapshot) → 13 items added via PCO API, verified in order: Opener hdr, Host - Welcome, Advent Reading, Host Transition hdr, Host - Announcements, Question of the Night hdr, Host - Submit + Intro Alexis, Host - QOTN, QOTN Answer: Alexis, Message hdr, Message: Alexis, Auditorium Discussion hdr, Host - Close

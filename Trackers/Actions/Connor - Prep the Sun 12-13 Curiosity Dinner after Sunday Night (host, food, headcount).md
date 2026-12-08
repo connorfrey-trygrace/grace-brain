@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-12-02
 deadline: 2026-12-11
 needs_by: 2026-12-11
-last_mentioned: "2026-12-07"
+last_mentioned: "2026-12-08"
 source: "Added by Personal Claude from the Grace Calendar (Notion task 109, 2026-12-02); vault note created by cloud 5am run 2026-12-03"
 projects:
   - "Sunday Night Launch"
@@ -23,7 +23,7 @@ blocks: []
 - **Source**: Personal Claude via Grace Tasks (Notion task 109); Calendar-Window shows a Connor solo block set on the 11/13 call with John Slye.
 - **Deadline rationale**: Personal Claude's proposed date (Fri 12/11), two days before the dinner.
 - **Priority rationale**: P1 — 7 days to needs_by (escalation window). Same day Connor is on the 9 AM stage and possibly driving back from Lancaster.
-- **Status**: Active — no prep owner found yet; check with John who owns it.
+- **Status**: Active — food handled by Callie (Noodles & Co., ordered 12/8); host + headcount still unconfirmed.
 
 ### 2026-12-03 (cloud 5am, agent hub)
 - Vault note created for the Notion task that had none
@@ -52,3 +52,7 @@ blocks: []
 ### 2026-12-07 (quick refresh, text)
 - 12:32 PM · YP SMS invite delivered (received on Connor's phone) [200107]
 [Source: iMessage, Rock SMS (chat2452), 2026-12-07]
+
+### 2026-12-08 (email, quick refresh)
+- 10:32 AM · Callie Taylor (cc John): 12/13 catered by Noodles & Company — GF pasta w/ protein + salad (narrowed per Connor); $155.13; could repeat monthly
+[Source: Outlook Inbox, "Curiosity Dinner Menu", 2026-12-08]

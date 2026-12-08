@@ -3,7 +3,7 @@ title: Friendsgiving plug for Sunday Night (draft)
 date: 2026-11-13
 event: "Friendsgiving (Mon 11/23) → Sunday Night"
 status: draft
-action: "[[Trackers/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]"
+action: "[[Archive/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]"
 ---
 # Friendsgiving plug for Sunday Night (draft)
 

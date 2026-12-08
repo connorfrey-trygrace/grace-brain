@@ -24,7 +24,7 @@ flagged: ""
 - [x] Design new ways to collect Sunday Night feedback and test them at Friendsgiving; also reach people who have stopped coming. Don't re-ask what John's survey already answered.
 
 - **Source**: Agent Hub Grace Tasks #84, added by Personal Claude 11/19 at Connor's request. No transcript.
-- **Needs-by rationale**: Friendsgiving 11/23, per [[Trackers/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]. Pair with the plug.
+- **Needs-by rationale**: Friendsgiving 11/23, per [[Archive/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]. Pair with the plug.
 - **Priority rationale**: P2 per Notion; test window is this week.
 - **Status**: **Completed 2026-11-25** — Connor ticked Done on Grace Tasks GRC-84 (prep pack and Friendsgiving test delivered).
 

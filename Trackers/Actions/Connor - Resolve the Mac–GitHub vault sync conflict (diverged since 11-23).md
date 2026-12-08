@@ -25,11 +25,11 @@ blocks: []
   - `Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch-Log.md`
   - `Logs/m365-sync-run-log.md`
   - `People/Good Noodles.md`
-  - `Trackers/Actions/Connor - Invite Naomi Shoger (YP connect card) to Sunday Night.md`
+  - `Archive/Actions/Connor - Invite Naomi Shoger (YP connect card) to Sunday Night.md`
   - `Trackers/Actions/Connor - Submit Sunday Night QR landing-page comms request every Tuesday.md`
   - `Trackers/Actions/Connor - Submit the 4 curiosity-dinner comms requests once Kay sends links.md`
   - `Trackers/Actions/Connor - Tell John Slye Emily Horneffer is off the Sunday Night core team.md`
-  - `Trackers/Actions/Connor - Work out a Friendsgiving plug for Sunday Night.md`
+  - `Archive/Actions/Connor - Work out a Friendsgiving plug for Sunday Night.md`
   - `Workflows/m365-to-obsidian-sync.md`
 - **Also unmerged**: cloud runs that hit conflicts pushed to `origin/cloud/2026-11-22-5am`, `cloud/2026-11-25-5am` and `cloud/2026-11-26-5am`. None of them is in `main`.
 - **Effect**:

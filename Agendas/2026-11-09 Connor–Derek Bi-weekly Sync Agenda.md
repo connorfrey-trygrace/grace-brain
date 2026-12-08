@@ -43,7 +43,7 @@ participants:
 - **Friendsgiving (Mon 11/23):** Anna still hasn't given the go-ahead to promote it from the Sunday Night stage (asked 10/22), and only 11/15 and 11/22 are left. Connor's Friendsgiving → Sunday Night plug (Derek's 10/26 idea) is blocked on the same answer.
 - **Dinner after 11/22:** after the last sync Connor was going to ask Anna on 10/27 about hosting the curiosity dinner after her Sunday. The vault doesn't record an answer, and John's cadence decision for the dinner is still open.
 - **Ask:** can Derek nudge Anna on promotion timing? *(Connor to fill in: what Anna said 10/27 about the dinner.)*
-- Ref: [[Archive/Actions/Anna Maia - Give the go-ahead to advertise Friendsgiving on Sunday night]] · [[Trackers/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]] · [[Archive/Actions/John Slye - Set cadence and next date for the Sunday-evening dinner]]
+- Ref: [[Archive/Actions/Anna Maia - Give the go-ahead to advertise Friendsgiving on Sunday night]] · [[Archive/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]] · [[Archive/Actions/John Slye - Set cadence and next date for the Sunday-evening dinner]]
 
 ## 3. Survey data for the 11/17 All Staff share *(8 days out)*
 - Derek said 10/7 that Sunday Night's survey responses would be segmented out in about a month. On 10/26 they weren't back yet. John has asked whether Connor will have survey results for his share.

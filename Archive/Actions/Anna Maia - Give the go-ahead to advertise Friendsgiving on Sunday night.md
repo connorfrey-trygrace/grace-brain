@@ -15,7 +15,7 @@ projects:
 people:
   - "[[People/Connor Frey]]"
 blocked_by: []
-blocks: ["[[Trackers/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]"]
+blocks: ["[[Archive/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]"]
 ---
 # 🦃 Anna Maia: Give the go-ahead to advertise Friendsgiving on Sunday night
 

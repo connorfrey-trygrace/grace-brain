@@ -25,7 +25,7 @@ participants:
 - **Host vetting decided 11/11.** A new volunteer earns hosting through time involved. Kaymin is serving Front Doors in the meantime. → [[Archive/Actions/Connor - Work out host vetting for Kaymin Dixon]]
 - **Jan–Mar calendar set** on the 11/13 call with John. It covers the 12-week Revelation series and the curiosity dinners (first one 12/13 after Sunday Night; 4 Rock requests submitted). Inspira night moved to 1/24. → [[Transcripts/2026-11-13 15.40 Connor–John Slye Call — Jan–Mar 2027 Sunday Night Calendar]]
 - **Holiday schedule:** John excused Connor on 12/24. Super Bowl 2/14 input went to the leadership chat. 12/27 is held for the holiday schedule.
-- **Friendsgiving plug delivered** 11/23 in Anna's program. → [[Trackers/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]
+- **Friendsgiving plug delivered** 11/23 in Anna's program. → [[Archive/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]
 - **Emily Horneffer stepped off the Sunday Night core team** (11/18 call). She keeps captaining mornings, still attends Sunday Night, and will give feedback. → [[Transcripts/2026-11-18 18.41 Connor–Emily Horneffer Call — Off the Sunday Night Core Team]]
 - **Claude remote control:** Derek turned it on 11/25. Thanks.
 
