@@ -1,6 +1,7 @@
 ---
 name: "💃 Inspira: Send Grace the final 12/6 Country Night attendance"
-status: closure-candidate
+status: completed
+resolved: 2026-12-08
 priority: P3
 owner: "Inspira"
 waiting_on: "Inspira since 2026-12-07 — Sky asked them for final numbers (Connor's request)"
@@ -40,3 +41,6 @@ blocks: []
 - 5:13 PM · Maggie Dozier: final attendance ~100, good for Inspira [200141]
 - → status: waiting-on → closure-candidate. Verify: count + "good enough" both answered → close
 [Source: iMessage, Inspira group (chat2595), 2026-12-07]
+
+### 2026-12-08 (Connor, chat) — closed
+- Connor: "Close them all" (closure candidates) — ~100 attended

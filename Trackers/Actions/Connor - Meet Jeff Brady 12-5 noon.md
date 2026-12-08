@@ -1,6 +1,7 @@
 ---
 name: "☕ Connor: Meet Jeff Brady Sat 12/5 at noon"
-status: closure-candidate
+status: completed
+resolved: 2026-12-08
 priority: P2
 owner: "Connor"
 added: 2026-11-10
@@ -39,3 +40,6 @@ on_hold_since: "2026-11-18 — window gate: nothing to do before the meeting; re
 
 ### 2026-12-05 (text, noon local run)
 - 11:40 AM · Connor: leaving, ETA 12:05 [199880]; 11:42 AM · Jeff: on my way [199883] → closure-candidate
+
+### 2026-12-08 (Connor, chat) — closed
+- Connor: "Close them all" (closure candidates) — meeting happened 12/5

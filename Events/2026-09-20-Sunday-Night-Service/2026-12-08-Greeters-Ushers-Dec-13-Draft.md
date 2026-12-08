@@ -1,7 +1,7 @@
 ---
 title: "Sunday Night greeters + ushers reminder — Dec 13 (draft)"
 date: 2026-12-08
-status: draft — awaiting Connor's OK
+status: approved 2026-12-08 — send Thu 12/10 (PCO has no scheduled send)
 event: "[[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]]"
 tags: [sunday-night-service, email, draft]
 ---

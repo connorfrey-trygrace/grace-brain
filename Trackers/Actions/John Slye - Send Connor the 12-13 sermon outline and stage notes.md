@@ -1,6 +1,7 @@
 ---
 name: "📝 John Slye: Send Connor the 12/13 sermon outline and stage notes"
-status: closure-candidate
+status: completed
+resolved: 2026-12-08
 priority: P1
 owner: "John Slye"
 waiting_on:
@@ -24,7 +25,7 @@ blocks: []
 - **Deadline rationale**: John: "getting ready to send that in today" (12/7).
 - **Needs-by rationale**: Sunday Night PCO due Wed 12/9; discussion slide + QOTN build from the outline.
 - **Priority rationale**: feeds two P1 items due this week.
-- **Status**: Closure candidate 2026-12-08 — outline arrived by email 12/7; AM-announcement notes not seen in email, confirm whether still owed.
+- **Status**: Completed 2026-12-08 — outline arrived 12/7; Connor confirmed close.
 - **Related**: [[Trackers/Actions/Connor - Build the 12-13 Sunday Night plan content in PCO]] · [[Trackers/Actions/Connor - Promote the January Bible teaching from the 12-13 morning stage]]
 
 ### 2026-12-07 (transcript) — created
@@ -37,3 +38,6 @@ blocks: []
 - AM-announcement notes not in that email; not confirmed
 - → status: waiting-on → closure-candidate
 [Source: Outlook Inbox, "Dec 13th outline", 2026-12-07]
+
+### 2026-12-08 (Connor, chat) — closed
+- Connor: "Close them all" (closure candidates) — outline arrived 12/7
