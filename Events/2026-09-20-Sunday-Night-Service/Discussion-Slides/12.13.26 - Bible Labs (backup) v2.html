@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!-- Backup Bible Labs slide v2 for the 12/13 AM pitch. Connor 12/8: "make the bible lab slide a LOT more fun". Element-tile motif: Bi (bismuth, 83) and La (lanthanum, 57) are real periodic-table symbols. Facts from the Bible Labs comms request submitted 2026-12-08. Brand: four colors + white, Lato. Render: Chrome headless 1920x1080. -->
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Lato';font-weight:300;src:url('file:///Users/connorfrey/Library/CloudStorage/Dropbox/Vaults/Grace Brain/Workflows/assets/fonts/Lato-Light.ttf')}
+@font-face{font-family:'Lato';font-weight:400;src:url('file:///Users/connorfrey/Library/CloudStorage/Dropbox/Vaults/Grace Brain/Workflows/assets/fonts/Lato-Regular.ttf')}
+@font-face{font-family:'Lato';font-weight:900;src:url('file:///Users/connorfrey/Library/CloudStorage/Dropbox/Vaults/Grace Brain/Workflows/assets/fonts/Lato-Black.ttf')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:radial-gradient(ellipse at 78% 55%,#25497f 0%,#1C3B6B 55%,#152d52 100%);font-family:'Lato';color:#fff;-webkit-font-smoothing:antialiased}
+.wrap{position:absolute;left:150px;top:0;bottom:40px;width:1150px;display:flex;flex-direction:column;justify-content:center}
+.kicker{font-weight:900;font-size:40px;letter-spacing:.14em;text-transform:uppercase;color:#2F97A0}
+.hero{display:flex;align-items:flex-end;gap:10px;margin-top:34px;line-height:1}
+.word{display:flex;align-items:flex-end;margin-right:44px}
+.tile{position:relative;width:210px;height:210px;border:7px solid #2F97A0;background:rgba(47,151,160,.22);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:150px;letter-spacing:-.02em;transform:rotate(-4deg);box-shadow:10px 10px 0 rgba(0,0,0,.18)}
+.tile.b{transform:rotate(3deg)}
+.tile .n{position:absolute;top:10px;left:14px;font-size:30px;font-weight:900;color:#E3E3E3;letter-spacing:0}
+.tile .m{position:absolute;bottom:10px;right:14px;font-size:20px;font-weight:400;color:#E3E3E3;letter-spacing:.04em}
+.rest{font-weight:900;font-size:180px;letter-spacing:-.02em;margin-left:16px;margin-bottom:6px}
+.when{margin-top:64px;font-weight:900;font-size:48px;letter-spacing:.12em;text-transform:uppercase}
+.when span{color:#2F97A0}
+.where{font-weight:400;font-size:42px;color:#E3E3E3;margin-top:18px}
+.cta{display:inline-block;margin-top:44px;background:#2F97A0;color:#fff;font-weight:900;font-size:36px;letter-spacing:.12em;text-transform:uppercase;padding:20px 34px;transform:rotate(-1.5deg);align-self:flex-start}
+.art{position:absolute;right:60px;top:70px;width:640px;height:760px}
+.logo{position:absolute;right:120px;bottom:90px;height:80px}
+</style></head><body>
+<svg class="art" viewBox="0 0 640 760" xmlns="http://www.w3.org/2000/svg">
+  <!-- bubbles -->
+  <g fill="none" stroke="#2F97A0" stroke-width="6">
+    <circle cx="330" cy="70" r="22"/><circle cx="395" cy="140" r="14"/><circle cx="290" cy="170" r="30"/>
+    <circle cx="360" cy="230" r="12"/><circle cx="420" cy="40" r="10"/>
+  </g>
+  <g fill="#2F97A0" opacity=".55"><circle cx="250" cy="110" r="9"/><circle cx="450" cy="200" r="8"/><circle cx="335" cy="285" r="7"/></g>
+  <!-- flask -->
+  <g transform="translate(130 300) rotate(8 190 230)">
+    <path d="M150 0 h80 v150 L370 420 q20 40 -20 40 H30 q-40 0 -20 -40 L150 150 Z" fill="rgba(227,227,227,.06)" stroke="#E3E3E3" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M95 260 Q190 230 285 260 L355 400 q14 30 -14 30 H39 q-28 0 -14 -30 Z" fill="#2F97A0" opacity=".9"/>
+    <circle cx="140" cy="360" r="16" fill="#E3E3E3" opacity=".7"/><circle cx="225" cy="330" r="11" fill="#E3E3E3" opacity=".7"/><circle cx="270" cy="385" r="8" fill="#E3E3E3" opacity=".7"/>
+    <rect x="135" y="-18" width="110" height="26" rx="6" fill="#E3E3E3"/>
+  </g>
+</svg>
+<div class="wrap">
+  <div class="kicker">Dragons. Trumpets. Seven seals.</div>
+  <div class="hero">
+    <div class="word"><div class="tile"><span class="n">83</span>Bi<span class="m">BIBLE</span></div><div class="rest">ble</div></div>
+    <div class="word"><div class="tile b"><span class="n">57</span>La<span class="m">LAB</span></div><div class="rest">bs</div></div>
+  </div>
+  <div class="when">Jan 10 <span>·</span> Jan 31 <span>·</span> Mar 7 <span>|</span> 7:15 PM</div>
+  <div class="where">Right after the 6 PM service. 20 minutes with Pastor John, then your questions.</div>
+  <div class="cta">No sign-up. Just come!</div>
+</div>
+<img class="logo" src="file:///Users/connorfrey/Library/CloudStorage/Dropbox/Vaults/Grace Brain/Workflows/assets/brand/grace-logo-white.png">
+</body></html>

@@ -51,3 +51,6 @@ blocks: []
 ### 2026-12-08 (quick refresh, email)
 - 3:40 PM · Heather (all staff): events published before 1/4 must be set up by **Tue 12/15**. The 1/24 request probably needs Maggie's Momence link before then.
 [Source: Outlook Inbox, "Holiday Deadline: Emails and Events due Tuesday, December 15", 2026-12-08]
+
+### 2026-12-08 (Connor, chat)
+- Connor: chase Maggie before submitting (Heather's 12/15 cutoff for events published before 1/4). No public 1/24 Momence event found (old link = 12/6 class, passed). Text to Maggie drafted for Connor's OK

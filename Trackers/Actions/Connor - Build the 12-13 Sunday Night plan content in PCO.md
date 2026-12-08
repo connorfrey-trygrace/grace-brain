@@ -66,3 +66,4 @@ blocks: []
 ### 2026-12-08 (Connor, chat)
 - Peer discussion slide built from John's outline (no guide): wait / being remembered / ugly sweaters → Sunday Visuals "12.13.26 - Peer Discussion Questions.png"; booth handoff note _HANDOFF 12.13.26.md created
 - Backup Bible Labs slide for the 12/13 AM pitch → Events/2026-09-20-Sunday-Night-Service/Discussion-Slides/12.13.26 - Bible Labs (backup).png
+- Bible Labs backup slide v2 ("a LOT more fun"): element tiles Bi/La, flask, "Dragons. Trumpets. Seven seals." → Discussion-Slides/12.13.26 - Bible Labs (backup) v2.png
