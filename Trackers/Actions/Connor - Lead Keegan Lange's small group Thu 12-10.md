@@ -1,7 +1,7 @@
 ---
 name: "👥 Connor: Lead Keegan Lange's small group Thu 12/10"
 status: active
-priority: P2
+priority: P1
 owner: "Connor Frey"
 added: 2026-12-08
 deadline: 2026-12-10
@@ -29,3 +29,6 @@ blocks: []
 - 12/7 8:24 PM · Keegan asks Connor to lead small group Thu if he's attending; offers to send a guide Tue night [200174 THEM]
 - 9:41 PM · Connor agrees [200177 ME]
 [Source: iMessage, Keegan Lange (985-789-9137), 2026-12-07]
+
+### 2026-12-08 (cloud 5am, Step 3.5)
+- → priority: P2 → P1 (inside 7-day window)

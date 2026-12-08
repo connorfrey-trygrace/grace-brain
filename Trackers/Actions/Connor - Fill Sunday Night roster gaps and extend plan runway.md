@@ -189,3 +189,7 @@ blocks: []
 - 2:19 PM · Renae Mittelmeier declined Auditorium Doors 12/20 (PCO); 12/20 Greeters gap unchanged
 - 5:16 PM · William Brew IV confirmed Drums 12/13 (PCO) — band now partly in PCO
 [Source: Outlook Inbox, PCO decline (×2) + confirm notices, 2026-12-07]
+
+### 2026-12-08 (cloud 5am, email)
+- 6:09 PM 12/7 · Jason Seiler confirmed Electric Guitar 12/13 (PCO)
+[Source: Outlook Inbox, PCO confirm notice, 2026-12-07]

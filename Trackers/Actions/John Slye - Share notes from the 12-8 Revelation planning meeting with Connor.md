@@ -30,3 +30,8 @@ blocks: []
 - John: "I will make sure that somebody captures all the notes from the meeting tomorrow"; loop Connor in
 - John forwarded the keyring picture and Heather's invites email during the call
 [Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]]
+
+### 2026-12-08 (cloud 5am, email)
+- 6:03 PM 12/7 · John forwards Revelation blurbs (staff/external/social) + Jennifer's key-giveaway mockup
+- Meeting notes themselves not yet received
+[Source: Outlook Inbox, "Fw: Revelation: Who Holds the Keys", 2026-12-07]

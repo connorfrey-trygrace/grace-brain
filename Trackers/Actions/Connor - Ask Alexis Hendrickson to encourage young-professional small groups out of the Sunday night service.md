@@ -1,7 +1,7 @@
 ---
 name: "🤝 Connor: Ask Alexis Hendrickson to encourage young-professional small groups out of the Sunday night service"
 status: active
-priority: P2
+priority: P1
 owner: "Connor"
 added: 2026-08-12
 deadline: "2026-12-31"
@@ -82,3 +82,6 @@ Worth having ready when the conversation happens:
 
 ### 2026-12-01 (quick refresh follow-up, Step 3.5)
 - Date-locked re-activation reached (12/1) → on-hold → active; P3 → P2 (needs_by 12/15 within 21 days). The index's ON-HOLD RELEASE list missed it (date sits in on_hold_since prose)
+
+### 2026-12-08 (cloud 5am, Step 3.5)
+- → priority: P2 → P1 (inside 7-day window)
