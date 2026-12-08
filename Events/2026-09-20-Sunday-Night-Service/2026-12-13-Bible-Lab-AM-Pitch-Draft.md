@@ -1,36 +1,44 @@
 ---
 title: "Bible Lab pitch — 12/13 morning stage (draft)"
 date: 2026-12-08
-status: draft v2 — awaiting Connor
+status: draft v3 — awaiting Connor
 event: "[[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]]"
 tags: [sunday-night-service, bible-labs, script, draft]
 ---
 
-**Where it sits:** John's setup in the 12/7 call:
-1. Wraps Ugly Sweater Sunday.
-2. Jean Paul plays a short burst of the Hallelujah Chorus.
-3. John: "What book of the Bible is this from?" The answer is Revelation. "And he shall reign for ever and ever" is Revelation 11:15, and "King of Kings and Lord of Lords" is Revelation 19:16.
-4. John: the 2026 survey's #1 ask was understanding the Bible, so "we chose the scariest book to understand. Here's what we're doing to meet that call."
-5. He hands off to you.
-
-You cover only Bible Lab. John said people can hold one thing, so the Curiosity Dinner is cut.
-**Length:** about 45 words, roughly 20 seconds.
+**Slot:** inside John's 12/13 morning message (9 AM, Ugly Sweater Sunday). John's setup is from the 12/7 call. Connor's part runs about 20 seconds.
 
 ---
 
-**CONNOR:** So, good news: you can already *sing* Revelation. Bible Lab is where you learn to *read* it.
+*[During John's Ugly Sweater wrap-up, Connor waits in the wing with a mic.]*
 
-Three Sunday nights: January 10th, January 31st and March 7th. 7:15, right after the 6 PM service. Twenty minutes with John, a handout, and your questions.
+*[Jean Paul plays a short burst of the Hallelujah Chorus.]*
 
-No sign-up. Just come!
+*[JOHN asks which book of the Bible the song comes from. The room guesses. JOHN: "Revelation." He gives the survey's #1 ask, help understanding the Bible, and says: "…here's what we're doing to meet that call." He turns to the wing.]*
+
+*[CONNOR walks on and stands beside John, facing the room.]*
+
+**CONNOR:** In January, we're starting Bible Lab on Sunday nights.
+
+*[Hold up three fingers.]*
+
+**CONNOR:** Three nights: January 10th, January 31st and March 7th. 7:15, right after the 6 PM service. Twenty minutes with John on how to read Revelation, then your questions.
+
+**CONNOR:** No sign-up. Just come.
+
+*[Turn to John.]*
+
+**CONNOR:** Pastor John.
+
+*[CONNOR exits. JOHN continues the message.]*
 
 ---
 
-**If a second voice joins** (Brandon or Simba): they say the middle paragraph. Connor keeps the first and last lines.
+**If a second voice joins** (Brandon or Simba): they walk on with Connor and say the "Three nights…" line.
+**Slide:** I don't know of a Bible Lab slide. If you want the dates on screen while you talk, that's a request to Brian or Vacca.
 
 **Sources:**
-- John's setup and the "one thing": the 12/7 Connor–John call.
-- Bible Lab dates, time, length and handout: the 11/13 comms request.
-- Revelation 11:15 is also the first verse of John's 12/13 outline.
+- John's setup: the 12/7 Connor–John call.
+- Bible Lab dates, time and format: the 11/13 comms request.
 
 **Check before Sunday:** whether John's 12/8 Revelation planning meeting changed the Bible Lab time or format.
