@@ -26,7 +26,7 @@ blocks: []
   - [x] Worship items — Cheryl Brew leading (Seth out) → Connor enters the set
   - [ ] Message + scripture item (NIV, verbatim)
   - [x] Closing Host item: discussion prompts + "optional — no pressure to stay" off-ramp
-  - [ ] 12.13.26 peer discussion slide
+  - [x] 12.13.26 peer discussion slide
 
 - **Priority rationale**: Vacca renders slides from PCO Thursday AM — and Vacca is out 12/13 (slides operator still unlined).
 - **Needs-by rationale**: Wednesday PCO cadence.
@@ -62,3 +62,7 @@ blocks: []
 
 ### 2026-12-08 (Connor, chat)
 - Signposts are generic (segment names only), so reuse the 12/6 set. Host - Welcome now points to the 12.6.26 signpost files (PCO PATCH, verified)
+
+### 2026-12-08 (Connor, chat)
+- Peer discussion slide built from John's outline (no guide): wait / being remembered / ugly sweaters → Sunday Visuals "12.13.26 - Peer Discussion Questions.png"; booth handoff note _HANDOFF 12.13.26.md created
+- Backup Bible Labs slide for the 12/13 AM pitch → Events/2026-09-20-Sunday-Night-Service/Discussion-Slides/12.13.26 - Bible Labs (backup).png

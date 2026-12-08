@@ -35,3 +35,6 @@ blocks: []
 
 ### 2026-12-08 (Connor, chat)
 - Prep requested; Keegan's guide not in texts as of 12/8 evening (promised Tue night) — prep once it arrives
+
+### 2026-12-08 (Connor, chat)
+- Guide built from Alexis's 12/6 sermon transcript (Connor: build our own) → [[Agendas/2026-12-10-Keegan-Small-Group-Guide]]
