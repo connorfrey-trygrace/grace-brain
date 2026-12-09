@@ -24,6 +24,13 @@ Source: Email — Derek Adye → AllStaff, "Staff Mtg Recap 8/11/26", 2026-08-11
 
 ---
 
+### Status updates — 2026-12-09 (quick refresh — 12/8 Revelation meeting notes + texts)
+
+- Derek emailed the 12/8 Revelation planning notes: Rev 1:18 keychain gift for all on 1/3; every group studies Revelation; Christmas Eve 3:30/4:30/5:30; **12/27 online only**; 1/3 and 1/10 run normally (incl. 6 PM); 2/14 Super Bowl suggested at **5 PM** with food and 20 round tables, advertising early Jan; Derek wants Sunday Night organizing help from Connor.
+- John (group text): **Sun 1/17 floated as a Revelation communion date — tentative.**
+- 12/13 AM stage: Brian loaded the Messiah "Hallelujah" clip (0:06–0:16); JP to crop with fade and load into ProPresenter.
+[Source: Outlook Inbox, "Revelation Meeting Notes from Yesterday", 2026-12-09; iMessage group chats, 2026-12-09]
+
 ### Status updates — 2026-12-07 (transcript — Connor–John Slye call)
 
 Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]

@@ -1,6 +1,6 @@
 ---
 name: "📋 Connor: Build the 12-13 Sunday Night plan content in PCO"
-status: active
+status: closure-candidate
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-07
@@ -76,3 +76,6 @@ blocks: []
 ### 2026-12-09 (cloud 5am, Agent Mail MSG-108)
 - Connor: weekly PCO build is due the Tuesday before the service
 - → deadline: 2026-12-13 → 2026-12-08
+
+### 2026-12-09 (quick refresh, sweep) — closure candidate
+- Every build checkbox is ticked; signposts + peer slide done 12/8. Only loose end in the log: the Advent Reading reader (12/8 "still open"). Confirm the reader is set → close

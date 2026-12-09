@@ -7,7 +7,7 @@ added: 2026-12-08
 deadline: none
 needs_by: none
 resolved: 2026-12-08
-last_mentioned: "2026-12-08"
+last_mentioned: "2026-12-09"
 source: "Outlook, Derek Adye \"Super Bowl Party - Decision and Event/Comms Requests Needed\" + Connor's reply, 2026-12-08"
 projects:
   - "Sunday Night Launch"
@@ -36,3 +36,7 @@ blocks: []
 
 ### 2026-12-08 (Connor, chat) — completed
 - Connor: forwarded to Callie (done)
+
+### 2026-12-09 (quick refresh, email)
+- Derek's 12/8 Revelation meeting notes now suggest a **5 PM** 2/14 service (was 5 or 5:30); start time still Callie's to settle. Advertising to start early January. Derek wants to know who from Sunday Night can help organize → [[Trackers/Actions/Connor - Tell Derek which Sunday Night people can help organize the 2-14 Super Bowl party]]
+[Source: Outlook Inbox, "Revelation Meeting Notes from Yesterday", 2026-12-09]
