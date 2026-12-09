@@ -41,3 +41,4 @@ Three sessions: Sun 1/10, 1/31 and 3/7, each 7:15–8:00 PM in the auditorium af
 ## Submission log
 - 2026-12-08: submitted on Connor's clearance ("N/A, then submit"), billing code changed to N/A. ClickUp confirmation: "Thank You! Your submission has been received." Fields were read back from the form before submitting; no screenshot was saved.
 - 2026-12-09: Gina Baucom asked whether Bible Labs renames Understanding Revelation (same description on both). Reply drafted for Connor: yes, 12/8 replaces 11/13 → [[Trackers/Actions/Connor - Reply to Gina that Bible Labs replaces the Understanding Revelation request]]
+- 2026-12-09 2:01 PM: reply sent to Gina — Bible Labs replaces the 11/13 Understanding Revelation request.
