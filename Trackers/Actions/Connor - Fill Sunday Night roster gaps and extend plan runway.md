@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-09
 deadline: 2026-12-13
 needs_by: 2026-12-09
-last_mentioned: "2026-12-07"
+last_mentioned: "2026-12-09"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
 projects:
   - "Sunday Night Launch"
@@ -193,3 +193,7 @@ blocks: []
 ### 2026-12-08 (cloud 5am, email)
 - 6:09 PM 12/7 · Jason Seiler confirmed Electric Guitar 12/13 (PCO)
 [Source: Outlook Inbox, PCO confirm notice, 2026-12-07]
+
+### 2026-12-09 (cloud 5am, email)
+- 8:38 PM 12/8 · Jonathan Mark confirmed Bass Guitar 12/13 (PCO)
+[Source: Outlook Inbox, PCO confirm notice, 2026-12-08]

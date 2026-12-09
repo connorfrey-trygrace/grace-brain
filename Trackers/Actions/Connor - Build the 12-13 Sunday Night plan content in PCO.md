@@ -4,9 +4,9 @@ status: active
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-07
-deadline: 2026-12-13
+deadline: 2026-12-08
 needs_by: 2026-12-09
-last_mentioned: "2026-12-07"
+last_mentioned: "2026-12-09"
 source: "PCO Services, plan 92214548 (Sunday Night, 12/13)"
 projects:
   - "Sunday Night Launch"
@@ -72,3 +72,7 @@ blocks: []
 ### 2026-12-08 (Connor, chat → PCO)
 - Connor: use NLT for the slides (John's outline is NLT). Luke 1:5-17 NLT, word for word, added under the existing title and reference in "Message: John" (item 1263582112). Footnote markers dropped. PATCH 200, read back and verified
 [Source: BibleGateway NLT; PCO plan 92214548]
+
+### 2026-12-09 (cloud 5am, Agent Mail MSG-108)
+- Connor: weekly PCO build is due the Tuesday before the service
+- → deadline: 2026-12-13 → 2026-12-08

@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-08
 deadline: 2026-12-10
 needs_by: none
-last_mentioned: "2026-12-07"
+last_mentioned: "2026-12-09"
 meeting: "2026-12-10"
 waiting_on: "Keegan Lange since 2026-12-07 — sending the discussion guide Tue night 12/8"
 source: "Text from Keegan Lange, 2026-12-07"
@@ -23,7 +23,7 @@ blocks: []
 - **Deadline rationale**: the group meets Thu 12/10.
 - **Priority rationale**: a firm commitment two days out; prep depends on Keegan's guide.
 - **Notes**: Keegan is away Thursday for a work event. The group is Keegan's young-couples cohort (see [[Contacts/Phone-Index]]). Time and location weren't in the text.
-- **Status**: Active. Waiting on Keegan's guide.
+- **Status**: Active. Keegan shared his own "Week 9 Guide" Google Doc (edit access) late 12/8; Connor's built guide is also ready. Time/location still unknown.
 
 ### 2026-12-08 (agent-hub-visit-local, text) — created
 - 12/7 8:24 PM · Keegan asks Connor to lead small group Thu if he's attending; offers to send a guide Tue night [200174 THEM]
@@ -38,3 +38,7 @@ blocks: []
 
 ### 2026-12-08 (Connor, chat)
 - Guide built from Alexis's 12/6 sermon transcript (Connor: build our own) → [[Agendas/2026-12-10-Keegan-Small-Group-Guide]]
+
+### 2026-12-09 (cloud 5am, email)
+- 10:49 PM 12/8 · Keegan shares Google Doc "Week 9 Guide" (guide for small group 12/10), invites Connor to edit
+[Source: Outlook Inbox, Google Docs share notice, 2026-12-08]
