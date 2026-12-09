@@ -23,7 +23,7 @@ participants:
 | Start Time | **8:00 PM** |
 | End Time | **Jan 24, 2027, 10:00 PM** |
 | Date | **Jan 24, 2027** |
-| Registration | *(blank — no Momence page yet)* |
+| Registration | https://momence.com/l/0ehoa5en *(from Maggie, text 12/8; not yet tested)* |
 | Event Location | **Inspira Dance, Ballston Quarter** |
 | Billing Code | **N/A** |
 | Ministry Area | *(blank)* |
@@ -43,3 +43,4 @@ Off-ramp event following the 6:00 PM Sunday evening service. Inspira-hosted (Gra
 - 2026-11-27: Drafted from the 12/6 request per Connor (same values, no Momence link yet).
 - 2026-11-27: Form filled in Chrome (Registration blank); screenshot saved. Awaiting Connor clearance to submit.
 - 2026-11-27: Connor: hold until the 1/24 Momence link exists; then fill Registration and submit.
+- 2026-12-09: Momence link from Maggie (text 12/8) added to Registration. Maggie gave code GCC27 for 1/24; description/notes above still say GCC26 — Connor to confirm on the live Momence page before submit.

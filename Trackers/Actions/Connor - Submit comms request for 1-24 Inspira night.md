@@ -7,7 +7,7 @@ added: 2026-11-27
 deadline: none
 needs_by: 2026-12-13
 chase_by: 2026-12-10
-last_mentioned: "2026-12-08"
+last_mentioned: "2026-12-09"
 waiting_on: "Maggie Dozier since 2026-11-27 — 1/24 Momence link"
 source: "Connor, chat 2026-11-27 — dashboard review (Inspira had no task for 1/24)"
 workstream: "Inspira"
@@ -41,4 +41,9 @@ blocks: []
 ### 2026-12-08 (quick refresh, text)
 - 5:05 PM · Connor asked Maggie for the 1/24 Momence link asap [200212]
 - 6:40 PM · Maggie: will send tonight or tomorrow night; remind her if not [200222]
+[Source: iMessage, Inspira group (chat2595), 2026-12-08]
+
+### 2026-12-09 (agent hub 4am, text)
+- 10:37 PM 12/8 · Maggie sent the 1/24 Momence link: https://momence.com/l/0ehoa5en [200233]; asked Connor to test it with code GCC27, "new year new code" [200235]
+- Draft still says GCC26 (carried from 12/6) — conflict for Connor; link added to the draft's Registration row. Waiting-on condition met: next step is Connor's test + submit
 [Source: iMessage, Inspira group (chat2595), 2026-12-08]

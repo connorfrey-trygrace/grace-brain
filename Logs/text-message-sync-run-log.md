@@ -484,3 +484,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-08 15:51 ET | quick refresh | ROWID 200206–200209 · 2 scanned, 2 Grace-relevant (staff group: Hallelujah mp3 unsourced, Brian→JP) · 0 new, 1 append, 0 closure candidates · 0 unresolved | elapsed 1m
 
 - 2026-12-08 19:14 ET | quick refresh | ROWID 200209–200227 | 16 msgs | 1 Grace-relevant (Inspira 1/24 Momence link) → 1 note | elapsed 1m
+
+- 2026-12-09 04:13 ET | agent hub 4am | ROWID 200228–200236 | 9 msgs | 2 Grace-relevant (Inspira 1/24 Momence link + GCC27 code; JP Hallelujah recording Thu) → 2 appends + 1 event draft field, 0 closure candidates · 0 unresolved | elapsed 3m

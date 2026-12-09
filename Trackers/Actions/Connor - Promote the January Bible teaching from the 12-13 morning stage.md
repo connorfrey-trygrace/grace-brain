@@ -94,3 +94,7 @@ blocks: []
 - v6: angel is now the hero — Dürer's Rev 10 mighty angel ("St. John Devouring the Book", 1498; CC0 Cleveland Museum of Art scan via Wikimedia), cropped + recolored to bible-labs-durer-angel.png; flask moved bottom-center, scroll dropped → …/Discussion-Slides/12.13.26 - Bible Labs (backup) v6.png
 - v8 comp: Connor picked Adobe Stock #1869686185 (six-wing line-art angel w/ eyes); comp built from the watermarked preview, angel rising out of the flask, scroll dropped → …/v8 COMP - unlicensed preview.png. Final needs the licensed file saved as Discussion-Slides/bible-labs-angel-adobe-1869686185.png (v8.html already points there)
 - Connor chose v5 as the 12/13 AM backup slide (Adobe angel skipped) → Events/2026-09-20-Sunday-Night-Service/Discussion-Slides/12.13.26 - Bible Labs (backup) FINAL.png
+
+### 2026-12-09 (agent hub 4am, text)
+- 8:45 PM 12/8 · JP: can't look for the copyright-free Hallelujah recording until he's in the office Thu 12/10, but will look [200228]. Still unsourced for 12/13
+[Source: iMessage, staff group (chat2741), 2026-12-08]
