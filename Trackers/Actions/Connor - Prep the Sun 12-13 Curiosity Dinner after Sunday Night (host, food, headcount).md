@@ -23,7 +23,7 @@ blocks: []
 - **Source**: Personal Claude via Grace Tasks (Notion task 109); Calendar-Window shows a Connor solo block set on the 11/13 call with John Slye.
 - **Deadline rationale**: Personal Claude's proposed date (Fri 12/11), two days before the dinner.
 - **Priority rationale**: P1 — 7 days to needs_by (escalation window). Same day Connor is on the 9 AM stage and possibly driving back from Lancaster.
-- **Status**: Active. Food is handled by Callie (Noodles & Co., ordered 12/8). John's invite signs off "Hope to see you at the table", so he's at the table; no other host is named. Headcount is 7 of 12 as of 12/8 4 PM. Final count due by 12/11.
+- **Status**: Active. Food is handled by Callie (Noodles & Co., ordered 12/8). John's invite signs off "Hope to see you at the table", so he's at the table; no other host is named. Headcount is 7 of 12 as of 12/8 7:30 PM (rechecked, no change). Final count due by 12/11.
 
 ### 2026-12-03 (cloud 5am, agent hub)
 - Vault note created for the Notion task that had none
@@ -67,3 +67,7 @@ blocks: []
 - Rock 578: 7 of 12 seats. New since 12/7: Jerry Korcak, Jonathan Mazurkiewicz, Kristen Taylor, Jonathan Tolbert
 - Host: John's 12/8 invite email signs "Hope to see you at the table, John". No other host is named.
 [Source: trygrace.rockcloud.com/web/event-registrations/578/registrants; Outlook "12 Seats, One Table, Your questions", 2026-12-08]
+
+### 2026-12-08 (Connor, chat → Rock)
+- Rechecked Rock 578 at 7:30 PM: still 7 of 12, same names, nobody new since 4 PM
+[Source: trygrace.rockcloud.com/web/event-registrations/578/registrants]

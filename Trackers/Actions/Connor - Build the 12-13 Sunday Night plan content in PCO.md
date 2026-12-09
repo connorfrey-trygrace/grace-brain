@@ -24,7 +24,7 @@ blocks: []
   - [x] QOTN set (John Slye picks; Connor + Vacca screen)
     - [x] Send John the top purpose/discernment QOTN (15 votes) + calling question (9 votes) + related purpose/calling questions, in a readable format
   - [x] Worship items — Cheryl Brew leading (Seth out) → Connor enters the set
-  - [ ] Message + scripture item (NIV, verbatim)
+  - [x] Message + scripture item: NLT, word for word (Connor 12/8: use NLT to match John's outline)
   - [x] Closing Host item: discussion prompts + "optional — no pressure to stay" off-ramp
   - [x] 12.13.26 peer discussion slide
 
@@ -68,3 +68,7 @@ blocks: []
 - Backup Bible Labs slide for the 12/13 AM pitch → Events/2026-09-20-Sunday-Night-Service/Discussion-Slides/12.13.26 - Bible Labs (backup).png
 - Bible Labs backup slide v2 ("a LOT more fun"): element tiles Bi/La, flask, "Dragons. Trumpets. Seven seals." → Discussion-Slides/12.13.26 - Bible Labs (backup) v2.png
 - Bible Labs backup slide v3: adds Revelation imagery (seven-seal scroll, trumpet, Α/Ω, seven stars, seven lampstands) → Discussion-Slides/12.13.26 - Bible Labs (backup) v3.png
+
+### 2026-12-08 (Connor, chat → PCO)
+- Connor: use NLT for the slides (John's outline is NLT). Luke 1:5-17 NLT, word for word, added under the existing title and reference in "Message: John" (item 1263582112). Footnote markers dropped. PATCH 200, read back and verified
+[Source: BibleGateway NLT; PCO plan 92214548]
