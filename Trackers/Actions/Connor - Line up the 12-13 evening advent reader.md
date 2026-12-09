@@ -1,0 +1,30 @@
+---
+name: "🕯️ Connor: Line up the 12/13 evening advent reader"
+status: active
+priority: P1
+owner: "Connor Frey"
+added: 2026-12-09
+deadline: 2026-12-13
+needs_by: 2026-12-12
+last_mentioned: "2026-12-09"
+source: "Texts with Brian Parker, 2026-12-09"
+projects:
+  - "Sunday Night Launch"
+people:
+  - "[[People/Connor Frey]]"
+  - "[[People/Brian Parker]]"
+blocked_by: []
+blocks: []
+---
+# 🕯️ Connor: Line up the 12/13 evening advent reader
+
+- [ ] Invite someone to read + light the candle Sun 12/13 evening (Brian's lean: someone new to the team)
+- [ ] Send them Brian's script ("Advent script 12/13", Outlook 12/9)
+
+- **Notes**: Shannon filled the form via Kaymin's link (Brian doesn't see her signup). Brian: she may be fine but is already very visible Sunday evenings — prefers inviting someone new. Cam Waggner read 11/29. Connor: line up the alternate before Sunday so Shannon doesn't see a scramble. Connor can fill the slot himself.
+- **Related**: [[Trackers/Actions/Connor - Build the 12-13 Sunday Night plan content in PCO]] · [[Trackers/Actions/Connor - Line up a Sunday Night slides operator for 12-13 (Vacca out)]]
+
+### 2026-12-09 (quick refresh, text + email) — created
+- 3:54 PM · Brian: will send advent script if Connor finds a reader [200273]; script emailed 3:56 PM
+- 6:31–6:38 PM · Shannon / Kaymin's link discussion; Cam did 11/29 [200281–200287]
+[Source: iMessage, Brian Parker (571-970-7767); Outlook "Advent script 12/13", 2026-12-09]

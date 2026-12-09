@@ -488,3 +488,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-09 04:13 ET | agent hub 4am | ROWID 200228–200236 | 9 msgs | 2 Grace-relevant (Inspira 1/24 Momence link + GCC27 code; JP Hallelujah recording Thu) → 2 appends + 1 event draft field, 0 closure candidates · 0 unresolved | elapsed 3m
 
 - 2026-12-09 13:56 ET | quick refresh — ROWID 200237→200268, 29 in scope; recap item → waiting on Brian; Revelation notes + Hallelujah lines to Launch-Log; personal: Nathan Ebikwo dinner 1/23 (FYI to Personal Claude); BNI link search for MSG-123 (no date bound): 1 candidate
+
+- 2026-12-09 18:40 ET | rowid 200269→200287 | 16 in scope | Brian: no slides operator (→ active, Connor); advent reader thread → new action

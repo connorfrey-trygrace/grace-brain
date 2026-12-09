@@ -27,6 +27,7 @@ blocks: []
   - [x] Message + scripture item: NLT, word for word (Connor 12/8: use NLT to match John's outline)
   - [x] Closing Host item: discussion prompts + "optional — no pressure to stay" off-ramp
   - [x] 12.13.26 peer discussion slide
+  - [ ] Paste Brian's 12/13 advent script (Candle of Joy) into the Advent Reading item's CM notes
 
 - **Priority rationale**: Vacca renders slides from PCO Thursday AM — and Vacca is out 12/13 (slides operator still unlined).
 - **Needs-by rationale**: Wednesday PCO cadence.
@@ -79,3 +80,8 @@ blocks: []
 
 ### 2026-12-09 (quick refresh, sweep) — closure candidate
 - Every build checkbox is ticked; signposts + peer slide done 12/8. Only loose end in the log: the Advent Reading reader (12/8 "still open"). Confirm the reader is set → close
+
+### 2026-12-09 (quick refresh, email)
+- 3:56 PM · Brian Parker sent "Advent script 12/13" (week 3, Candle of Joy — relight 2 purple, light pink; prayer) → not yet in PCO
+- Reader still open → [[Trackers/Actions/Connor - Line up the 12-13 evening advent reader]]
+[Source: Outlook, Brian Parker "Advent script 12/13", 2026-12-09]

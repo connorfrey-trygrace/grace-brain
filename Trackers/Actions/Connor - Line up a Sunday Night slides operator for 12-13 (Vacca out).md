@@ -1,13 +1,12 @@
 ---
 name: "🖥️ Connor: Line up a Sunday Night slides operator for 12/13 (Vacca out)"
-status: waiting-on
+status: active
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-02
 deadline: 2026-12-13
 needs_by: 2026-12-10
-last_mentioned: "2026-12-07"
-waiting_on: "Brian Parker since 2026-12-07 — Brian checking others (Becky Brunner tentative); Connor is backup"
+last_mentioned: "2026-12-09"
 source: "Text from Michael Vacca, 2026-12-02"
 projects:
   - "Sunday Night Launch"
@@ -22,7 +21,7 @@ blocks: []
 
 - [ ] Confirm a slides operator for Sun 12/13 (and who renders slides Thu 12/10).
 
-- **Status**: Waiting on Brian Parker (checking others; Becky Brunner tentative). Backup: Connor runs slides himself. Thu 12/10 render still unowned.
+- **Status**: Back with Connor — Brian found no one and won't tap Becky (12/9). Connor finds an evening operator or runs slides himself. Thu 12/10 render still unowned.
 - **Needs-by rationale**: Vacca normally renders Thursday AM; 12/10 build has no owner yet.
 
 ### 2026-12-02 (quick refresh, text) — created
@@ -49,3 +48,9 @@ blocks: []
 
 ### 2026-12-08 (Connor, chat)
 - Still waiting on Brian (Connor)
+
+### 2026-12-09 (quick refresh, text)
+- 3:54 PM · Brian: no slides operator found; won't tap Becky (already doing a lot); asks if Connor knows someone [200273–200274]
+- 3:55 PM · Connor: "we can figure it out for the evening" [200275]
+- → back to Connor: find an operator or run slides himself
+[Source: iMessage, Brian Parker (571-970-7767), 2026-12-09]
