@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-12-02
 deadline: 2026-12-11
 needs_by: 2026-12-11
-last_mentioned: "2026-12-09"
+last_mentioned: "2026-12-10"
 source: "Added by Personal Claude from the Grace Calendar (Notion task 109, 2026-12-02); vault note created by cloud 5am run 2026-12-03"
 projects:
   - "Sunday Night Launch"
@@ -79,3 +79,8 @@ blocks: []
 
 ### 2026-12-09 (Connor, chat)
 - Connor texted Simba + Kaymin individually: invite to the 12/13 dinner with the reg link (they were interested in the last one)
+
+### 2026-12-10 (agent hub 4am, text)
+- 9:08 PM 12/9 · Simba asked if spots remain, didn't want to take a new person's seat [200297, 200299 THEM]; Connor offered to slot him in Sunday instead [200300 ME]; Simba agreed [200301 THEM] — not registered, walk-in if a seat is open
+- 9:10 PM 12/9 · Kaymin: not sure he can make it, will try if space remains [200304 THEM]
+[Source: iMessage, Simba Kanjanda (267-858-2454), Kaymin Dixon (571-255-0958), 2026-12-09]

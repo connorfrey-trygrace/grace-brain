@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-09
 deadline: 2026-12-13
 needs_by: 2026-12-12
-last_mentioned: "2026-12-09"
+last_mentioned: "2026-12-10"
 source: "Texts with Brian Parker, 2026-12-09"
 projects:
   - "Sunday Night Launch"
@@ -31,3 +31,8 @@ blocks: []
 
 ### 2026-12-09 (Connor, chat)
 - Considering Renae Mittelmeier: (814) 240-9944 (PCO People 200676837)
+
+### 2026-12-10 (agent hub 4am, text)
+- 9:20 PM 12/9 · Keegan: back Friday morning [200310 THEM]
+- 11:17 PM 12/9 · Connor asked Keegan if they can make the evening service Sunday; would ask Hannah to do the advent reading [200316 ME] — no reply yet
+[Source: iMessage, Keegan Lange (985-789-9137), 2026-12-09]

@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-09
 deadline: 2026-12-13
 needs_by: none
-last_mentioned: "2026-12-09"
+last_mentioned: "2026-12-10"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
 projects:
   - "Sunday Night Launch"
@@ -200,3 +200,7 @@ blocks: []
 
 ### 2026-12-09 (Connor, chat)
 - Re open gaps: "We'll be fine" — no fill push needed; dropped needs_by
+
+### 2026-12-10 (agent hub 4am, text)
+- 9:09 PM 12/9 · Connor asked Simba "you're hosting right?" [200303 ME]; Simba: this Sunday yes [200307 THEM], asked for the agenda [200309 THEM]; Connor: it's up [200317 ME]
+[Source: iMessage, Simba Kanjanda (267-858-2454), 2026-12-09]
