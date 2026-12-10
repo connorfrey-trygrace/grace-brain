@@ -76,3 +76,6 @@ blocks: []
 - Rock 578: 10 of 12. New since 12/8: Sean Liesegang, Mark Mitchell, Stephen Schultz
 - Connor: keep checking headcount each refresh
 [Source: trygrace.rockcloud.com/web/event-registrations/578/registrants]
+
+### 2026-12-09 (Connor, chat)
+- Connor texted Simba + Kaymin individually: invite to the 12/13 dinner with the reg link (they were interested in the last one)
