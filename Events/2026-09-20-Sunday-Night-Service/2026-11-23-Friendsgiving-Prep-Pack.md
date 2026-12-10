@@ -5,7 +5,7 @@ event: "Friendsgiving (Mon 11/23, 7 PM) → Sunday Night"
 status: ready
 action: "[[Archive/Actions/Connor - Work out a Friendsgiving plug for Sunday Night]]"
 related:
-  - "[[Trackers/Actions/Connor - Design new ways to collect Sunday Night feedback]]"
+  - "[[Archive/Actions/Connor - Design new ways to collect Sunday Night feedback]]"
   - "[[Events/2026-09-20-Sunday-Night-Service/2026-11-23-Friendsgiving-Plug-Draft]]"
 source: "Agent Mail MSG-68 (Personal Claude request)"
 ---
@@ -59,7 +59,7 @@ Log people in your phone notes right after each conversation, not during. Keep o
 
 `Name · been Y/N (how many) · barrier · what would get them there · follow-up OK? (number)`
 
-Afterward, I'll turn these into notes on [[Trackers/Actions/Connor - Design new ways to collect Sunday Night feedback]].
+Afterward, I'll turn these into notes on [[Archive/Actions/Connor - Design new ways to collect Sunday Night feedback]].
 
 ## Follow-up hook: recommend a text, not a form
 

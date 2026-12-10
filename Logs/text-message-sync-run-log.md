@@ -492,3 +492,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-09 18:40 ET | rowid 200269→200287 | 16 in scope | Brian: no slides operator (→ active, Connor); advent reader thread → new action
 
 - 2026-12-10 04:09 ET | rowid 200287→200319 | 32 in scope | agent-hub 4am | Simba confirmed hosting 12/13; Simba walk-in + Kaymin maybe for dinner; Keegan/Hannah advent ask; Maggie Partiful + 1/24 lesson-time question
+
+- 2026-12-10 11:51 ET | ROWID 200320→200361 · 40 msgs · 5 notes updated, 1 action created (Inspira comms correction)

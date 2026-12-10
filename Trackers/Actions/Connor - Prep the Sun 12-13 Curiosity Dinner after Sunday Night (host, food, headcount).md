@@ -23,7 +23,7 @@ blocks: []
 - **Source**: Personal Claude via Grace Tasks (Notion task 109); Calendar-Window shows a Connor solo block set on the 11/13 call with John Slye.
 - **Deadline rationale**: Personal Claude's proposed date (Fri 12/11), two days before the dinner.
 - **Priority rationale**: P1 — 7 days to needs_by (escalation window). Same day Connor is on the 9 AM stage and possibly driving back from Lancaster.
-- **Status**: Active. Food is handled by Callie (Noodles & Co., ordered 12/8). John's invite signs off "Hope to see you at the table", so he's at the table; no other host is named. Headcount is 10 of 12 as of 12/9 6:50 PM. Recheck Rock 578 every refresh until 12/13 (Connor, 12/9). Final count due by 12/11.
+- **Status**: Active. Food is handled by Callie (Noodles & Co., ordered 12/8). John's invite signs off "Hope to see you at the table", so he's at the table; no other host is named. Headcount 12 of 12 per John (12/10 AM); Connor raised the cap to 14 with Callie (12/10). Callie checking whether registrants can self-unregister. Recheck Rock 578 every refresh until 12/13 (Connor, 12/9). Final count due by 12/11.
 
 ### 2026-12-03 (cloud 5am, agent hub)
 - Vault note created for the Notion task that had none
@@ -84,3 +84,11 @@ blocks: []
 - 9:08 PM 12/9 · Simba asked if spots remain, didn't want to take a new person's seat [200297, 200299 THEM]; Connor offered to slot him in Sunday instead [200300 ME]; Simba agreed [200301 THEM] — not registered, walk-in if a seat is open
 - 9:10 PM 12/9 · Kaymin: not sure he can make it, will try if space remains [200304 THEM]
 [Source: iMessage, Simba Kanjanda (267-858-2454), Kaymin Dixon (571-255-0958), 2026-12-09]
+
+### 2026-12-10 (quick refresh, text)
+- 8:53 AM · John: dinner is at 12 [200336 THEM]
+- Callie: registration capped at 12, waitlist after [200338–200339 THEM]
+- Connor: cap → 14 (2 repeat attendees), asked about waitlist [200340 ME]; told John he's working with Callie so repeats don't take new people's seats [200342 ME]
+- Callie can remove a registrant + email them; checking self-unregister [200343 THEM]
+- Connor asked Liz Goodiel (greeting) whether she'll join, since Sean registered [200341 ME]
+[Source: iMessage, John Slye / Callie Taylor / Liz Goodiel, 2026-12-10]

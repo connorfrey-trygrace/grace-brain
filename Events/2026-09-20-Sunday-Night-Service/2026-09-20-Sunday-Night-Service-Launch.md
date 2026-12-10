@@ -414,7 +414,7 @@ Source: [[Transcripts/2026-11-25 17.17 Connor–Derek Bi-weekly Sync — Host Ve
 - **Length**: Derek prefers about an hour; optional segments (e.g. Seth's live songwriting, Q&A) at the end so people can leave. Connor now announces a 7:15 end at the top
 - **Attendance**: ~70 on Russ's night (he brought ~20), 60 the next week, about half of them new. Derek: the average attender comes about once a month
 - **Food**: Connor's "break glass" option. Derek: Boot Camp suggested donations recouped little; budget matters only if food becomes every week. Occasional extras (pizza, hot cocoa, photo booth) are "dollars worth spending"
-- **Survey**: 2026 survey data all in; findings at the 12/6 annual meeting. Kay can pull 6 PM respondents → [[Trackers/Actions/Connor - Ask Kay Carter-Corker for a Rock list of 6 PM survey respondents]]. Derek to send raw file (see [[Trackers/Actions/Connor - Design new ways to collect Sunday Night feedback]])
+- **Survey**: 2026 survey data all in; findings at the 12/6 annual meeting. Kay can pull 6 PM respondents → [[Trackers/Actions/Connor - Ask Kay Carter-Corker for a Rock list of 6 PM survey respondents]]. Derek to send raw file (see [[Archive/Actions/Connor - Design new ways to collect Sunday Night feedback]])
 - **Advent**: forward-facing team dresses one level up (dressier casual). Starting 11/29 Derek steers people out of 10:15 and plugs the 6 PM; invite cards targeted for 12/6
 - **Chairs**: setup stays as is; Connor may pull rows behind the curtain himself on holiday weekends
 - **12/13 AM stage**: Connor to check PCO for his slot → [[Trackers/Actions/Connor - Promote the January Bible teaching from the 12-13 morning stage]]

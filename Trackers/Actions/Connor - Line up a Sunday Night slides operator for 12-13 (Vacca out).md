@@ -22,7 +22,7 @@ blocks: []
 
 - [x] Confirm a slides operator for Sun 12/13 (and who renders slides Thu 12/10).
 
-- **Status**: Back with Connor — Brian found no one and won't tap Becky (12/9). Connor finds an evening operator or runs slides himself. Thu 12/10 render still unowned.
+- **Status**: **Completed 2026-12-09** — Connor runs slides himself on 12/13 (Connor, chat).
 - **Needs-by rationale**: Vacca normally renders Thursday AM; 12/10 build has no owner yet.
 
 ### 2026-12-02 (quick refresh, text) — created

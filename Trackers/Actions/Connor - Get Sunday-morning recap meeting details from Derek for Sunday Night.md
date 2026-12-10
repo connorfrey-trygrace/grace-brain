@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-07
 deadline:
 waiting_on: "Brian Parker since 2026-12-09 — standing Tuesday recap agenda"
-last_mentioned: "2026-12-09"
+last_mentioned: "2026-12-10"
 source: "Text from Seth Addison, 2026-12-06"
 projects:
   - "Sunday Night Launch"
@@ -35,3 +35,7 @@ blocks: []
 - 11:39 AM · Connor asked Derek for the standing recap agenda [200257 ME]; 11:40 Derek: ask Brian, he runs it [200258 THEM]
 - 11:41 AM · Connor asked Brian Parker the same; no reply yet [200260 ME]
 [Source: iMessage, Seth Addison / Derek Adye / Brian Parker, 2026-12-09]
+
+### 2026-12-10 (quick refresh, text)
+- 9:48 AM · Connor told Seth he's still waiting on Brian for the agenda [200344 ME]
+[Source: iMessage, Seth Addison, 2026-12-10]

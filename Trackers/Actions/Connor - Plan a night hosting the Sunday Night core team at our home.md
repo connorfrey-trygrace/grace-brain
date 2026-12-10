@@ -24,7 +24,7 @@ blocks: []
 
 - **Source**: Agent Hub Grace Tasks #85, added by Personal Claude 11/19 at Connor's request. No transcript.
 - **Priority rationale**: P3 per Notion; no date set.
-- **Context**: No longer blocked on Emily, who is off the core team per [[Trackers/Actions/Connor - Tell John Slye Emily Horneffer is off the Sunday Night core team]].
+- **Context**: No longer blocked on Emily, who is off the core team per [[Archive/Actions/Connor - Tell John Slye Emily Horneffer is off the Sunday Night core team]].
 
 ### 2026-11-19 (agent hub visit)
 - Created from Notion task #85; no vault note existed

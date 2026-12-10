@@ -33,7 +33,7 @@ blocks: []
 - **Source**: weekly SNL service-prep check, 2026-11-23 — `services_plan_items` on plan 92214546.
 - **Needs-by rationale**: Wednesday PCO cadence (Vacca renders Thursday AM).
 - **Notes**: Song links are not used (Connor, 11/11) — not a gap. Brian's outline already quotes Luke 2 in NIV wording; Vacca is cc'd on it.
-- **Related**: prior week [[Trackers/Actions/Connor - Build the 11-22 Sunday Night plan content in PCO]] · [[Trackers/Actions/Connor - Submit Sunday Night QR landing-page comms request every Tuesday]]
+- **Related**: prior week [[Archive/Actions/Connor - Build the 11-22 Sunday Night plan content in PCO]] · [[Trackers/Actions/Connor - Submit Sunday Night QR landing-page comms request every Tuesday]]
 
 ### 2026-11-23 (weekly SNL service-prep check) — created
 - Plan 92214546 (Nov 29): 5 items, all Seth's worship (Worship header, Set Up: Made For More, Made For More, Renewing Our Mind Exercise w/ Phil 4:8, Proof)
@@ -50,7 +50,7 @@ blocks: []
 
 ### 2026-11-23 (text, quick refresh)
 - 12:02 PM · Brian Parker: all Sunday Night notes due in PCO by 10 AM Tue 11/24 (else Connor finishes them himself before Sun evening); Vacca not in to set up slides; message slides in, waiting on music + speaker notes [199051]
-- 12:29 PM · Seth: worship swapped to Christmas set, to PCO Tue 11/24 → [[Trackers/Actions/Seth Addison - Submit updated Christmas setlist to PCO by Tue 11-24]] [199054]
+- 12:29 PM · Seth: worship swapped to Christmas set, to PCO Tue 11/24 → [[Archive/Actions/Seth Addison - Submit updated Christmas setlist to PCO by Tue 11-24]] [199054]
 - 12:29–12:44 PM · Brian on QOTN: #4, #3, #1 overlap — weave them, or lead with #4 and reference the other two [199055, 199061]
 - 1:37–1:45 PM · "KM" unknown → treat as anonymous; Brian: no need to chase it [199065, 199067]
 [Source: Texts from Brian Parker and Seth Addison, 2026-11-23]

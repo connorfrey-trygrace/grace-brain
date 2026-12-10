@@ -22,5 +22,11 @@ blocks: []
 
 - **Priority rationale**: guest band on stage Sunday; nothing found showing JP knows the format or call time.
 - **Needs-by rationale**: Saturday, so nothing surfaces Sunday afternoon.
-- **Status**: Seth is out on 12/13, so the handoff is JP ↔ the Brew band, not Seth. In PCO, JP is confirmed on Audio; there is no Audio 2. Band: William Brew (drums), Jason Seiler (electric guitar), Jonathan Mark (bass), Shirell Brew (vocals) confirmed; Fred Mason (keys) unconfirmed. Set: 4 Christmas songs with keys. 3:30 arrival was agreed with Brew on 12/6 [200030]; no text or email to JP about the band or the call time found 12/3–12/10. Loops/tracks were never discussed. Short text drafted for Connor (not sent).
+- **Status**: Seth is out on 12/13, so the handoff is JP ↔ the Brew band, not Seth. In PCO, JP is confirmed on Audio; there is no Audio 2. Band: William Brew (drums), Jason Seiler (electric guitar), Jonathan Mark (bass), Shirell Brew (vocals) confirmed; Fred Mason (keys) unconfirmed. Set: 4 Christmas songs with keys. 3:30 arrival was agreed with Brew on 12/6 [200030]; JP knows it's a full band with teams in PCO (12/10 text); call time, inputs and loops/tracks still not covered with JP.
 - **Related**: [[Trackers/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]] · [[Trackers/Actions/Connor - Build the 12-13 Sunday Night plan content in PCO]]
+
+### 2026-12-10 (quick refresh, text)
+- 10:33 AM · Brian (group) asked if the 4 PCO song arrangements are right [200320]; Connor: Seth off this weekend [200346 ME]
+- Connor → Brian: Shirell + Will Brew running music [200349 ME]; Brian will update from PCO, confirm with Steve [200351 THEM]
+- Connor → JP: full band [200353 ME]; JP asked if teams are in PCO [200356 THEM]; Connor: yes [200360 ME]
+[Source: iMessage, Brian Parker / Jean Paul Tauler, 2026-12-10]

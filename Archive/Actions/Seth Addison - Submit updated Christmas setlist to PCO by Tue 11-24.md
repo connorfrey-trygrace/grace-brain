@@ -24,7 +24,7 @@ blocks: []
 - [ ] Seth submits the updated Christmas setlist to PCO and shares the updated Word doc with Brian, Connor and Michael (Tue 11/24).
 
 - **Source**: group text (John Slye, Seth, Brian, Alexis, Connor), Seth's reply to John's traditional-Christmas-music note.
-- **Related**: [[Trackers/Actions/Connor - Build the 11-29 Sunday Night plan content in PCO]] · [[Trackers/Actions/Connor - Remind Seth to fill out PCO every Tuesday night]]
+- **Related**: [[Archive/Actions/Connor - Build the 11-29 Sunday Night plan content in PCO]] · [[Trackers/Actions/Connor - Remind Seth to fill out PCO every Tuesday night]]
 
 ### 2026-11-23 — created
 - 12:29 PM · Seth: this week's PCO set isn't Christmas → bump to after New Year; updated Christmas setlist to PCO Tue + Word doc to Brian, Connor, Michael [199054]
