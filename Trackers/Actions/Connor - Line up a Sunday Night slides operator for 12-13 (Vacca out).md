@@ -1,11 +1,12 @@
 ---
 name: "🖥️ Connor: Line up a Sunday Night slides operator for 12/13 (Vacca out)"
-status: active
+status: completed
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-02
 deadline: 2026-12-13
 needs_by: 2026-12-10
+resolved: 2026-12-09
 last_mentioned: "2026-12-09"
 source: "Text from Michael Vacca, 2026-12-02"
 projects:
@@ -19,7 +20,7 @@ blocks: []
 ---
 # 🖥️ Connor: Line up a Sunday Night slides operator for 12/13 (Vacca out)
 
-- [ ] Confirm a slides operator for Sun 12/13 (and who renders slides Thu 12/10).
+- [x] Confirm a slides operator for Sun 12/13 (and who renders slides Thu 12/10).
 
 - **Status**: Back with Connor — Brian found no one and won't tap Becky (12/9). Connor finds an evening operator or runs slides himself. Thu 12/10 render still unowned.
 - **Needs-by rationale**: Vacca normally renders Thursday AM; 12/10 build has no owner yet.
@@ -54,3 +55,6 @@ blocks: []
 - 3:55 PM · Connor: "we can figure it out for the evening" [200275]
 - → back to Connor: find an operator or run slides himself
 [Source: iMessage, Brian Parker (571-970-7767), 2026-12-09]
+
+### 2026-12-09 (Connor, chat)
+- Connor runs slides himself 12/13 → closed

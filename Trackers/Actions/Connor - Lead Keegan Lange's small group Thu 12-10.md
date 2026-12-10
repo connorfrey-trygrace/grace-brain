@@ -8,7 +8,6 @@ deadline: 2026-12-10
 needs_by: none
 last_mentioned: "2026-12-09"
 meeting: "2026-12-10"
-waiting_on: "Keegan Lange since 2026-12-07 — sending the discussion guide Tue night 12/8"
 source: "Text from Keegan Lange, 2026-12-07"
 projects: []
 people:
@@ -42,3 +41,6 @@ blocks: []
 ### 2026-12-09 (cloud 5am, email)
 - 10:49 PM 12/8 · Keegan shares Google Doc "Week 9 Guide" (guide for small group 12/10), invites Connor to edit
 [Source: Outlook Inbox, Google Docs share notice, 2026-12-08]
+
+### 2026-12-09 (Connor, chat)
+- Use Keegan's "Week 9 Guide" (Google Doc, shared 12/8), not our transcript-built guide

@@ -28,3 +28,6 @@ blocks: []
 - 3:54 PM · Brian: will send advent script if Connor finds a reader [200273]; script emailed 3:56 PM
 - 6:31–6:38 PM · Shannon / Kaymin's link discussion; Cam did 11/29 [200281–200287]
 [Source: iMessage, Brian Parker (571-970-7767); Outlook "Advent script 12/13", 2026-12-09]
+
+### 2026-12-09 (Connor, chat)
+- Considering Renae Mittelmeier: (814) 240-9944 (PCO People 200676837)

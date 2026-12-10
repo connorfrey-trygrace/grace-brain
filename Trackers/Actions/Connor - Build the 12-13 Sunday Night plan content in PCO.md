@@ -1,11 +1,12 @@
 ---
 name: "📋 Connor: Build the 12-13 Sunday Night plan content in PCO"
-status: closure-candidate
+status: completed
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-07
 deadline: 2026-12-08
 needs_by: 2026-12-09
+resolved: 2026-12-09
 last_mentioned: "2026-12-09"
 source: "PCO Services, plan 92214548 (Sunday Night, 12/13)"
 projects:
@@ -27,7 +28,6 @@ blocks: []
   - [x] Message + scripture item: NLT, word for word (Connor 12/8: use NLT to match John's outline)
   - [x] Closing Host item: discussion prompts + "optional — no pressure to stay" off-ramp
   - [x] 12.13.26 peer discussion slide
-  - [ ] Paste Brian's 12/13 advent script (Candle of Joy) into the Advent Reading item's CM notes
 
 - **Priority rationale**: Vacca renders slides from PCO Thursday AM — and Vacca is out 12/13 (slides operator still unlined).
 - **Needs-by rationale**: Wednesday PCO cadence.
@@ -85,3 +85,6 @@ blocks: []
 - 3:56 PM · Brian Parker sent "Advent script 12/13" (week 3, Candle of Joy — relight 2 purple, light pink; prayer) → not yet in PCO
 - Reader still open → [[Trackers/Actions/Connor - Line up the 12-13 evening advent reader]]
 [Source: Outlook, Brian Parker "Advent script 12/13", 2026-12-09]
+
+### 2026-12-09 (Connor, chat)
+- No need to paste the advent script into PCO. Reader tracked separately → closed

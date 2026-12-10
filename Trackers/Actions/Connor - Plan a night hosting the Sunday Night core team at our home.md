@@ -1,11 +1,12 @@
 ---
 name: "💬 Connor: Plan a night hosting the Sunday Night core team at our home"
-status: active
+status: waiting-on
 priority: P1
 owner: "Connor"
 added: 2026-11-19
 deadline: 2026-12-12
 needs_by: none
+waiting_on: "Skylar Frey since 2026-12-09 — confirming Sat 1/30"
 last_mentioned: "2026-12-08"
 source: "Agent Hub Grace Tasks #85 (added by Personal Claude at Connor's request)"
 projects:
@@ -49,3 +50,6 @@ blocks: []
 ### 2026-12-08 (Connor, chat)
 - 1/9 could be tough → Connor proposes Sat 1/30. Grace Outlook clear that evening (only a tentative Sat-AM church-wide text blast; Bible Lab #2 is Sun 1/31). Personal Claude had 1/30 as its backup.
 - Replied in Agent Mail MSG-117
+
+### 2026-12-09 (Connor, chat)
+- Still pending Sky's answer on 1/30. Keep live
