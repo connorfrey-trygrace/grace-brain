@@ -92,3 +92,8 @@ blocks: []
 - Callie can remove a registrant + email them; checking self-unregister [200343 THEM]
 - Connor asked Liz Goodiel (greeting) whether she'll join, since Sean registered [200341 ME]
 [Source: iMessage, John Slye / Callie Taylor / Liz Goodiel, 2026-12-10]
+
+### 2026-12-10 (Connor, chat → Rock)
+- 5:45 PM · Rock 578: max now 14; 13 registrant rows = 12 people (Stephen Schultz listed twice). New since 12/9: Sean Dozier, Monty Gamino
+- No reply yet from Callie (self-unregister) or Liz Goodiel in texts through 5:42 PM
+[Source: trygrace.rockcloud.com/web/event-registrations/578/registrants]

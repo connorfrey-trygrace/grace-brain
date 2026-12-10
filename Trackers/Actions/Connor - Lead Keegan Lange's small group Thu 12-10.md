@@ -1,12 +1,12 @@
 ---
 name: "👥 Connor: Lead Keegan Lange's small group Thu 12/10"
-status: active
+status: completed
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-08
 deadline: 2026-12-10
 needs_by: none
-last_mentioned: "2026-12-09"
+last_mentioned: "2026-12-10"
 meeting: "2026-12-10"
 source: "Text from Keegan Lange, 2026-12-07"
 projects: []
@@ -14,6 +14,7 @@ people:
   - "[[People/Connor Frey]]"
 blocked_by: []
 blocks: []
+resolved: "2026-12-10"
 ---
 # 👥 Connor: Lead Keegan Lange's small group Thu 12/10
 
@@ -22,7 +23,7 @@ blocks: []
 - **Deadline rationale**: the group meets Thu 12/10.
 - **Priority rationale**: a firm commitment two days out; prep depends on Keegan's guide.
 - **Notes**: Keegan is away Thursday for a work event. The group is Keegan's young-couples cohort (see [[Contacts/Phone-Index]]). Time and location weren't in the text.
-- **Status**: Active. Keegan shared his own "Week 9 Guide" Google Doc (edit access) late 12/8; Connor's built guide is also ready. Time/location still unknown.
+- **Status**: Completed 2026-12-10. Group passed this week (too many out); no session held.
 
 ### 2026-12-08 (agent-hub-visit-local, text) — created
 - 12/7 8:24 PM · Keegan asks Connor to lead small group Thu if he's attending; offers to send a guide Tue night [200174 THEM]
@@ -44,3 +45,7 @@ blocks: []
 
 ### 2026-12-09 (Connor, chat)
 - Use Keegan's "Week 9 Guide" (Google Doc, shared 12/8), not our transcript-built guide
+
+### 2026-12-10 (Connor, chat + text)
+- 1:45–5:40 PM · Most of the group out (illness, Spears' work party, work); Connor: "we should pass this week" [200368–200385]
+- Connor: skipped — closed, no group held 12/10

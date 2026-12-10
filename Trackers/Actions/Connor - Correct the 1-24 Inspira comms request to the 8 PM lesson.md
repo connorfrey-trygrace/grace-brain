@@ -1,6 +1,6 @@
 ---
 name: "📣 Connor: Correct the 1/24 Inspira comms request to the 8 PM lesson"
-status: active
+status: completed
 priority: P2
 owner: "Connor Frey"
 added: 2026-12-10
@@ -14,10 +14,21 @@ people:
   - "[[People/Callie Taylor]]"
 blocked_by: []
 blocks: []
+resolved: "2026-12-10"
 ---
 # 📣 Connor: Correct the 1/24 Inspira comms request to the 8 PM lesson
 
 - [ ] Check the 1/24 Momence page after Maggie updates it (she said tonight, 12/10), then send comms the corrected start/end times and blurb.
 
-- **Status**: Active. The comms request submitted 12/9 says lesson 7:30, social 8–9:30. On 12/10 Connor moved the lesson to 8 PM (7:45 fallback). End time and social window after the change are unconfirmed.
+- **Status**: Completed 2026-12-10. Connor set the new times (lesson 8 PM, social until 10 PM); correction emailed to Gina Baucom, cc Heather Noble. Momence page not yet updated by Maggie as of 5:46 PM.
 - **Related**: [[Events/2027-01-24-Inspira-Country-Night/2027-01-24-Inspira-Country-Night-Comms-Request]] · [[Trackers/Actions/Connor - Submit comms request for 1-24 Inspira night]]
+
+### 2026-12-10 (Connor, chat → Momence)
+- 5:46 PM · Momence page still says 7:30 PM, 2 hours (lesson 7:30, social 8–9:30); Maggie hasn't updated it yet
+- Connor asked for the comms update to be sent; draft prepared for his OK
+[Source: momence.com/l/0ehoa5en]
+
+### 2026-12-10 (Connor, chat → Outlook)
+- Connor: 8 PM–10 PM
+- ~5:47 PM · Sent "Time change - Young Adults Country Night at Inspira (1/24)" to Gina Baucom, cc Heather Noble: lesson 8 PM, social until 10 PM, updated blurb line
+[Source: Outlook Sent Items, 2026-12-10]

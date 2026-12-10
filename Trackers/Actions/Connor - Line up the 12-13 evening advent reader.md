@@ -36,3 +36,7 @@ blocks: []
 - 9:20 PM 12/9 · Keegan: back Friday morning [200310 THEM]
 - 11:17 PM 12/9 · Connor asked Keegan if they can make the evening service Sunday; would ask Hannah to do the advent reading [200316 ME] — no reply yet
 [Source: iMessage, Keegan Lange (985-789-9137), 2026-12-09]
+
+### 2026-12-10 (quick refresh, text)
+- 5:38 PM · Connor asked Keegan's small group (group thread) for an advent reader for the 6 PM service [200382 ME]; one Like, no volunteer yet
+[Source: iMessage, small-group thread (chat2586), 2026-12-10]
