@@ -789,3 +789,4 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-12-07 4:45 PM (text) · Callie: trivia night will be January's YP event theme (Connor pitched it 12/5) (199954 ME; 200137)
 - 2026-12-08 — 12/13 plan 92214548 built from the 12/6 template: 13 items added (host CM items, message, QOTN, close), worship items untouched; re-pulled and verified, 18 items.
 - 2026-12-08 — 12.13.26 peer discussion slide shipped (drafted from John's outline, no guide); backup Bible Labs slide rendered; booth handoff 12.13.26 created; QR requests for 12/20 + 1/3 submitted via ClickUp.
+- 2026-12-10 · PCO email 'Still need greeters + ushers this Sunday (Dec 13)' sent to 22 (Evening Greeters) + 14 (Evening Ushers) → [[Events/2026-09-20-Sunday-Night-Service/2026-12-08-Greeters-Ushers-Dec-13-Draft]]
