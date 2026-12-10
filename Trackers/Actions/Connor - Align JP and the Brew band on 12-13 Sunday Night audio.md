@@ -29,4 +29,5 @@ blocks: []
 - 10:33 AM · Brian (group) asked if the 4 PCO song arrangements are right [200320]; Connor: Seth off this weekend [200346 ME]
 - Connor → Brian: Shirell + Will Brew running music [200349 ME]; Brian will update from PCO, confirm with Steve [200351 THEM]
 - Connor → JP: full band [200353 ME]; JP asked if teams are in PCO [200356 THEM]; Connor: yes [200360 ME]
+- 12:03 PM · Connor offered a call [200362 ME]; JP: sees the teams now, "should be simple" [200363 THEM]. Inputs/loops/call time still not confirmed — not a closure.
 [Source: iMessage, Brian Parker / Jean Paul Tauler, 2026-12-10]
