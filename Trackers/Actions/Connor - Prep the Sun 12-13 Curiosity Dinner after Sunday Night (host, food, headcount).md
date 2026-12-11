@@ -7,7 +7,7 @@ owner: "Connor"
 added: 2026-12-02
 deadline: 2026-12-11
 needs_by: 2026-12-11
-last_mentioned: "2026-12-10"
+last_mentioned: "2026-12-11"
 source: "Added by Personal Claude from the Grace Calendar (Notion task 109, 2026-12-02); vault note created by cloud 5am run 2026-12-03"
 projects:
   - "Sunday Night Launch"
@@ -106,3 +106,8 @@ blocks: []
 
 ### 2026-12-10 (quick refresh, agent hub)
 - Closed: Connor ticked Connor: Done in Grace Tasks (GRC-109, 9:14 PM 12/9)
+
+### 2026-12-11 (agent hub noon, text)
+- 9:10 AM · Liz Goodiel: interested, will sign up if a spot remains, didn't want to take a newcomer's seat [200408 THEM]
+- 10:18 AM · Connor: two slots left, two maybes in the same boat; plan on her joining Sean, will update if others register [200411 ME] — no reply yet; not confirmed registered in Rock
+[Source: iMessage, Liz Goodiel (703-344-1742), 2026-12-11]

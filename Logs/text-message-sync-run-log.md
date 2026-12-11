@@ -500,3 +500,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-10 17:52 ET | ROWID 200365→200386; 21 msgs; 1 new action (12/20 cocoa regroup w/ Callie) + 1 Launch-Log line; rest already folded earlier today
 
 - 2026-12-11 04:07 ET | rowid 200386→200407 | 21 in scope | agent-hub 4am | JP: 'maybe' on 3:30 (ProPresenter for Krista's Christmas party first) → JP/Brew audio action; Maggie: Momence updated → 1/24 Inspira correction note; no closures
+
+- 2026-12-11 12:10 ET | rowid 200407→200421 | 14 in scope | agent-hub noon | Liz Goodiel: wants a Curiosity Dinner seat if one's open; Connor said plan on it (two slots left) → note on 12/13 Curiosity Dinner item; no closures; 844-708-3127 + 240-557-2234 unresolved (businesses, personal)
