@@ -1,6 +1,7 @@
 ---
 name: "🍽️ Connor: Prep the Sun 12/13 Curiosity Dinner after Sunday Night (host, food, headcount)"
-status: active
+status: completed
+resolved: 2026-12-10
 priority: P1
 owner: "Connor"
 added: 2026-12-02
@@ -18,8 +19,9 @@ blocks: []
 ---
 # 🍽️ Connor: Prep the Sun 12/13 Curiosity Dinner after Sunday Night (host, food, headcount)
 
-- [ ] Confirm host, food and headcount for the Curiosity Dinner Sun 12/13, 7:30–9:30 PM at Grace, after Sunday Night. Drop if someone else owns it.
+- [x] Confirm host, food and headcount for the Curiosity Dinner Sun 12/13, 7:30–9:30 PM at Grace, after Sunday Night. Drop if someone else owns it.
 
+- **Status**: Completed 12/10 — Connor ticked Done in Grace Tasks (9:14 PM 12/9). Food ordered by Callie 12/8; Rock 578 capped at 14. The dinner itself (Sun 12/13 7:30 PM) stays on the calendar.
 - **Source**: Personal Claude via Grace Tasks (Notion task 109); Calendar-Window shows a Connor solo block set on the 11/13 call with John Slye.
 - **Deadline rationale**: Personal Claude's proposed date (Fri 12/11), two days before the dinner.
 - **Priority rationale**: P1 — 7 days to needs_by (escalation window). Same day Connor is on the 9 AM stage and possibly driving back from Lancaster.
@@ -97,3 +99,10 @@ blocks: []
 - 5:45 PM · Rock 578: max now 14; 13 registrant rows = 12 people (Stephen Schultz listed twice). New since 12/9: Sean Dozier, Monty Gamino
 - No reply yet from Callie (self-unregister) or Liz Goodiel in texts through 5:42 PM
 [Source: trygrace.rockcloud.com/web/event-registrations/578/registrants]
+
+### 2026-12-10 (quick refresh, email)
+- 5:22 PM · Freedom A declined the 12/13 invite (not a Rock 578 registrant; headcount unchanged)
+[Source: Outlook, re "You're invited: 12/13 curiosity dinner", 2026-12-10]
+
+### 2026-12-10 (quick refresh, agent hub)
+- Closed: Connor ticked Connor: Done in Grace Tasks (GRC-109, 9:14 PM 12/9)

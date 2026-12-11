@@ -1,0 +1,30 @@
+---
+name: "☕ Connor: Regroup with Callie on 12/20 cocoa toppings after the 12/18 Winter Social"
+status: active
+priority: P2
+owner: "Connor Frey"
+added: 2026-12-10
+deadline: 2026-12-20
+needs_by: 2026-12-19
+last_mentioned: "2026-12-10"
+source: "Text from Callie Taylor, 2026-12-10"
+projects:
+  - "Sunday Night Launch"
+people:
+  - "[[People/Connor Frey]]"
+  - "[[People/Callie Taylor]]"
+  - "[[People/Skylar Frey]]"
+blocked_by: []
+blocks: []
+---
+# ☕ Connor: Regroup with Callie on 12/20 cocoa toppings after the 12/18 Winter Social
+
+- [ ] Text Callie which toppings are left from 12/13 + 12/18 and what 12/20 still needs 📅 2026-12-19
+
+- **Notes**: Callie can't help 12/13 (long Saturday at Grace for the concert); Connor said "we" cover 12/13. Callie offered to help Skylar with cocoa on Sun 12/20 and has leftover toppings from the 12/18 Winter Social. Connor: regroup after 12/18, since 12/13 may leave leftovers too.
+- **Related**: [[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]]
+
+### 2026-12-10 (quick refresh, text) — created
+- Callie: can't do 12/13; will help Sky with cocoa 12/20; has 12/18 leftovers [200366 THEM]
+- Connor: we've got 12/13; cocoa on for 12/20; regroup on toppings after 12/18 [200367 ME]
+[Source: iMessage, Callie Taylor, 2026-12-10]

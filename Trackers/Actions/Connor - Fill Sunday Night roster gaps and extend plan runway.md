@@ -204,3 +204,7 @@ blocks: []
 ### 2026-12-10 (agent hub 4am, text)
 - 9:09 PM 12/9 · Connor asked Simba "you're hosting right?" [200303 ME]; Simba: this Sunday yes [200307 THEM], asked for the agenda [200309 THEM]; Connor: it's up [200317 ME]
 [Source: iMessage, Simba Kanjanda (267-858-2454), 2026-12-09]
+
+### 2026-12-10 (quick refresh, email)
+- 3:06 PM · Renae Mittelmeier declined the 12/13 greeters/ushers ask (working Sunday); Connor acknowledged 4:02 PM. 12/13 gap unchanged
+[Source: Outlook, re "Still need greeters + ushers this Sunday (Dec 13)", 2026-12-10]
