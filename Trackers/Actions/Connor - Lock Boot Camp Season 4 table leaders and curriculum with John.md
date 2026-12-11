@@ -1,7 +1,7 @@
 ---
 name: "🥾 Connor: Lock Boot Camp Season 4 table leaders and curriculum with John"
 status: waiting-on
-priority: P2
+priority: P1
 owner: "Connor"
 added: 2026-11-26
 deadline: none
@@ -49,3 +49,6 @@ blocks: []
 ### 2026-12-07 (quick refresh, text)
 - 9:36 AM · 1/6 leader dinner on John's 3 PM call agenda [200081]
 [Source: iMessage, John Slye (571-334-6892), 2026-12-07]
+
+### 2026-12-11 (cloud 5am, sweep, Step 3.5)
+- → priority: P2 → P1 (5 days to needs_by 12/16)

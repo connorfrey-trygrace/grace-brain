@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-12-02
 deadline: 2026-12-11
 needs_by: 2026-12-11
-last_mentioned: "2026-12-08"
+last_mentioned: "2026-12-10"
 source: "Added by Personal Claude from the Grace Calendar (Notion task 109, 2026-12-02); vault note created by cloud 5am run 2026-12-03"
 projects:
   - "Sunday Night Launch"
@@ -71,3 +71,8 @@ blocks: []
 ### 2026-12-08 (Connor, chat → Rock)
 - Rechecked Rock 578 at 7:30 PM: still 7 of 12, same names, nobody new since 4 PM
 [Source: trygrace.rockcloud.com/web/event-registrations/578/registrants]
+
+### 2026-12-10 (email, cloud 5am)
+- 5:22 PM · Freedom A (invited by email 12/7) can't attend
+- 10:46 PM · Jonathan Tolbert (Rock registrant 12/8, paid) can't attend; offers his $5 to someone else — seat freed, refund/reassign is Connor's call
+[Source: Outlook Inbox, "Re: You're invited: 12/13 curiosity dinner" ×2, 2026-12-10/11]
