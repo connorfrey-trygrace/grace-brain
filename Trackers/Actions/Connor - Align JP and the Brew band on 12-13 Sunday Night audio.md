@@ -36,3 +36,8 @@ blocks: []
 - Connor: JP checked the teams in PCO
 - 5:42 PM · Connor → JP: rehearsal time isn't in PCO, band arrives 3:30 — can he make that work? [200386 ME] — no reply yet
 [Source: iMessage, Jean Paul Tauler, 2026-12-10]
+
+### 2026-12-11 (text scan, agent-hub-visit-local)
+- 5:58 PM 12/10 · JP: "maybe" on 3:30 — setting up ProPresenter for Krista's Christmas party between 3rd and 4th service first [200387 THEM]
+- 6:06 PM · Connor offered to help with the slides (Sky helping Krista) [200389–200390 ME]; JP: slides built in Canva, needs to make audio clips for a game [200392 THEM]; Connor can't do that [200393 ME]. 3:30 arrival still unconfirmed.
+[Source: iMessage, Jean Paul Tauler, 2026-12-10]
