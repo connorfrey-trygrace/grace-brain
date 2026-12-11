@@ -47,3 +47,8 @@ resolved: 2026-12-07
 - Open question for Connor: Shirell forwarded twice (1:58 PM + 2:12 PM copies) — possible duplicate $200; void the 1:58 copy?
 - → status: active → completed (resolved 2026-12-07)
 [Source: Outlook Sent Items, "FW: … Invoice 12/13/26" ×6 to graceccbills@bill.com, 2026-12-07]
+
+### 2026-12-11 (Connor, chat → Outlook check)
+- All 5 reached graceccbills@bill.com; Fred's bad 5:12 original correctly skipped
+- Shirell duplicate: 1:58 + 2:12 copies both sent; "Cancel this - duplicate" reply to the 1:58 copy is still in Drafts, unsent
+[Source: Outlook Sent Items + Drafts, 2026-12-07]
