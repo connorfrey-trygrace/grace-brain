@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-09-25
 deadline: none
 needs_by: none
-last_mentioned: "2026-12-04"
+last_mentioned: "2026-12-11"
 flagged: "2026-09-25 — reason: scheduler heartbeat — live-scheduler/inventory mismatch (grace-quick-refresh listed ✅ in Automation.md, absent from list_scheduled_tasks)"
 source: "[[Workflows/weekly-synthesis]] scheduler heartbeat, 2026-09-25"
 projects: []
@@ -42,3 +42,6 @@ blocks: []
 
 ### 2026-12-04 (weekly-synthesis heartbeat) — still unresolved, eleventh week
 `list_scheduled_tasks` returns the same 8 Grace tasks, all within cycle; `grace-quick-refresh` still absent while [[Trackers/Automation]] marks it ✅. Run Log shows an on-demand quick refresh 2026-12-02 22:46 ET. Documentation mismatch only. No duplicate flag created.
+
+### 2026-12-11 (weekly-synthesis heartbeat) — still unresolved, twelfth week
+`list_scheduled_tasks` returns 9 Grace tasks (the 8 regulars, all within cycle, plus the fired one-time greeters reminder); `grace-quick-refresh` still absent while [[Trackers/Automation]] marks it ✅. Run Log shows on-demand quick refreshes through 2026-12-10 17:52 ET. Documentation mismatch only. No duplicate flag created.
