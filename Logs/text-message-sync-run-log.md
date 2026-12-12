@@ -502,3 +502,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-11 04:07 ET | rowid 200386→200407 | 21 in scope | agent-hub 4am | JP: 'maybe' on 3:30 (ProPresenter for Krista's Christmas party first) → JP/Brew audio action; Maggie: Momence updated → 1/24 Inspira correction note; no closures
 
 - 2026-12-11 12:10 ET | rowid 200407→200421 | 14 in scope | agent-hub noon | Liz Goodiel: wants a Curiosity Dinner seat if one's open; Connor said plan on it (two slots left) → note on 12/13 Curiosity Dinner item; no closures; 844-708-3127 + 240-557-2234 unresolved (businesses, personal)
+
+- 2026-12-12 04:27 ET | rowid 200421→200525 | 101 in scope | agent-hub 4am | Liz Goodiel: 'works great' to joining Sean at the 12/13 Curiosity Dinner → note on dinner item; Kay Carter-Corker: Rock plugin restart (no action); rest personal; no closures | elapsed 3m
