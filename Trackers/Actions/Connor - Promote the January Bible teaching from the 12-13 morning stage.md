@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-13
 deadline: 2026-12-13
 needs_by: none
-last_mentioned: "2026-12-08"
+last_mentioned: "2026-12-12"
 source: "[[Transcripts/2026-11-13 15.40 Connor–John Slye Call — Jan–Mar 2027 Sunday Night Calendar]]"
 projects:
   - "Sunday Night Launch"
@@ -98,3 +98,8 @@ blocks: []
 ### 2026-12-09 (agent hub 4am, text)
 - 8:45 PM 12/8 · JP: can't look for the copyright-free Hallelujah recording until he's in the office Thu 12/10, but will look [200228]. Still unsourced for 12/13
 [Source: iMessage, staff group (chat2741), 2026-12-08]
+
+### 2026-12-12 (cloud 5am, email)
+- 12-11 12:34 PM · Heather asked whether a people image or John-on-stage photo works for Bible Labs graphics; Connor: John sits on stage, no hosts, people image fine, icon style also OK
+- 12-11 3:48 PM · Heather: time constraints, going with a photo; asked Connor's OK → Connor replied "Sure!" 3:49 PM
+[Source: Outlook Inbox + Sent, "Bible Labs", 2026-12-11]

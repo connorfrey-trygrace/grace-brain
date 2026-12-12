@@ -115,3 +115,8 @@ blocks: []
 ### 2026-12-12 (agent hub 4am, text)
 - 12/11 10:24 PM · Liz Goodiel: "works great" to joining Sean at the dinner [200518 THEM] — still not confirmed registered in Rock 578
 [Source: iMessage, Liz Goodiel (703-344-1742), 2026-12-11]
+
+### 2026-12-12 (cloud 5am, email)
+- 12-10 10:22 PM · Freedom A declined the invite by email (not confirmed as a Rock 578 registrant)
+- 12-10 10:46 PM · Jonathan Tolbert (registered 12/8) can't attend; asks that his $5 payment go to someone else. Recheck Rock 578 headcount
+[Source: Outlook Inbox, "Re: You're invited: 12/13 curiosity dinner" ×2, 2026-12-10]

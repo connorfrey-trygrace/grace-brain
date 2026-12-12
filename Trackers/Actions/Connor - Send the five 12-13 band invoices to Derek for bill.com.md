@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-07
 deadline:
 needs_by: 2026-12-13
-last_mentioned: "2026-12-07"
+last_mentioned: "2026-12-12"
 source: "Outlook, William Brew invoices, 2026-12-06"
 projects:
   - "Sunday Night Launch"
@@ -52,3 +52,7 @@ resolved: 2026-12-07
 - All 5 reached graceccbills@bill.com; Fred's bad 5:12 original correctly skipped
 - Shirell duplicate: 1:58 + 2:12 copies both sent; "Cancel this - duplicate" reply to the 1:58 copy is still in Drafts, unsent
 [Source: Outlook Sent Items + Drafts, 2026-12-07]
+
+### 2026-12-12 (cloud 5am, email)
+- 12-11 12:53 PM · Connor sent "Cancel this - duplicate" reply to graceccbills@bill.com for the Shirell 12/13 invoice (the previously unsent draft is now sent)
+[Source: Outlook Sent Items, "Re: Shirell Brew Invoice 12/13/26 6p", 2026-12-11]

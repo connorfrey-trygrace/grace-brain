@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-09
 deadline: none
 needs_by: none
-last_mentioned: "2026-12-09"
+last_mentioned: "2026-12-12"
 source: "Outlook, Derek Adye \"Revelation Meeting Notes from Yesterday\", 2026-12-09"
 projects:
   - "Sunday Night Launch"
@@ -28,3 +28,7 @@ blocks: []
 ### 2026-12-09 (quick refresh, email) — created
 - 12:02 PM · Derek's Revelation meeting notes name Connor for Sunday Night organizing help
 [Source: Outlook Inbox, "Revelation Meeting Notes from Yesterday", 2026-12-09]
+
+### 2026-12-12 (cloud 5am, email)
+- 12-11 12:05 PM · Derek (to Connor, Callie, John): submitted the events and comms request forms; game plan 5 PM service then 6 PM party, 20 round tables. Names of Sunday Night helpers still not sent
+[Source: Outlook Inbox, "Re: Super Bowl Party - Decision and Event/Comms Requests Needed", 2026-12-11]

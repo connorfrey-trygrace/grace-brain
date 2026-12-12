@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-09
 deadline: 2026-12-13
 needs_by: none
-last_mentioned: "2026-12-10"
+last_mentioned: "2026-12-12"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
 projects:
   - "Sunday Night Launch"
@@ -208,3 +208,7 @@ blocks: []
 ### 2026-12-10 (quick refresh, email)
 - 3:06 PM · Renae Mittelmeier declined the 12/13 greeters/ushers ask (working Sunday); Connor acknowledged 4:02 PM. 12/13 gap unchanged
 [Source: Outlook, re "Still need greeters + ushers this Sunday (Dec 13)", 2026-12-10]
+
+### 2026-12-12 (cloud 5am, email)
+- 12-10 7:09 PM · PCO: Michael Thompson confirmed Evening Usher for Sun 12/13 Sunday Night
+[Source: Outlook Inbox, Planning Center confirmation, 2026-12-11 UTC]

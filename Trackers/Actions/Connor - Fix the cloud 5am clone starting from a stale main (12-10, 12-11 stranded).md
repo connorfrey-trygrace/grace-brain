@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-12-11
 deadline: none
 needs_by: none
-last_mentioned: "2026-12-11"
+last_mentioned: "2026-12-12"
 flagged: "weekly-synthesis scheduler heartbeat 2026-12-11: cloud 5am routine fired 12/10 and 12/11 but neither run reached main; both pushed to cloud/ fallback branches after merge conflicts"
 source: "[[Workflows/weekly-synthesis]] scheduler heartbeat, 2026-12-11"
 projects: []
@@ -28,3 +28,6 @@ blocks: []
 - **Priority rationale**: every daily run is stranded until the prompt changes, and the m365 run-log check can't see it because the Mac's own lines keep the log fresh.
 - **Notes**: this job didn't merge anything or edit the routine (ask-first).
 - **Blocked by**: none · **Blocks**: trusting cloud-run output
+
+### 2026-12-12 (cloud 5am)
+- This run's clone started on `main` at origin/main tip (5306869), clean — no stale-main symptom today; routine prompt not yet changed
