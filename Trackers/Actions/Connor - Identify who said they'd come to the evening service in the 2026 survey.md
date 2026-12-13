@@ -14,6 +14,7 @@ people:
   - "[[People/Connor Frey]]"
   - "[[People/Derek Adye]]"
   - "[[People/Kay Carter-Corker]]"
+workstream: "People & leadership pipeline"
 blocked_by: []
 blocks: []
 ---

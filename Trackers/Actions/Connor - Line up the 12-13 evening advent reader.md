@@ -13,6 +13,7 @@ projects:
 people:
   - "[[People/Connor Frey]]"
   - "[[People/Brian Parker]]"
+workstream: "Sunday Service (weekly)"
 blocked_by: []
 blocks: []
 ---

@@ -12,6 +12,7 @@ source: "[[Workflows/weekly-synthesis]] scheduler heartbeat, 2026-12-11"
 projects: []
 people:
   - "[[People/Connor Frey]]"
+workstream: "Systems & automation"
 blocked_by: []
 blocks: []
 ---

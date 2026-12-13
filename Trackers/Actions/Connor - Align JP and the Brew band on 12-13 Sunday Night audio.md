@@ -13,6 +13,7 @@ projects:
 people:
   - "[[People/Connor Frey]]"
   - "[[People/Seth Addison]]"
+workstream: "Sunday Service (weekly)"
 blocked_by: []
 blocks: []
 ---

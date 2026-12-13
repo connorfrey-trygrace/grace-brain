@@ -1,7 +1,7 @@
 ---
 name: "☕ Connor: Regroup with Callie on 12/20 cocoa toppings after the 12/18 Winter Social"
 status: active
-priority: P2
+priority: P1
 owner: "Connor Frey"
 added: 2026-12-10
 deadline: 2026-12-20
@@ -14,6 +14,7 @@ people:
   - "[[People/Connor Frey]]"
   - "[[People/Callie Taylor]]"
   - "[[People/Skylar Frey]]"
+workstream: "Sunday Service (weekly)"
 blocked_by: []
 blocks: []
 ---

@@ -46,7 +46,7 @@ blocks: []
 - 7:59 AM · Maggie (THEM): the January dates are both available — Jan 24 and 31 [198812, 198817]
 - 9:27 AM · Connor (ME): lock us in for 1/24 [198824]
 - 9:19 AM · Connor (ME) to the John Slye/Simba group: Inspira changing to 1/24; will send updated doc + cal invites [198823]
-- **Closure candidate**: date locked as 1/24/2027 (not 2/7). Verify: Maggie acknowledged the 1/24 lock; then stand up the event folder. Follow-on tracked in [[Trackers/Actions/Connor - Send the updated Jan–Mar calendar and invites for Inspira 1-24]].
+- **Closure candidate**: date locked as 1/24/2027 (not 2/7). Verify: Maggie acknowledged the 1/24 lock; then stand up the event folder. Follow-on tracked in [[Archive/Actions/Connor - Send the updated Jan–Mar calendar and invites for Inspira 1-24]].
 [Source: Text, Maggie Dozier + Slye group, rowids 198812–198824]
 
 ### 2026-11-19 (Connor, chat): completed

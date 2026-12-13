@@ -1,6 +1,7 @@
 ---
 name: "📣 Connor: Promote the January Bible teaching from the 12/13 morning stage"
-status: active
+status: completed
+resolved: 2026-12-13
 priority: P1
 owner: "Connor"
 added: 2026-11-13
@@ -19,11 +20,12 @@ blocks: []
 ---
 # 📣 Connor: Promote the January Bible teaching from the 12/13 morning stage
 
-- [ ] Go up during John's 12/13 morning sermon (9 AM, possibly with Skylar) and seed the first post-service Bible teaching + Q&A (Sun 1/10). 📅 2026-12-13
+- [x] Go up during John's 12/13 morning sermon (9 AM, possibly with Skylar) and seed the first post-service Bible teaching + Q&A (Sun 1/10). 📅 2026-12-13
 
 - **Source**: Connor: "13th is definitely the day… we're locked in for the 13th in the morning." John will carve time from his sermon.
 - **Logistics**: Connor is in Lancaster Sat 12/12 (company Christmas party); can make York by 9 AM. John is open to someone else doing it.
-- **Blocked by**: John's script.
+- **Status**: **Completed 2026-12-13** — Connor confirmed he promoted the 1/10 Bible teaching from the morning stage.
+- **Blocked by**: none
 
 ### 2026-11-13 (transcript) — created
 [Source: [[Transcripts/2026-11-13 15.40 Connor–John Slye Call — Jan–Mar 2027 Sunday Night Calendar]]]
@@ -108,3 +110,7 @@ blocks: []
 - 12-12 11:42 AM · John Slye (THEM) texted Connor's 12/13 flow + talking points as a guide [200556]: sweater-contest wrap → Hallelujah trivia ("Revelation") → invites Connor up (already by the drums); Rev series starts 1/3; survey #1 ask = understand the Bible; Connor gives title (Sunday Night service coordinator), "because" the 6pm service lets us respond; Bible Labs monthly, 7 PM after service, 20 min + Q&A; first 1/10; max 90s
 - 12:18 PM · Connor (ME) loved it [200557]
 [Source: Text from John Slye, 2026-12-12]
+
+### 2026-12-13 (Connor, chat) — completed
+- Connor confirmed the morning-stage promo happened
+[Source: Connor, quick refresh chat, 2026-12-13]

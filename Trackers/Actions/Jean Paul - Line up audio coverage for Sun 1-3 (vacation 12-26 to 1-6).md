@@ -1,7 +1,7 @@
 ---
 name: "🎚️ Jean Paul: Line up audio coverage for Sun 1-3 (vacation 12-26 to 1-6)"
 status: waiting-on
-priority: P3
+priority: P2
 owner: "Jean Paul"
 added: 2026-12-01
 deadline: 2027-01-03
@@ -14,6 +14,7 @@ projects:
 people:
   - "[[People/Connor Frey]]"
   - "[[People/Jean Paul]]"
+workstream: "Sunday Service (weekly)"
 blocked_by: []
 blocks: []
 ---
