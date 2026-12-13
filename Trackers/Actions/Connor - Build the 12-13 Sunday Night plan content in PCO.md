@@ -7,7 +7,7 @@ added: 2026-12-07
 deadline: 2026-12-08
 needs_by: 2026-12-09
 resolved: 2026-12-09
-last_mentioned: "2026-12-09"
+last_mentioned: "2026-12-13"
 source: "PCO Services, plan 92214548 (Sunday Night, 12/13)"
 projects:
   - "Sunday Night Launch"
@@ -88,3 +88,9 @@ blocks: []
 
 ### 2026-12-09 (Connor, chat)
 - No need to paste the advent script into PCO. Reader tracked separately → closed
+
+### 2026-12-13 (agent hub noon, text — hosts thread)
+- 11:05–11:31 AM · Simba proposed Brandon: opening + announcements, Simba: QOTN + close [200584 THEM]; Brandon agreed [200591 THEM]; Connor: both on for QOTN [200587 ME]; headline question "what is our purpose" [200592 ME]
+- 11:34–11:56 AM · Simba offered a scripture reading before the message [200597 THEM]; Connor agreed [200598 ME]; Simba will read [200599 THEM] — not in PCO plan yet
+- 8:46 AM · Connor: 4:30 run-through, includes ugly sweater contest [200574 ME]
+[Source: iMessage, hosts group (chat2440), Simba Kanjanda / Brandon Geddes, 2026-12-13]

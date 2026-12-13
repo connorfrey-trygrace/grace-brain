@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-09
 deadline: 2026-12-13
 needs_by: 2026-12-12
-last_mentioned: "2026-12-10"
+last_mentioned: "2026-12-13"
 source: "Texts with Brian Parker, 2026-12-09"
 projects:
   - "Sunday Night Launch"
@@ -40,3 +40,7 @@ blocks: []
 ### 2026-12-10 (quick refresh, text)
 - 5:38 PM · Connor asked Keegan's small group (group thread) for an advent reader for the 6 PM service [200382 ME]; one Like, no volunteer yet
 [Source: iMessage, small-group thread (chat2586), 2026-12-10]
+
+### 2026-12-13 (agent hub noon, text)
+- 10:58 AM · Keegan: won't be at the evening service (flight early 12/14) [200583 THEM] — Hannah option out
+[Source: iMessage, Keegan Lange (985-789-9137), 2026-12-13]

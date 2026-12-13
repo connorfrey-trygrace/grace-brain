@@ -795,3 +795,5 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-12-10 4:41 PM (email) · John's 12/20 sermon outline arrived ("Whose Story?"; Matt 1, Isa 7, Gen 12:3 ESV; cites "Matthew 15:5" = Gen 15:5; ugly-sweater + Cosmic Cliffs images; asks if Matt 1 names can scroll like credits) [Outlook, "Dec. 20-OUTLINE" to sermonoutline@]
 - 2026-12-10 2:32 PM (email) · Brian: service-order / ProPresenter slide changes for 12/20, 12/24, 1/3 due Thu 12/17 2 PM [Outlook, "Deadlines: Slides and Service Elements"]
 - 2026-12-10 12:26 PM (email) · Kay: Grace Christmas Eve Dinner 2026 for people away from family; trygrace.org/registration/gracexmasevedinner2026 [Outlook, "Grace Christmas Eve Dinner 2026"]
+
+- 2026-12-13 — PCO 12/13 plan (92214548) QOTN synced to the board image Connor texted John 12/7: Host - QOTN CM notes → "What is our purpose? Does God just want us to spread the gospel and love people? Why create us in the first place?" (cm-fit 6/6 OK); QOTN Answer: John → that QOTN + the 7 on-board Qs verbatim (discernment Q demoted from QOTN to #1 on board). Written via PCO API from Chrome; verified via services_plan_items.

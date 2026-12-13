@@ -508,3 +508,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-12 12:09 ET | agent-hub-visit-local (noon) | ROWID >200525: 0 new in scope | no findings | OK
 
 - 2026-12-13 08:16 ET | agent-hub-visit-local (4am) | ROWID 200526–200572: 46 in scope | 1 Grace finding (John Slye 12/13 talking points → Promote Bible teaching note); 0 closure candidates | OK
+
+- 2026-12-13 12:10 ET | agent-hub-visit-local (noon) | ROWID 200573–200601: 23 in scope | 2 Grace findings (Keegan out tonight → advent reader note; hosts split + Simba scripture read → 12-13 PCO note); 0 closure candidates | OK
