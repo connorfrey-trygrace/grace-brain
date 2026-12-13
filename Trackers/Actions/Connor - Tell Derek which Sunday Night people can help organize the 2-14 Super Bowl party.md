@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-09
 deadline: none
 needs_by: none
-last_mentioned: "2026-12-12"
+last_mentioned: "2026-12-13"
 source: "Outlook, Derek Adye \"Revelation Meeting Notes from Yesterday\", 2026-12-09"
 projects:
   - "Sunday Night Launch"
@@ -32,3 +32,8 @@ blocks: []
 ### 2026-12-12 (cloud 5am, email)
 - 12-11 12:05 PM · Derek (to Connor, Callie, John): submitted the events and comms request forms; game plan 5 PM service then 6 PM party, 20 round tables. Names of Sunday Night helpers still not sent
 [Source: Outlook Inbox, "Re: Super Bowl Party - Decision and Event/Comms Requests Needed", 2026-12-11]
+
+### 2026-12-13 (cloud 5am, email)
+- 12-12 3:03 PM · Callie: party on calendar; registration page live (required "dish you're bringing" question); she books setup, custodian, laundry; asks who covers A/V and whether she should order food
+- 12-13 5:58 AM · Connor replies "I can do A/V" (to Callie, Derek, John); food-ordering question unanswered
+[Source: Outlook Inbox + Sent Items, "Re: Super Bowl Party - Decision and Event/Comms Requests Needed", 2026-12-12/13]

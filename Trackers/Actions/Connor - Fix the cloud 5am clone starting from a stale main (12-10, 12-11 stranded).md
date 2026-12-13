@@ -31,3 +31,6 @@ blocks: []
 
 ### 2026-12-12 (cloud 5am)
 - This run's clone started on `main` at origin/main tip (5306869), clean — no stale-main symptom today; routine prompt not yet changed
+
+### 2026-12-13 (cloud 5am)
+- Run began on detached HEAD at origin/main tip while local main sat at 5306869; fetch + checkout main + ff-merge was enough. No stranded commits
