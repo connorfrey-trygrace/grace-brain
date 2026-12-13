@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-13
 deadline: 2026-12-13
 needs_by: none
-last_mentioned: "2026-12-12"
+last_mentioned: "2026-12-13"
 source: "[[Transcripts/2026-11-13 15.40 Connor–John Slye Call — Jan–Mar 2027 Sunday Night Calendar]]"
 projects:
   - "Sunday Night Launch"
@@ -103,3 +103,8 @@ blocks: []
 - 12-11 12:34 PM · Heather asked whether a people image or John-on-stage photo works for Bible Labs graphics; Connor: John sits on stage, no hosts, people image fine, icon style also OK
 - 12-11 3:48 PM · Heather: time constraints, going with a photo; asked Connor's OK → Connor replied "Sure!" 3:49 PM
 [Source: Outlook Inbox + Sent, "Bible Labs", 2026-12-11]
+
+### 2026-12-13 (agent hub 4am, text)
+- 12-12 11:42 AM · John Slye (THEM) texted Connor's 12/13 flow + talking points as a guide [200556]: sweater-contest wrap → Hallelujah trivia ("Revelation") → invites Connor up (already by the drums); Rev series starts 1/3; survey #1 ask = understand the Bible; Connor gives title (Sunday Night service coordinator), "because" the 6pm service lets us respond; Bible Labs monthly, 7 PM after service, 20 min + Q&A; first 1/10; max 90s
+- 12:18 PM · Connor (ME) loved it [200557]
+[Source: Text from John Slye, 2026-12-12]
