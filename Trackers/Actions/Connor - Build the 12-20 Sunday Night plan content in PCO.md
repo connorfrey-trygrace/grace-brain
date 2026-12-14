@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-10
 deadline: 2026-12-16
 needs_by: 2026-12-16
-last_mentioned: "2026-12-10"
+last_mentioned: "2026-12-14"
 source: "Weekly Sunday Night PCO cadence; John's 12/20 outline (Outlook \"Dec. 20-OUTLINE\", 2026-12-10)"
 projects:
   - "Sunday Night Launch"
@@ -34,3 +34,7 @@ blocks: []
 ### 2026-12-10 (Connor, chat) — created
 - 4:41 PM · John's 12/20 outline arrived (title, blurb, scriptures, ugly-sweater + Cosmic Cliffs images, Lord's Prayer)
 [Source: Outlook, "Dec. 20-OUTLINE", 2026-12-10]
+
+### 2026-12-14 (weekly SNL service-prep check)
+- 12/20 plan (PCO 93289804) still has 0 items: no Host CM notes, QOTN, worship songs (Seth), scripture/message, or closing prompts + off-ramp. All five checks open; due Wed 12/16
+[Source: PCO 1804248/93289804]
