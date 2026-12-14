@@ -516,3 +516,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-14 07:15 ET | 47 in scope (200607–200660); 1 closure candidate (David photographer); 2 new waiting-on (Masaya fader 32, Derek/Jonathan Mark bill.com); 2 Phone-Index adds; 12/13 count 74 → Launch-Log
 
 - 2026-12-14 10:22 ET | quick refresh: ROWID 200661–200673, 11 in-scope, 2 Grace findings (Derek ack → bill.com item; John 1/3 question → new item), 0 unresolved
+
+- 2026-12-14 12:10 ET | agent-hub-visit-local (noon): ROWID 200674–200679, 5 in-scope, 0 Grace findings (personal appt reminders + friend chat read past), 0 unresolved, elapsed 0m
