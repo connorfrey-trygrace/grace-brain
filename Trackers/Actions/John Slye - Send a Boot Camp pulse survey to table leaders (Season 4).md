@@ -5,8 +5,8 @@ priority: P3
 owner: "John Slye"
 added: 2026-11-04
 deadline: none
-needs_by: none
-last_mentioned: "2026-12-01"
+needs_by: 2027-01-20
+last_mentioned: "2026-12-14"
 source: "Text from John Slye, 2026-11-04"
 projects:
   - "Boot Camp Fall Relaunch"
@@ -20,6 +20,7 @@ blocks: []
 
 - [ ] John surveys table leaders: what to change? what was most helpful? (Daniel + Revelation is decided — Connor, 11/27)
 
+- **Needs-by rationale**: Season 4 starts 1/20. John's survey; no chase.
 - **Source**: John Slye text, 2026-11-04 9:51 AM [197835] — asked Connor's view; "no hurry."
 - **Connor's input** (1:19 PM [197836]): loves it, agrees on January; no changes needed (storytellers may get harder to find); most helpful = reminder emails and the time-stamped leader guide.
 - **Status**: waiting-on John — his survey to send. No chase.
@@ -55,3 +56,6 @@ blocks: []
 ### 2026-12-01 (quick refresh, email)
 - 1:48 PM · Connor → John: John handles leader email (and survey) himself; Connor not drafting it
 [Source: Outlook Sent Items, "Re: Sunday Night + Boot Camp - a few open items", 2026-12-01]
+
+### 2026-12-14 (Connor, chat)
+- needs_by → 2027-01-20 (season start)

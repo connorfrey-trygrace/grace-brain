@@ -5,8 +5,8 @@ priority: P2
 owner: "Connor Frey"
 added: 2026-12-09
 deadline: none
-needs_by: none
-last_mentioned: "2026-12-13"
+needs_by: 2026-12-21
+last_mentioned: "2026-12-14"
 source: "Outlook, Derek Adye \"Revelation Meeting Notes from Yesterday\", 2026-12-09"
 projects:
   - "Sunday Night Launch"
@@ -22,6 +22,7 @@ blocks: []
 - [ ] Pick the Sunday Night people who could help organize the 2/14 party and send Derek the names
 
 - **Priority rationale**: no hard date, but advertising starts early January.
+- **Needs-by rationale**: bring the names to the Mon 12/21 Derek sync; advertising starts early January.
 - **Notes**: Derek's 12/8 meeting notes: "Need to talk to Connor to see who from Sunday night is up for helping to organize." Callie leads the party specifics. Suggested plan: 5 PM service, food + potluck, 20 round tables.
 - **Related**: [[Trackers/Actions/Connor - Loop Callie into the 2-14 Super Bowl party plan]], [[Trackers/Actions/Connor - Run A-V for the 2-14 Super Bowl party]]
 
@@ -37,3 +38,6 @@ blocks: []
 - 12-12 3:03 PM · Callie: party on calendar; registration page live (required "dish you're bringing" question); she books setup, custodian, laundry; asks who covers A/V and whether she should order food
 - 12-13 4:58 AM · Connor replies "I can do A/V" (to Callie, Derek, John); food-ordering question unanswered
 [Source: Outlook Inbox + Sent Items, "Re: Super Bowl Party - Decision and Event/Comms Requests Needed", 2026-12-12/13]
+
+### 2026-12-14 (Connor, chat)
+- needs_by → 2026-12-21 (Derek sync)

@@ -6,7 +6,8 @@ owner: "Simba Kanjanda"
 added: 2026-11-15
 deadline: none
 needs_by: none
-last_mentioned: "2026-11-15"
+chase_by: "2026-12-21 12:00"
+last_mentioned: "2026-12-14"
 waiting_on: "Simba Kanjanda since 2026-11-15 — asked at huddle"
 source: "[[Transcripts/2026-11-15 20.17 Sunday Night Huddle — Revelation Series Plan & Host Availability]]"
 projects:
@@ -21,9 +22,13 @@ blocks: []
 
 - [ ] Simba sends his Sunday Night availability through Easter (3/28/2027).
 
+- **Chase-by rationale**: 1/3 and 1/10 have no hosts. If nothing by Mon 12/21, text Simba.
 - **Source**: Connor: "I'm going to ask Brandon and Simba that you guys as soon as you can, send your availability basically until Easter" (31:37).
 - **Why it matters**: skeleton of who hosts / attends each dinner, teaching and question night.
-- **Status**: Waiting; asked "as soon as you can," no chase set.
+- **Status**: Waiting; asked "as soon as you can," chase by text 12/21 if nothing.
 
 ### 2026-11-15 (transcript) — created
 [Source: [[Transcripts/2026-11-15 20.17 Sunday Night Huddle — Revelation Series Plan & Host Availability]]]
+
+### 2026-12-14 (Connor, chat)
+- chase_by → 2026-12-21 12:00 (text)
