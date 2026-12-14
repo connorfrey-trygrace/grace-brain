@@ -6,7 +6,7 @@ owner: "Kay Carter-Corker"
 added: 2026-09-23
 deadline: none
 needs_by: none
-last_mentioned: "2026-12-07"
+last_mentioned: "2026-12-14"
 source: "Transcript, Adult Attendance Metrics Zoom (Connor + Kay), 2026-09-23 4:00 PM"
 projects:
   - "Boot Camp Fall Relaunch"
@@ -28,7 +28,7 @@ blocks: []
 - **Status**: waiting on Kay
 - **Source**: [[Transcripts/2026-09-23 17.06 Adult Attendance Metrics — Usher Landing Page & Boot Camp Totals]]
 - **Event**: [[Events/2026-09-16-Boot-Camp-Fall-Relaunch/2026-09-16-Boot-Camp-Fall-Relaunch]]
-- **Related**: [[Archive/Actions/Connor - Set up Rock Group Leader Toolbox and take Boot Camp attendance]] (dismissed 9/22)
+- **Related**: [[Trackers/Actions/Connor - Answer Alexis Hendrickson on the Boot Camp attendance plan]] · [[Archive/Actions/Connor - Set up Rock Group Leader Toolbox and take Boot Camp attendance]] (dismissed 9/22)
 - **Blocked by**: none · **Blocks**: nothing named
 
 ### 2026-09-25 (transcript) — Derek agrees
@@ -47,3 +47,7 @@ blocks: []
 - Connor will resurface it with Kay
 - John: open to whatever's simple
 [Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]]
+
+### 2026-12-14 (quick refresh, email)
+- 11:14 AM · Alexis asked if Boot Camp takes attendance this session + wants weekly attendance emails; John handed lead to Connor; Connor looped in (reply still a draft)
+[Source: Outlook, "Re: Group Attendance", 2026-12-14]
