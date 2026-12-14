@@ -27,7 +27,7 @@ blocks: []
 - **Needs-by rationale**: ask Derek for the raw survey file at the Mon 12/21 sync; the list feeds 1/3 Revelation invites.
 - **Source**: In the 11/25 Derek sync, Derek said the survey has names for everyone who attended those two Sundays, and that Kay (Rock admin) can build a data view of the 6 PM respondents. Derek also committed to send Connor the raw survey file.
 - **Why**: Derek noted that the people on that list "have all been. They've come once." They're the warmest leads for coming back.
-- **Status**: Active. Replaces [[Trackers/Actions/Connor - Ask Kay Carter-Corker for a Rock list of 6 PM survey respondents]] (Connor, 12/8).
+- **Status**: Active. Replaces [[Archive/Actions/Connor - Ask Kay Carter-Corker for a Rock list of 6 PM survey respondents]] (Connor, 12/8).
 
 ### 2026-12-08 (Connor, chat) — created
 - Connor: turn the Kay ask into a task to identify who said they'd come to the evening service, per the 11/25 Derek call

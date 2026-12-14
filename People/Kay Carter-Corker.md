@@ -26,7 +26,7 @@ Trained Connor on **ROC event registration and the registrant email/text comms**
 - [[Archive/2026-07-19-World-Cup/2026-07-19-World-Cup-Viewing-Party]] · [[Archive/2026-07-19-World-Cup/2026-07-19-World-Cup-Form-Submission-Draft]] · [[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]] · [[Trackers/Open Actions.base]]
 
 ## Working notes
-- 2026-11-25 (Derek sync): Derek calls her the Rock administrator; she can build a data view of 6 PM survey respondents → [[Trackers/Actions/Connor - Ask Kay Carter-Corker for a Rock list of 6 PM survey respondents]] · [[Transcripts/2026-11-25 17.17 Connor–Derek Bi-weekly Sync — Host Vetting, Survey Data & Advent Invites]]
+- 2026-11-25 (Derek sync): Derek calls her the Rock administrator; she can build a data view of 6 PM survey respondents → [[Archive/Actions/Connor - Ask Kay Carter-Corker for a Rock list of 6 PM survey respondents]] · [[Transcripts/2026-11-25 17.17 Connor–Derek Bi-weekly Sync — Host Vetting, Survey Data & Advent Invites]]
 - 2026-09-22–23 email: Boot Camp/service attendance format; 9/23 4 PM Zoom → [[Archive/Actions/Kay Carter-Corker - Ask Melissa for a 5-button usher attendance landing page]] · [[Trackers/Actions/Kay Carter-Corker - Work out a Boot Camp weekly-total attendance store with Melissa]]
 - 2026-08-28: merge requests don't need supporting detail — she reviews and merges Rock duplicates routinely ("I regularly review all duplicate profiles in Rock and merge them")
 
