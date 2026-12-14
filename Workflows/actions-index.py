@@ -424,7 +424,7 @@ def brief(notes, today):
         # Time-aware, same reason as the sweep view: a chase_by naming a time
         # today is still LIVE until that time. Show it as a live fuse, not a
         # passed one -- the distinction is the whole point of a short fuse.
-        if cb_dt and cb_dt > datetime.datetime.now():
+        if cb_dt and cb_dt > datetime.datetime.now() and cb_dt.date() <= today:
             why, bucket = "chase-by %s — live fuse" % cb_dt.strftime("%-I:%M %p"), due
         elif cb and (cb_dt is None or cb_dt <= datetime.datetime.now()) and cb <= today:
             why, bucket = "chase-by %s passed" % cb, due

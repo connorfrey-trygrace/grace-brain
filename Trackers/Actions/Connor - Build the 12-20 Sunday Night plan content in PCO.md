@@ -24,7 +24,7 @@ blocks: []
   - [ ] QOTN set (John picks; Connor + Vacca screen)
   - [x] Message + scripture item, word for word from John's outline ("Whose Story?": Matt 1:18–21, Isa 7, Gen 12:3 ESV, Gen 15:5 — outline says "Matthew 15:5")
   - [x] Closing Host item: discussion prompts + off-ramp
-  - [ ] 12.20.26 peer discussion slide
+  - [x] 12.20.26 peer discussion slide
 
 - **Priority rationale**: Vacca renders slides from PCO Thursday AM; Brian's holiday cutoff for slide changes is also Thu 12/17 2 PM.
 - **Needs-by rationale**: Wednesday PCO cadence.
@@ -45,3 +45,7 @@ blocks: []
 - Scripture uses John's outline text, NIV (Gen 12:3 ESV); "Matthew 15:5" corrected to Genesis 15:5
 - Still open: worship songs (Seth), QOTN + John's answer (empty), advent reader, 12.20.26 peer discussion slide. Booth handoff _HANDOFF 12.20.26.md created
 [Source: PCO Services 1804248, plan 93289804]
+
+### 2026-12-14 (Connor: "go do it")
+- Peer discussion slide built from John's outline (no guide, same as the last 3 Advent weeks): family story / living inside a story / stars or lights in Arlington-DMV → Sunday Visuals "12.20.26 - Peer Discussion Questions.png"; JSON Discussion-Slides/2026-12-20-Advent-Wk4.json. PCO unchanged: Host - Close already points at the file, Auditorium Discussion is an empty header as on 12/13 (snapshot: 2026-12-14-PCO-Snapshot-93289804-Discussion-Items.md). Booth handoff updated. Prompts pending Connor send-back
+[Source: Outlook, "Dec. 20-OUTLINE", 2026-12-10; PCO 1804248/93289804]

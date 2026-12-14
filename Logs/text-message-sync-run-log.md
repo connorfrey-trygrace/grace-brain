@@ -520,3 +520,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-14 12:10 ET | agent-hub-visit-local (noon): ROWID 200674–200679, 5 in-scope, 0 Grace findings (personal appt reminders + friend chat read past), 0 unresolved, elapsed 0m
 
 - 2026-12-14 16:16 ET | (quick) ROWID 200680–200690 | 11 msgs, 0 Grace-relevant | guard self-test OK | elapsed <1m
+
+- 2026-12-14 17:29 ET | 20 msgs ROWID 200691–200710; 1 closure candidate (Derek/Jonathan Mark check), 1 closure candidate + 1 new note (John Slye 1/3); Shannon Discord spam handled by Connor, not tracked

@@ -1,6 +1,6 @@
 ---
 name: "🧾 Connor: Confirm with Derek that Jonathan Mark's 12/13 bill.com invoice was processed"
-status: waiting-on
+status: active
 priority: P2
 owner: "Connor"
 added: 2026-12-14
@@ -19,9 +19,10 @@ blocks: []
 ---
 # 🧾 Connor: Confirm with Derek that Jonathan Mark's 12/13 bill.com invoice was processed
 
-- [ ] Derek confirms Jonathan Mark's invoice went through bill.com
+- [x] Derek confirms Jonathan Mark's invoice went through bill.com (12/14)
+- [ ] Text Jonathan Mark ((240) 595-5902): $200 check mailed 12/11 by bill.com, should arrive ~12/16
 
-- **Notes**: Follow-up to [[Trackers/Actions/Connor - Send the five 12-13 band invoices to Derek for bill.com]] (completed 12/7; all 5 forwarded to graceccbills@bill.com).
+- **Notes**: **Closure candidate (12/14):** Derek confirmed payment went through — bill.com mailed a $200 check 12/11, expected ~12/16. Verify: Jonathan receives it. Follow-up to [[Trackers/Actions/Connor - Send the five 12-13 band invoices to Derek for bill.com]] (completed 12/7; all 5 forwarded to graceccbills@bill.com).
 - **Blocked by**: Derek's reply
 
 ### 2026-12-14 (Mac 4am, text) — created
@@ -31,3 +32,13 @@ blocks: []
 ### 2026-12-14 (quick refresh, text)
 - 12/14 8:18 AM · Derek liked Connor's 12/13 ask (ack only, no processing confirmation) [200666 THEM]
 [Source: iMessage, chat 30, 2026-12-14]
+
+### 2026-12-14 (evening quick refresh, text)
+- 12/14 4:56 PM · Derek → Connor: Jonathan's payment went through; bill.com sent a $200 check 12/11, expected ~12/16 [200703 THEM]
+- 12/14 · Connor: "Got it" [200704 ME]
+[Source: iMessage, chat 30, 2026-12-14]
+
+### 2026-12-14 (Connor, chat)
+- Connor will follow up with Jonathan by text; number (240) 595-5902 from his invoice (William Brew email, 12/6)
+- ⚠️ Derek's text gives the mailing state as "MA"; the invoice says Adelphi **MD** 20783. Likely a typo in the text, but check with Derek if the check doesn't arrive
+- → status: closure-candidate → active (follow-up text open)

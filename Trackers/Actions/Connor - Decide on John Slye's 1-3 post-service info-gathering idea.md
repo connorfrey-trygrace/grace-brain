@@ -1,0 +1,36 @@
+---
+name: "💬 Connor: Decide on John Slye's 1/3 post-service info-gathering idea"
+status: active
+priority: P2
+owner: "Connor"
+added: 2026-12-14
+deadline:
+needs_by: 2026-12-17
+waiting_on:
+last_mentioned: "2026-12-14"
+source: "Text from John Slye, 2026-12-14"
+projects:
+  - "Sunday Night Launch"
+people:
+  - "[[People/Connor Frey]]"
+  - "[[People/John Slye]]"
+blocked_by: []
+blocks: []
+---
+# 💬 Connor: Decide on John Slye's 1/3 post-service info-gathering idea
+
+- [x] Decide: yes. Pizza + fun drinks, plus a one-question "pick your top 3" Revelation survey (Connor, 12/14)
+- [x] Survey drafted: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Survey.pdf]] (HTML source beside it)
+- [ ] Tell John it's a yes (pizza, drinks, survey)
+- [ ] Hand food/drinks + printing to Callie (likely owner, unconfirmed)
+- [ ] Fold the pizza + survey announcement into the 1/3 service order (12/17 2 PM submission)
+
+- **Notes**: John's proposal (12/14): grab-and-go food/drink in the back, collect what people most want covered in Revelation, fun/casual/fast, maybe trivia [200697]. Any 1/3 service-order or slide addition must ride in [[Trackers/Actions/Connor - Submit Sunday Night service-order and slide changes for 12-20, 12-24, 1-3 by 12-17 2 PM]] — hence needs_by 12/17. Follows [[Trackers/Actions/Connor - Answer John Slye on post-service plans for Sun 1-3]].
+
+### 2026-12-14 (evening quick refresh, text) — created
+- 12/14 · John → Connor: proposed quick info-gathering after the 1/3 service [200697 THEM]
+[Source: iMessage, chat 2, 2026-12-14]
+
+### 2026-12-14 (Connor, chat) — decided
+- Yes: pizza and fun drinks; one-page "pick your top 3" Revelation-topics survey built from John's 11/30 road map (1/3 opens with Daniel 1; open weeks 1/24, 2/21, 3/21)
+- Likely delegating to Callie Taylor (not yet asked)
