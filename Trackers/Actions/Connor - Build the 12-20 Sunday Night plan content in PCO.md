@@ -19,11 +19,11 @@ blocks: []
 ---
 # 📋 Connor: Build the 12-20 Sunday Night plan content in PCO
 
-- [ ] Order of service built from the 12/13 plan
-  - [ ] Host items + Confidence Monitor Notes (Welcome, Transition/Announcements, QOTN hand-off, Close)
+- [x] Order of service built from the 12/13 plan (15 items, 12/14)
+  - [x] Host items + Confidence Monitor Notes (Welcome, Transition/Announcements, QOTN hand-off, Close)
   - [ ] QOTN set (John picks; Connor + Vacca screen)
-  - [ ] Message + scripture item, word for word from John's outline ("Whose Story?": Matt 1:18–21, Isa 7, Gen 12:3 ESV, Gen 15:5 — outline says "Matthew 15:5")
-  - [ ] Closing Host item: discussion prompts + off-ramp
+  - [x] Message + scripture item, word for word from John's outline ("Whose Story?": Matt 1:18–21, Isa 7, Gen 12:3 ESV, Gen 15:5 — outline says "Matthew 15:5")
+  - [x] Closing Host item: discussion prompts + off-ramp
   - [ ] 12.20.26 peer discussion slide
 
 - **Priority rationale**: Vacca renders slides from PCO Thursday AM; Brian's holiday cutoff for slide changes is also Thu 12/17 2 PM.
@@ -38,3 +38,10 @@ blocks: []
 ### 2026-12-14 (weekly SNL service-prep check)
 - 12/20 plan (PCO 93289804) still has 0 items: no Host CM notes, QOTN, worship songs (Seth), scripture/message, or closing prompts + off-ramp. All five checks open; due Wed 12/16
 [Source: PCO 1804248/93289804]
+
+### 2026-12-14 (Connor: "do it") — plan built
+- 15 items added to the empty plan 93289804 (snapshot: 0 items): Opener, Host - Welcome, Advent Reading, Worship, Host Transition, Host - Announcements, Message, Scripture, Message: John, Question of the Night, Host - Submit + Intro John, Host - QOTN, QOTN Answer: John, Auditorium Discussion, Host - Close
+- Host CM blocks all pass cm-fit. Announcements: cocoa, Christmas Eve 3:30/4:30/5:30, no Sun night 12/27, Revelation 1/3, Bible Labs 1/10 7 PM
+- Scripture uses John's outline text, NIV (Gen 12:3 ESV); "Matthew 15:5" corrected to Genesis 15:5
+- Still open: worship songs (Seth), QOTN + John's answer (empty), advent reader, 12.20.26 peer discussion slide. Booth handoff _HANDOFF 12.20.26.md created
+[Source: PCO Services 1804248, plan 93289804]
