@@ -1,6 +1,7 @@
 ---
 name: "🎚️ Connor: Align JP and the Brew band on 12/13 Sunday Night audio"
-status: closure-candidate
+status: completed
+resolved: 2026-12-14
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-10
@@ -23,7 +24,7 @@ blocks: []
 
 - **Priority rationale**: guest band on stage Sunday; nothing found showing JP knows the format or call time.
 - **Needs-by rationale**: Saturday, so nothing surfaces Sunday afternoon.
-- **Status**: JP has checked the teams in PCO (Connor, 12/10). Seth is out 12/13. In PCO, JP is confirmed on Audio; there is no Audio 2. Band: William Brew (drums), Jason Seiler (electric guitar), Jonathan Mark (bass), Shirell Brew (vocals) confirmed; Fred Mason (keys) unconfirmed. 5:42 PM 12/10 Connor asked JP to make the 3:30 arrival work — awaiting his answer. Inputs and loops/tracks not covered.
+- **Status**: **Completed 2026-12-14** — 12/13 service ran with the Brew band; Connor confirmed closed.
 - **Related**: [[Trackers/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]] · [[Trackers/Actions/Connor - Build the 12-13 Sunday Night plan content in PCO]]
 
 ### 2026-12-10 (quick refresh, text)
@@ -45,3 +46,6 @@ blocks: []
 
 ### 2026-12-14 (quick refresh, sweep) — closure candidate
 - 12/13 service has passed; no outcome recorded in texts/email. Confirm done or dismiss.
+
+### 2026-12-14 (Connor, chat)
+- Closure confirmed → completed

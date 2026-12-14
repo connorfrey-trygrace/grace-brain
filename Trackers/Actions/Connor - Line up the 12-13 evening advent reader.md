@@ -1,6 +1,7 @@
 ---
 name: "🕯️ Connor: Line up the 12/13 evening advent reader"
-status: closure-candidate
+status: completed
+resolved: 2026-12-14
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-09
@@ -22,6 +23,7 @@ blocks: []
 - [ ] Invite someone to read + light the candle Sun 12/13 evening (Brian's lean: someone new to the team)
 - [ ] Send them Brian's script ("Advent script 12/13", Outlook 12/9)
 
+- **Status**: **Completed 2026-12-14** — 12/13 advent reading done; Connor confirmed closed.
 - **Notes**: Shannon filled the form via Kaymin's link (Brian doesn't see her signup). Brian: she may be fine but is already very visible Sunday evenings — prefers inviting someone new. Cam Waggner read 11/29. Connor: line up the alternate before Sunday so Shannon doesn't see a scramble. Connor can fill the slot himself.
 - **Related**: [[Trackers/Actions/Connor - Build the 12-13 Sunday Night plan content in PCO]] · [[Trackers/Actions/Connor - Line up a Sunday Night slides operator for 12-13 (Vacca out)]]
 
@@ -48,3 +50,6 @@ blocks: []
 
 ### 2026-12-14 (quick refresh, sweep) — closure candidate
 - 12/13 service has passed; no outcome recorded in texts/email. Confirm done or dismiss.
+
+### 2026-12-14 (Connor, chat)
+- Closure confirmed → completed

@@ -1,6 +1,7 @@
 ---
 name: "📸 Connor: Coordinate with David (photographer) for 12/13 Sunday Night"
-status: closure-candidate
+status: completed
+resolved: 2026-12-14
 priority: P1
 owner: "Connor"
 added: 2026-12-13
@@ -21,6 +22,7 @@ blocks: []
 
 - [ ] Text David in Jennifer's intro thread: arrival time and what to shoot tonight
 
+- **Status**: **Completed 2026-12-14** — David shot 12/13 (Connor let him in 7:14 PM); nothing further owed; Connor confirmed closed.
 - **Priority rationale**: tonight's service.
 - **Notes**: Jennifer introduced the photographer by text (spelled "davd"); his number/last name not yet known — he hasn't texted. Not the same as Ben Palmer ([[Trackers/Actions/Connor - Answer Ben Palmer on a photo date after Heather's media-use review]]); whether Heather's media-use guidance applies tonight is unconfirmed.
 - **Blocked by**: none
@@ -34,3 +36,6 @@ blocks: []
 - 7:14 PM · Connor: "got him" [200640 ME]; Jennifer thanked David for the day [200648 THEM]; David replied [200655 THEM]
 - → status: closure-candidate. Verify: nothing else owed David (photo delivery/usage); then close
 [Source: iMessage, chat 2753, 2026-12-13]
+
+### 2026-12-14 (Connor, chat)
+- Closure confirmed → completed
