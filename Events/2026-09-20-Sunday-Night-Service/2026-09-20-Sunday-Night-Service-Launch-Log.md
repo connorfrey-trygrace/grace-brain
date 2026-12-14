@@ -798,3 +798,4 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 
 - 2026-12-13 — PCO 12/13 plan (92214548) QOTN synced to the board image Connor texted John 12/7: Host - QOTN CM notes → "What is our purpose? Does God just want us to spread the gospel and love people? Why create us in the first place?" (cm-fit 6/6 OK); QOTN Answer: John → that QOTN + the 7 on-board Qs verbatim (discernment Q demoted from QOTN to #1 on board). Written via PCO API from Chrome; verified via services_plan_items.
 - 2026-12-13 — Bible Labs slide: not shipping our backup ("12.13.26 - Bible Labs (backup) FINAL.png" stays vault-only); Heather's slide supersedes it (Connor).
+- 2026-12-13 — Final count 74 (Sean Liesegang by text [200658], after Connor asked [200657]); not yet entered in Rock per Connor [200659].

@@ -1,0 +1,30 @@
+---
+name: "🎚️ Connor: Get Masaya to walk through decoupling the back hall from fader 32"
+status: waiting-on
+priority: P2
+owner: "Connor"
+added: 2026-12-14
+deadline:
+needs_by: 2026-12-20
+waiting_on: "Masaya since 2026-12-13 — asked for a walkthrough by text"
+last_mentioned: "2026-12-13"
+source: "iMessage, Connor → Masaya, 2026-12-13"
+projects:
+  - "Sunday Night Launch"
+people:
+  - "[[People/Connor Frey]]"
+workstream: "Sunday Service (weekly)"
+blocked_by: []
+blocks: []
+---
+# 🎚️ Connor: Get Masaya to walk through decoupling the back hall from fader 32
+
+- [ ] Masaya walks Connor through decoupling the back hall from fader 32
+
+- **Needs-by rationale**: next Sunday Night, 12/20.
+- **Notes**: Someone recreated Masaya's fader-32 assignment and tied the back hall to it by accident. Masaya = AVL shadow/support ([[Contacts/Vendors]]). Related: [[Trackers/Actions/Brian Parker - Set lower Sunday Night lights this week]] (Masaya's lighting preset lost 11/29).
+- **Blocked by**: Masaya's reply
+
+### 2026-12-14 (Mac 4am, text) — created
+- 12/13 3:53 PM · Connor asked Masaya for a walkthrough of the decouple [200619 ME]; no reply yet
+[Source: iMessage, chat 2755, 2026-12-13]

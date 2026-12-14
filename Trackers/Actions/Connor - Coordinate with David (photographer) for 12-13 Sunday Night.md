@@ -1,6 +1,6 @@
 ---
 name: "📸 Connor: Coordinate with David (photographer) for 12/13 Sunday Night"
-status: active
+status: closure-candidate
 priority: P1
 owner: "Connor"
 added: 2026-12-13
@@ -28,3 +28,9 @@ blocks: []
 ### 2026-12-13 (quick refresh, text) — created
 - 12:48 PM · Jennifer: connecting Connor with "davd," the photographer for tonight [200605 THEM]; Connor loved it [200606 ME]
 [Source: iMessage, Jennifer Claffey, 2026-12-13]
+
+### 2026-12-14 (Mac 4am, text) — closure candidate
+- 5:02 PM · David at the door, no answer [200630 THEM]; Jennifer texted others + door code [200631–200633 THEM]
+- 7:14 PM · Connor: "got him" [200640 ME]; Jennifer thanked David for the day [200648 THEM]; David replied [200655 THEM]
+- → status: closure-candidate. Verify: nothing else owed David (photo delivery/usage); then close
+[Source: iMessage, chat 2753, 2026-12-13]
