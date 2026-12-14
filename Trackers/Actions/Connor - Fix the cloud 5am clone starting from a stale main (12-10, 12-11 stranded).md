@@ -35,3 +35,6 @@ blocks: []
 
 ### 2026-12-13 (cloud 5am)
 - Run began on detached HEAD at origin/main tip while local main sat at 5306869; fetch + checkout main + ff-merge was enough. No stranded commits
+
+### 2026-12-14 (cloud 5am)
+- Clone again detached HEAD with stale local main/origin refs; HEAD was current. `git fetch` + `checkout -B main origin/main` fixed it; no conflict
