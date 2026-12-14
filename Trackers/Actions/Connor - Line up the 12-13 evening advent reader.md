@@ -1,6 +1,6 @@
 ---
 name: "🕯️ Connor: Line up the 12/13 evening advent reader"
-status: active
+status: closure-candidate
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-09
@@ -45,3 +45,6 @@ blocks: []
 ### 2026-12-13 (agent hub noon, text)
 - 10:58 AM · Keegan: won't be at the evening service (flight early 12/14) [200583 THEM] — Hannah option out
 [Source: iMessage, Keegan Lange (985-789-9137), 2026-12-13]
+
+### 2026-12-14 (quick refresh, sweep) — closure candidate
+- 12/13 service has passed; no outcome recorded in texts/email. Confirm done or dismiss.

@@ -1,9 +1,9 @@
 ---
 title: "Bible Lab pitch — 12/13 morning stage (draft)"
 date: 2026-12-08
-status: draft v3 — awaiting Connor
+status: slot passed 2026-12-13 (draft v3)
 event: "[[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]]"
-tags: [sunday-night-service, bible-labs, script, draft]
+tags: [sunday-night-service, bible-labs, script, past]
 ---
 
 **Slot:** inside John's 12/13 morning message (9 AM, Ugly Sweater Sunday). John's setup is from the 12/7 call. Connor's part runs about 20 seconds.

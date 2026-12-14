@@ -1,7 +1,7 @@
 ---
 name: "🎚️ Connor: Get Masaya to walk through decoupling the back hall from fader 32"
 status: waiting-on
-priority: P2
+priority: P1
 owner: "Connor"
 added: 2026-12-14
 deadline:
@@ -28,3 +28,6 @@ blocks: []
 ### 2026-12-14 (Mac 4am, text) — created
 - 12/13 3:53 PM · Connor asked Masaya for a walkthrough of the decouple [200619 ME]; no reply yet
 [Source: iMessage, chat 2755, 2026-12-13]
+
+### 2026-12-14 (quick refresh, sweep)
+- Step 3.5: P2 → P1 (6 days to 12/20 needs_by)

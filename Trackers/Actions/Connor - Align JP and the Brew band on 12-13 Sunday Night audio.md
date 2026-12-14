@@ -1,6 +1,6 @@
 ---
 name: "🎚️ Connor: Align JP and the Brew band on 12/13 Sunday Night audio"
-status: active
+status: closure-candidate
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-10
@@ -42,3 +42,6 @@ blocks: []
 - 5:58 PM 12/10 · JP: "maybe" on 3:30 — setting up ProPresenter for Krista's Christmas party between 3rd and 4th service first [200387 THEM]
 - 6:06 PM · Connor offered to help with the slides (Sky helping Krista) [200389–200390 ME]; JP: slides built in Canva, needs to make audio clips for a game [200392 THEM]; Connor can't do that [200393 ME]. 3:30 arrival still unconfirmed.
 [Source: iMessage, Jean Paul Tauler, 2026-12-10]
+
+### 2026-12-14 (quick refresh, sweep) — closure candidate
+- 12/13 service has passed; no outcome recorded in texts/email. Confirm done or dismiss.

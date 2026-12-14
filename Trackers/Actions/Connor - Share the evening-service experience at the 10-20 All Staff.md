@@ -1,12 +1,12 @@
 ---
 name: "🎤 Connor: Share the evening-service experience at the December All Staff (12-15)"
-status: on-hold
-priority: P2
+status: active
+priority: P1
 owner: "Connor"
 added: 2026-10-13
 deadline: 2026-12-15
 needs_by: none
-last_mentioned: "2026-11-17"
+last_mentioned: "2026-12-14"
 source: "Text, John Slye ↔ Connor, 2026-10-11, rowids 195726–195727; Email, John Slye → Connor, \"Fw: Feedback Evening Service\", 2026-10-10"
 projects:
   - "Sunday Night Launch"
@@ -15,7 +15,6 @@ people:
   - "[[People/John Slye]]"
 blocked_by: []
 blocks: []
-on_hold_since: "2026-11-17 — date-locked: re-activate on 2026-12-15 (December All Staff)"
 ---
 # 🎤 Connor: Share the evening-service experience at the 10-20 All Staff
 
@@ -58,3 +57,6 @@ on_hold_since: "2026-11-17 — date-locked: re-activate on 2026-12-15 (December 
 
 ### 2026-11-17 (Connor, chat) — moved to December
 - Not given at the 11/17 All Staff → deadline 2026-11-17 → 2026-12-15 (Outlook: Monthly All Staff Mtg, 12/15 12–2 PM); P1 → P2; on-hold until 12/15
+
+### 2026-12-14 (quick refresh, Agent Mail MSG-143)
+- Re-activated a day early for prep (All Staff is Tue 12/15 12–2 PM); on-hold → active, P2 → P1
