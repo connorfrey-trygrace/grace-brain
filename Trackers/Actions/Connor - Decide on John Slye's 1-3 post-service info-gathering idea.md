@@ -38,3 +38,7 @@ blocks: []
 
 ### 2026-12-14 (Connor, chat)
 - Picked the Rev 21:16 cube question as the 1/3 closest-wins trivia
+
+### 2026-12-15 (Mac 4am, text)
+- 12/14 6:01–6:03 PM · Connor → John: sent an attachment (likely the survey; not opened), then proposed the survey as the "ticket" for pizza and maybe asking Callie for a fun drink in a beverage dispenser [200718, 200720 ME]. "Tell John it's a yes" looks done; no reply from John yet. No text to Callie seen
+[Source: iMessage, chat 2, 2026-12-14]

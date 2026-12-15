@@ -1,6 +1,6 @@
 ---
 name: "🧾 Connor: Confirm with Derek that Jonathan Mark's 12/13 bill.com invoice was processed"
-status: active
+status: closure-candidate
 priority: P2
 owner: "Connor"
 added: 2026-12-14
@@ -42,3 +42,9 @@ blocks: []
 - Connor will follow up with Jonathan by text; number (240) 595-5902 from his invoice (William Brew email, 12/6)
 - ⚠️ Derek's text gives the mailing state as "MA"; the invoice says Adelphi **MD** 20783. Likely a typo in the text, but check with Derek if the check doesn't arrive
 - → status: closure-candidate → active (follow-up text open)
+
+### 2026-12-15 (Mac 4am, text)
+- 12/14 5:52 PM · Connor → Jonathan: $200 bill.com check mailed 12/11, due ~12/16; asked him to say if it doesn't arrive [200712 ME]
+- 12/14 5:54 PM · Jonathan: will watch for it and tell Connor when it arrives [200713 THEM]
+- → status: active → closure-candidate. Verify: follow-up text sent (done); check actually arrives ~12/16
+[Source: iMessage, chat 2760, 2026-12-14]
