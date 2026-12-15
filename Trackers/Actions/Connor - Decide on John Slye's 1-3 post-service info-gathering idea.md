@@ -1,13 +1,13 @@
 ---
 name: "💬 Connor: Decide on John Slye's 1/3 post-service info-gathering idea"
 status: active
-priority: P2
+priority: P1
 owner: "Connor"
 added: 2026-12-14
 deadline:
 needs_by: 2026-12-17
 waiting_on:
-last_mentioned: "2026-12-14"
+last_mentioned: "2026-12-15"
 source: "Text from John Slye, 2026-12-14"
 projects:
   - "Sunday Night Launch"
@@ -42,3 +42,6 @@ blocks: []
 ### 2026-12-15 (Mac 4am, text)
 - 12/14 6:01–6:03 PM · Connor → John: sent an attachment (likely the survey; not opened), then proposed the survey as the "ticket" for pizza and maybe asking Callie for a fun drink in a beverage dispenser [200718, 200720 ME]. "Tell John it's a yes" looks done; no reply from John yet. No text to Callie seen
 [Source: iMessage, chat 2, 2026-12-14]
+
+### 2026-12-15 (cloud 5am, Step 3.5)
+- → priority: P2 → P1 (needs_by within 7 days)

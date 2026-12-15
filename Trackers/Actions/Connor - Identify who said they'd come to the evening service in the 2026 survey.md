@@ -1,12 +1,12 @@
 ---
 name: "📊 Connor: Identify who said they'd come to the evening service in the 2026 survey"
 status: active
-priority: P3
+priority: P1
 owner: "Connor"
 added: 2026-12-08
 deadline: none
 needs_by: 2026-12-21
-last_mentioned: "2026-12-14"
+last_mentioned: "2026-12-15"
 source: "[[Transcripts/2026-11-25 17.17 Connor–Derek Bi-weekly Sync — Host Vetting, Survey Data & Advent Invites]]"
 projects:
   - "Sunday Night Launch"
@@ -34,3 +34,6 @@ blocks: []
 
 ### 2026-12-14 (Connor, chat)
 - needs_by → 2026-12-21 (Derek sync)
+
+### 2026-12-15 (cloud 5am, Step 3.5)
+- → priority: P3 → P1 (needs_by within 7 days)

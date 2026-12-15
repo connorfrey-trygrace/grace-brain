@@ -1,12 +1,12 @@
 ---
 name: "🏈 Connor: Tell Derek which Sunday Night people can help organize the 2/14 Super Bowl party"
 status: active
-priority: P2
+priority: P1
 owner: "Connor Frey"
 added: 2026-12-09
 deadline: none
 needs_by: 2026-12-21
-last_mentioned: "2026-12-14"
+last_mentioned: "2026-12-15"
 source: "Outlook, Derek Adye \"Revelation Meeting Notes from Yesterday\", 2026-12-09"
 projects:
   - "Sunday Night Launch"
@@ -41,3 +41,6 @@ blocks: []
 
 ### 2026-12-14 (Connor, chat)
 - needs_by → 2026-12-21 (Derek sync)
+
+### 2026-12-15 (cloud 5am, Step 3.5)
+- → priority: P2 → P1 (needs_by within 7 days)
