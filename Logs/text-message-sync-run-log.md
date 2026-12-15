@@ -524,3 +524,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-14 17:29 ET | 20 msgs ROWID 200691–200710; 1 closure candidate (Derek/Jonathan Mark check), 1 closure candidate + 1 new note (John Slye 1/3); Shannon Discord spam handled by Connor, not tracked
 
 - 2026-12-15 04:22 ET | agent-hub-visit-local (4 AM) | ROWID 200711–200734: 23 in scope | 4 Grace findings (Jonathan Mark check follow-up → closure-candidate; John Slye 1/3 survey/pizza → appended; Seth 12/13 debrief → Launch-Log; Brandon/Simba availability ask already logged); 1 closure candidate; 0 unresolved | OK | elapsed 1m
+
+- 2026-12-15 12:23 ET | agent-hub-visit-local (noon) | ROWID 200735–200767: 12 in scope | 2 Grace findings (Derek asks for 6 PM survey participant list → Identify-survey note; evening-cleanup volunteers idea → Launch-Log); 0 closure candidates; 0 unresolved | OK | elapsed 8m

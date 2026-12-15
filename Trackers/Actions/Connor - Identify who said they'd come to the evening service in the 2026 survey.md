@@ -22,6 +22,7 @@ blocks: []
 
 - [ ] Get the names: either Kay's Rock data view or Derek's raw 2026 survey file
 - [ ] Pull everyone who took the survey at a 6 PM service (10/11 or 10/18) or said they'd come to the evening service
+- [ ] Send Derek the full list of 6 PM service survey participants (he asked 12/15)
 - [ ] Use the list: personal follow-ups with one-time attendees, plus a ~20-name core list for invites (Derek)
 
 - **Needs-by rationale**: ask Derek for the raw survey file at the Mon 12/21 sync; the list feeds 1/3 Revelation invites.
@@ -37,3 +38,6 @@ blocks: []
 
 ### 2026-12-15 (cloud 5am, Step 3.5)
 - → priority: P3 → P1 (needs_by within 7 days)
+
+### 2026-12-15 (text)
+- 10:12 AM · Derek asks Connor for the list of all 6 PM service survey participants; full-time staff will add notes next to people they know [200763 THEM]

@@ -801,3 +801,4 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-12-13 — Final count 74 (Sean Liesegang by text [200658], after Connor asked [200657]); not yet entered in Rock per Connor [200659].
 - 2026-12-14 — 12/20 plan (93289804) built: 15 items from the 12/13 layout, host CM blocks pass cm-fit; QOTN, worship and the peer slide are still open; _HANDOFF 12.20.26 created
 - 2026-12-14 5:57 PM (text) · 12/13 debrief: Connor told Seth that serving cocoa during the QOTN was a big win and he wants to repeat the format; offered to connect Seth with the 12/13 musicians if a night needs a fuller band [200717 ME]
+- 2026-12-15 9:03 AM (text) · Connor raised evening cleanup on refreshment nights with Derek: ask for volunteers, similar to Dayo and Tosin's role after the 11:30, possibly last ones out of the space [200760 ME]. No answer on this yet.
