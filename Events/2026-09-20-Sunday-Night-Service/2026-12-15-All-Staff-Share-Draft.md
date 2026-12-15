@@ -1,5 +1,5 @@
 ---
-title: "Sunday Night: evening-service share for the 12/15 All Staff (prep)"
+title: "Sunday Night: All Staff share, 12/15 (prep)"
 date: 2026-12-14
 tags: [sunday-night-service, all-staff, draft]
 related: "[[Trackers/Actions/Connor - Share the evening-service experience at the 10-20 All Staff]]"
@@ -7,51 +7,77 @@ related: "[[Trackers/Actions/Connor - Share the evening-service experience at th
 
 # Sunday Night: All Staff share, Tue 12/15
 
-**About 3 minutes.** Read the 30-second version first, then use the four quadrants as backup for Q&A.
+All Staff runs 12-2 in the Auditorium, and this one is optional with food. Plan on about 3 minutes. The read-through is first, then all the backup, so you can make your own call.
 
-## The 30-second version
-> We launched 9/20 with 149. We've settled into a core of about 75–90 people. Here's what surprised us: total Sunday attendance is flat compared to last year. Mornings are down about 100 and the evening is about 100. So the evening isn't a side room. It's where a slice of our church now worships. What they keep asking for is to understand the Bible, so in January we're giving them Revelation, starting 1/3, and Bible Labs, starting 1/10. Here's how you can help.
+## The quick read
+- **Where we started and where we are:** 149 at launch, a peak of 163 on 10/4, then it settled. It has been 65-93 every week since November, and 74 this past Sunday.
+- **The whole Sunday:** mornings plus the evening, since launch, average about the same as last year's mornings alone (1,156 vs 1,154). Week to week it swings by +/-150, so single Sundays don't say much.
+- **Before launch:** mornings were running ahead of last year from January through August (1,178 vs 1,113 a week). Since launch, mornings are below last year's same weeks (1,054 vs 1,154).
+- **What people say:** small, simple and intimate, and they want room for their questions. The big ask from the 2026 survey was "help me understand the Bible."
+- **What we don't know much about:** who's coming. The connect card has 1 response in 13 weeks.
+- **What's next:** Revelation starts 1/3 (Daniel 1 first), with pizza after. Bible Labs are 1/10, 1/31 and 3/7 at 7 PM. 1/3 and 1/10 still need hosts.
+
+## Talking points (in your words)
+1. Quick numbers: launched with 149, and it has settled into a steady 75-90.
+2. What we're hearing: people like how simple and small it feels, and they come with real questions.
+3. What we're doing about it: Revelation on 1/3, Bible Labs starting 1/10, Curiosity Dinners.
+4. The ask: invite one person to 1/3 or 1/10, or come serve a Sunday night. 1/3 and 1/10 have no hosts yet.
 
 ---
 
-## 1. Quantitative (numbers, Rock)
-| Measure | Value |
+## Backup
+
+### Every Sunday since launch (Rock, adult attendance)
+"Whole Sunday" is the morning services plus 6 PM. "Last year" is the same Sunday a year ago, mornings only, since there was no 6 PM then.
+
+| Sunday | 6 PM | Mornings | Whole Sunday | Last year | Diff |
+|---|---|---|---|---|---|
+| 9/20 | 149 | 1,072 | 1,221 | 1,112 | +109 |
+| 9/27 | 120 | 998 | 1,118 | 1,213 | -95 |
+| 10/4 | 163 | 1,073 | 1,236 | 1,154 | +82 |
+| 10/11 | 138 | 844 | 982 | 1,054 | -72 |
+| 10/18 | 109 | 1,059 | 1,168 | 1,094 | +74 |
+| 10/25 | 91 | 916 | 1,007 | 1,084 | -77 |
+| 11/1 | 81 | 1,094 | 1,175 | 1,277 | -102 |
+| 11/8 | 70 | 1,131 | 1,201 | 1,175 | +26 |
+| 11/15 | 93 | 1,133 | 1,226 | 1,217 | +9 |
+| 11/22 | 65 | 1,130 | 1,195 | 1,203 | -8 |
+| 11/29 | 75 | 1,074 | 1,149 | 1,056 | +93 |
+| 12/6 | 90 | 1,101 | 1,191 | 1,342 | -151 |
+| 12/13 | 74 | 1,082 | 1,156 | 1,025 | +131 |
+
+### Averages
+| | Average |
 |---|---|
-| Launch (9/20) | **149** |
-| Peak (10/4) | **163** |
-| Sep–Oct average (6 Sundays) | **128** |
-| Nov–Dec average (7 Sundays) | **78** (range 65–93) |
-| Last Sunday (12/13) | **74**, 6% of the day |
-| Since launch: AM average / 6 PM average | **1,054 / 101** |
-| Same 13 Sundays last year, AM only | **1,154** |
-| Since launch: all services combined | **1,156**, matching last year's AM total |
-| Question board | ~42 questions submitted to date |
-| Curiosity dinner 12/13 | 12 sign-ups |
+| 6 PM, Sep-Oct (6 weeks) | 128 |
+| 6 PM, Nov-Dec (7 weeks) | 78 |
+| 6 PM, last 4 weeks | 76 |
+| 6 PM share of the whole Sunday, 12/13 | 6% |
+| Mornings since launch | 1,054 |
+| Same weeks last year (mornings) | 1,154 |
+| Whole Sunday since launch | 1,156 |
+| Mornings, Jan-Aug 2026 | 1,178 |
+| Mornings, Jan-Aug 2025 | 1,113 |
+| Mornings, summer 2026 (Jun to mid-Sep) | 1,082 |
+| Mornings, summer 2025 (same stretch) | 1,104 |
 
-## 2. Qualitative (what people said)
-- **Toni (10/26):** the simplicity and intimacy. She may make the evening her main service.
-- **Julie Coy (10/9):** early services felt disjointed. She wanted questions inside the service and a shorter run, about an hour. She liked the line dancing. We acted on this, and the question board is now weekly.
-- **Your read, 10/11:** about half the room was young adults, and people stayed until almost 8.
-- **11/29 connect card:** a first-timer found us through Yelp and by walking through Ballston Quarter. Their question: *"What does seeking God look like day to day?"*
-- **John's survey framing (12/12):** the top request is "help me understand the Bible better."
+### What people have said
+- **Toni (via John, 10/26):** loved how simple and intimate it is, and might make the evening her main service.
+- **Julie Coy (10/9):** the early services felt disjointed. She wanted questions inside the service, a shorter service (about an hour), and liked the line dancing. The question of the night moved inside the service after that.
+- **Your own read (10/11):** about half the room was young adults, and people hung around until almost 8.
+- **The one connect card (11/29):** a first-timer who found Grace through Yelp and by walking through Ballston Quarter. Their question: "What does seeking God look like day to day?"
+- **John (11/30 Revelation plan):** the #1 request in the 2026 Grace survey was "help us understand the Bible better."
 
-## 3. Objective (facts to say plainly)
-- The launch surge faded. The 4-week average went from 149 to 76. That's normal for a new service, and the floor has held at 65–93 for 7 weeks.
-- Total Sunday attendance hasn't grown. Since launch, the morning has run about 100 below last year, and the evening has filled about that gap.
-- We have almost no survey data. **Rock report 219 (the connect card) holds one submission, from 11/29.** The card is on screen and on chair backs, but people aren't filling it out.
-- What's next on the calendar: Revelation starts **Sun 1/3**. Bible Labs are **Sun 1/10, 1/31 and 3/7 at 7 PM**, with 20 minutes of teaching and then Q&A. **1/3 and 1/10 have no hosts yet.**
+### Other numbers
+- **Question board, 12/13:** the top question got 15 votes and the second got 9.
+- **Curiosity Dinners:** 11 sign-ups for the first one (10/11), 12 for 12/13.
+- **Connect card (Rock report 219):** 1 response total. It's on screen and on the chair backs every week. Paper cards could exist outside Rock; Kay would know.
 
-## 4. Subjective (your read; say "I think")
-- **Shift or growth? It's a hypothesis, not proven.** The flat combined total suggests the evening mostly moved existing people rather than reaching new ones. But this summer's mornings were already about 2% below last summer (1,082 vs. 1,104), so some of the morning dip may have nothing to do with the evening. Say it as a question: "We think some of this is people moving, and we want to learn how much."
-- **The core is the product now.** 75–90 people who come back every week, ask real questions and stay for dinner is a healthy congregation size.
-- **Our feedback loop is broken.** One connect card in 13 weeks means we've been reading the room, not measuring it. The 1/3 pizza and Revelation poll is a chance to restart it.
-- **Revelation is the bet.** It's the first series built directly from what this group asked for.
+### What's coming
+- **1/3:** Revelation series opens (Daniel 1, "What needs to stop?"), the key ring gift, then pizza, drinks, and a quick "pick your top 3 topics" survey after the service.
+- **Bible Labs:** Sundays 1/10, 1/31 and 3/7 at 7 PM. 20-25 minutes of teaching, then Q&A.
+- **Curiosity Dinners:** three during the series, a new group each time.
+- **Open dates:** 1/3 and 1/10 have no hosts yet.
 
-## 5. Ask of staff (pick one)
-- Invite one person to **1/3** (pizza after) or to the **1/10 Bible Lab**, or
-- Serve one Sunday night. **1/3 and 1/10 have nobody scheduled yet.**
-
----
-**Before you present:**
-- Decide whether to name the shift hypothesis in front of all staff. It can read as "the evening is taking from mornings." The safer version: "Total attendance is holding, and a slice of our people found a home on Sunday night."
-- The connect-card number (1) comes from report 219 as of 12/14. If Kay has another source (for example, cards collected on paper), it could be higher.
+### Before you go up
+- How much of the morning-vs-last-year piece to say out loud is your call. The numbers can be read more than one way.

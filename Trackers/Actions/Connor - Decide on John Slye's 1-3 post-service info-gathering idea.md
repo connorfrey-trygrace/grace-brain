@@ -21,6 +21,7 @@ blocks: []
 
 - [x] Decide: yes. Pizza + fun drinks, plus a one-question "pick your top 3" Revelation survey (Connor, 12/14)
 - [x] Survey drafted: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Survey.pdf]] (HTML source beside it)
+- [x] Trivia picked (closest wins): "The new city in Revelation 21 is a perfect cube. How many miles long is each side?" Answer: about 1,400 miles (Rev 21:16 NIV, 12,000 stadia; the footnote says ~1,400 mi). Tiebreak: read the NIV footnote
 - [ ] Tell John it's a yes (pizza, drinks, survey)
 - [ ] Hand food/drinks + printing to Callie (likely owner, unconfirmed)
 - [ ] Fold the pizza + survey announcement into the 1/3 service order (12/17 2 PM submission)
@@ -34,3 +35,6 @@ blocks: []
 ### 2026-12-14 (Connor, chat) — decided
 - Yes: pizza and fun drinks; one-page "pick your top 3" Revelation-topics survey built from John's 11/30 road map (1/3 opens with Daniel 1; open weeks 1/24, 2/21, 3/21)
 - Likely delegating to Callie Taylor (not yet asked)
+
+### 2026-12-14 (Connor, chat)
+- Picked the Rev 21:16 cube question as the 1/3 closest-wins trivia

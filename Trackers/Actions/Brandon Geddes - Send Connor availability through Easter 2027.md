@@ -36,3 +36,6 @@ blocks: []
 
 ### 2026-12-14 (Connor, chat)
 - chase_by → 2026-12-21 12:00 (text)
+
+### 2026-12-14 (Connor, chat)
+- Connor texted Brandon + Simba (group thread) asking for availability through Easter 3/28, 1/3 and 1/10 first. Chase sent early; chase_by 12/21 stays as the next nudge
