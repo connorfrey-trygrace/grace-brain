@@ -1,7 +1,7 @@
 ---
 name: "🥾 Connor: Confirm Boot Camp Season 4 room, AV, food and registration"
 status: active
-priority: P3
+priority: P2
 owner: "Connor"
 added: 2026-11-26
 deadline: none
@@ -41,3 +41,6 @@ blocks: []
 - Food headcount: Rock group roster (~70) is a poor indicator of attendance (Connor)
 - S4 starts 1/20, skips Ash Wednesday (confirmed)
 [Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]]
+
+### 2026-12-16 (quick refresh, sweep, Step 3.5)
+- → priority: P3 → P2 (21 days to needs_by 1/6)

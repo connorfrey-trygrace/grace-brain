@@ -1,7 +1,7 @@
 ---
 name: "✉️ John Slye: Send the 1/6 Boot Camp leader roundup invitation"
 status: waiting-on
-priority: P3
+priority: P2
 owner: "John Slye"
 waiting_on: "John Slye since 2026-12-07 — sending the invite himself"
 added: 2026-12-07
@@ -33,3 +33,6 @@ blocks: []
 
 ### 2026-12-14 (Connor, chat)
 - needs_by → 2027-01-06
+
+### 2026-12-16 (quick refresh, sweep, Step 3.5)
+- → priority: P3 → P2 (21 days to needs_by 1/6)

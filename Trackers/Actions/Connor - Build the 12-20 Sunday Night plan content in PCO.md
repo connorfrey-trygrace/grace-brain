@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-10
 deadline: 2026-12-16
 needs_by: 2026-12-16
-last_mentioned: "2026-12-14"
+last_mentioned: "2026-12-15"
 source: "Weekly Sunday Night PCO cadence; John's 12/20 outline (Outlook \"Dec. 20-OUTLINE\", 2026-12-10)"
 projects:
   - "Sunday Night Launch"
@@ -21,7 +21,9 @@ blocks: []
 
 - [x] Order of service built from the 12/13 plan (15 items, 12/14)
   - [x] Host items + Confidence Monitor Notes (Welcome, Transition/Announcements, QOTN hand-off, Close)
-  - [ ] QOTN set (John picks; Connor + Vacca screen)
+  - [x] QOTN set: "What happens when you die?" (12/15)
+  - [ ] QOTN into PCO: Host - QOTN + QOTN Answer: John (both empty)
+  - [ ] Advent reader named
   - [x] Message + scripture item, word for word from John's outline ("Whose Story?": Matt 1:18–21, Isa 7, Gen 12:3 ESV, Gen 15:5 — outline says "Matthew 15:5")
   - [x] Closing Host item: discussion prompts + off-ramp
   - [x] 12.20.26 peer discussion slide
@@ -49,3 +51,11 @@ blocks: []
 ### 2026-12-14 (Connor: "go do it")
 - Peer discussion slide built from John's outline (no guide, same as the last 3 Advent weeks): family story / living inside a story / stars or lights in Arlington-DMV → Sunday Visuals "12.20.26 - Peer Discussion Questions.png"; JSON Discussion-Slides/2026-12-20-Advent-Wk4.json. PCO unchanged: Host - Close already points at the file, Auditorium Discussion is an empty header as on 12/13 (snapshot: 2026-12-14-PCO-Snapshot-93289804-Discussion-Items.md). Booth handoff updated. Prompts pending Connor send-back
 [Source: Outlook, "Dec. 20-OUTLINE", 2026-12-10; PCO 1804248/93289804]
+
+### 2026-12-16 (quick refresh, text + PCO)
+- 12/15 7:58 PM · Connor → host chat: 12/20 QOTN "What happens when you die?" [200790 ME]
+- 12/15 10:08 PM · Connor offered an alternative (things Christians assume are biblical but are tradition/superstition) [200802 ME]
+- 12/15 10:10 PM · John: Connor's call, happy to answer the original; the Bible is light on details [200804 THEM]
+- 12/15 10:13 PM · Connor prefers the original [200805 ME] → QOTN settled
+- PCO plan 93289804 still empty on: Host - QOTN, QOTN Answer: John, Advent Reading (no reader), worship songs (Seth)
+[Source: iMessage, chat 2662, 2026-12-15; PCO 1804248/93289804]

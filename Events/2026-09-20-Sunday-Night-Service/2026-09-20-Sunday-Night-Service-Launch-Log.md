@@ -802,3 +802,6 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-12-14 — 12/20 plan (93289804) built: 15 items from the 12/13 layout, host CM blocks pass cm-fit; QOTN, worship and the peer slide are still open; _HANDOFF 12.20.26 created
 - 2026-12-14 5:57 PM (text) · 12/13 debrief: Connor told Seth that serving cocoa during the QOTN was a big win and he wants to repeat the format; offered to connect Seth with the 12/13 musicians if a night needs a fuller band [200717 ME]
 - 2026-12-15 9:03 AM (text) · Connor raised evening cleanup on refreshment nights with Derek: ask for volunteers, similar to Dayo and Tosin's role after the 11:30, possibly last ones out of the space [200760 ME]. No answer on this yet.
+- 2026-12-15 5:38 PM (email) · Derek: 2/14 is a normal Sunday Night at 5 PM (music, sermon, QOTN), Super Bowl party after
+- 2026-12-15 7:14 PM (email) · Derek answers the cleanup question: draw helpers from the 6 PM survey respondents, with full-time staff annotating who they know. Connor (8:03 PM): cleanup ideally a volunteer position. Kay can pull names + contact info 12/21
+- 2026-12-15 10:13 PM (text) · 12/20 QOTN settled: "What happens when you die?" [200790, 200805 ME; John fine with it, 200804 THEM]

@@ -4,9 +4,9 @@ status: active
 priority: P1
 owner: "Connor Frey"
 added: 2026-11-04
-deadline: 2026-12-15
+deadline: 2027-01-05
 needs_by: none
-last_mentioned: "2026-12-07"
+last_mentioned: "2026-12-08"
 source: "Outlook, \"QR Code Request Each Tuesday\", Derek Adye, 2026-11-04"
 projects:
   - "Sunday Night Launch"
@@ -125,3 +125,6 @@ blocks: []
 
 ### 2026-12-08 (Connor, chat → ClickUp)
 - 12/20 + 1/3 requests submitted (no Christmas Eve tile); deadline stays 12/15. Next request due Tue 1/5 for 1/10
+
+### 2026-12-16 (quick refresh, sweep)
+- deadline rolled 12/15 → 2027-01-05 (recurring): 12/20 + 1/3 already submitted 12/8, no service 12/27; next request is for 1/10

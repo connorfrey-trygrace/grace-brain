@@ -1,7 +1,7 @@
 ---
 name: "✝️ Connor: Think through Boot Camp leader pairs for Ash Wednesday ashes"
 status: active
-priority: P3
+priority: P2
 owner: "Connor Frey"
 added: 2026-12-07
 deadline: none
@@ -32,3 +32,6 @@ blocks: []
 
 ### 2026-12-14 (Connor, chat)
 - needs_by → 2027-01-06 (leader roundup)
+
+### 2026-12-16 (quick refresh, sweep, Step 3.5)
+- → priority: P3 → P2 (21 days to needs_by 1/6)

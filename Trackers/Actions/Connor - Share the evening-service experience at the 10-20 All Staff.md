@@ -1,12 +1,13 @@
 ---
 name: "🎤 Connor: Share the evening-service experience at the December All Staff (12-15)"
-status: active
+status: completed
 priority: P1
 owner: "Connor"
 added: 2026-10-13
 deadline: 2026-12-15
 needs_by: none
-last_mentioned: "2026-12-14"
+last_mentioned: "2026-12-16"
+resolved: 2026-12-16
 source: "Text, John Slye ↔ Connor, 2026-10-11, rowids 195726–195727; Email, John Slye → Connor, \"Fw: Feedback Evening Service\", 2026-10-10"
 projects:
   - "Sunday Night Launch"
@@ -18,9 +19,10 @@ blocks: []
 ---
 # 🎤 Connor: Share the evening-service experience at the 10-20 All Staff
 
-- [ ] Prep a short share on the evening service for the Tue 12/15 Monthly All Staff (moved from 10/20, then 11/17) (Kids Annex 2140, 12–2 PM; "Touchdowns" 12:45 / "Look Ahead" 1:15).
+- [x] Prep a short share on the evening service for the Tue 12/15 Monthly All Staff (moved from 10/20, then 11/17) (Kids Annex 2140, 12–2 PM; "Touchdowns" 12:45 / "Look Ahead" 1:15).
 - [ ] Answer John's question: does Connor have survey results? → [[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Feedback-Survey]]
 
+- **Status**: Completed 2026-12-16 (Connor ticked Done in Notion, GRC-12).
 - **Source**: 10/10 email — John forwards Julie Coy's feedback and invites Connor to present findings at an All Staff "at a time you pick"; 10/11 text — John: "Sharing at the October 20 All Staff regarding the evening service experience"; Connor: "I can do both."
 - **Inputs on hand**: 10/11 — 138 attendance, ~50% young folks, stayed until almost 8 (Connor's figures); Julie Coy 10/9 — disjointed, wants in-service questions, shorter (~1 hr), line dancing liked; Toni 10/26 text — simplicity/intimacy, may switch to evening as main service.
 - **Deadline rationale**: the meeting date — John named 10/20; moved to 11/17, then to the December All Staff (Tue 12/15, 12–2 PM, Kids Annex 2140, per Outlook).
@@ -60,3 +62,7 @@ blocks: []
 
 ### 2026-12-14 (quick refresh, Agent Mail MSG-143)
 - Re-activated a day early for prep (All Staff is Tue 12/15 12–2 PM); on-hold → active, P2 → P1
+
+### 2026-12-16 (Notion, Connor: Done) — completed
+- Connor ticked GRC-12 Done 1:46 AM, after the 12/15 All Staff. John's survey-results question has no separate answer on record
+[Source: Notion Grace Tasks GRC-12]
