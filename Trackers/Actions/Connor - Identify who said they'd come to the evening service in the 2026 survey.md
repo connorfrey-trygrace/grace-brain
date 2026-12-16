@@ -20,7 +20,7 @@ blocks: []
 ---
 # 📊 Connor: Identify who said they'd come to the evening service in the 2026 survey
 
-- [ ] Get the names: either Kay's Rock data view or Derek's raw 2026 survey file
+- [x] Get the names: either Kay's Rock data view or Derek's raw 2026 survey file
 - [ ] Pull everyone who took the survey at a 6 PM service (10/11 or 10/18) or said they'd come to the evening service
 - [ ] Send Derek the full list of 6 PM service survey participants (he asked 12/15)
 - [ ] Use the list: personal follow-ups with one-time attendees, plus a ~20-name core list for invites (Derek)
@@ -41,3 +41,7 @@ blocks: []
 
 ### 2026-12-15 (text)
 - 10:12 AM · Derek asks Connor for the list of all 6 PM service survey participants; full-time staff will add notes next to people they know [200763 THEM]
+
+### 2026-12-15 (Connor, chat)
+- 97 of 122 6 PM respondents named, from Derek's 11/30 file + Rock: [[Events/2026-09-20-Sunday-Night-Service/2026-12-15-Survey-6PM-Respondents]]. 25 have no Rock ID; Kay would have to check those. Not yet sent to Derek.
+- The file has no question about coming to the evening service, only which service the survey was taken at.
