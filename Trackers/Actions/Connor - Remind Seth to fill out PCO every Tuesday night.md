@@ -4,9 +4,9 @@ status: active
 priority: P1
 owner: "Connor"
 added: 2026-10-22
-deadline: 2026-12-15
+deadline: 2026-12-22
 needs_by: none
-last_mentioned: "2026-12-08"
+last_mentioned: "2026-12-15"
 source: "Connor, chat request 2026-10-22"
 projects:
   - "Sunday Night Launch"
