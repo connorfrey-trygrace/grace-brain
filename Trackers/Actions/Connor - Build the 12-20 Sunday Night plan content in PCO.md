@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-10
 deadline: 2026-12-16
 needs_by: 2026-12-16
-last_mentioned: "2026-12-15"
+last_mentioned: "2026-12-16"
 source: "Weekly Sunday Night PCO cadence; John's 12/20 outline (Outlook \"Dec. 20-OUTLINE\", 2026-12-10)"
 projects:
   - "Sunday Night Launch"
@@ -22,7 +22,7 @@ blocks: []
 - [x] Order of service built from the 12/13 plan (15 items, 12/14)
   - [x] Host items + Confidence Monitor Notes (Welcome, Transition/Announcements, QOTN hand-off, Close)
   - [x] QOTN set: "What happens when you die?" (12/15)
-  - [ ] QOTN into PCO: Host - QOTN + QOTN Answer: John (both empty)
+  - [x] QOTN into PCO: Host - QOTN + QOTN Answer: John (12/16)
   - [ ] Advent reader named
   - [x] Message + scripture item, word for word from John's outline ("Whose Story?": Matt 1:18–21, Isa 7, Gen 12:3 ESV, Gen 15:5 — outline says "Matthew 15:5")
   - [x] Closing Host item: discussion prompts + off-ramp
@@ -59,3 +59,8 @@ blocks: []
 - 12/15 10:13 PM · Connor prefers the original [200805 ME] → QOTN settled
 - PCO plan 93289804 still empty on: Host - QOTN, QOTN Answer: John, Advent Reading (no reader), worship songs (Seth)
 [Source: iMessage, chat 2662, 2026-12-15; PCO 1804248/93289804]
+
+### 2026-12-16 (Connor: "Add it to PCO")
+- QOTN written to Host - QOTN (CM block, cm-fit 3/6 lines) and QOTN Answer: John (question text). Snapshot: 2026-12-16-PCO-Snapshot-93289804-QOTN-Items.md
+- Still open: advent reader; worship songs (Seth)
+[Source: PCO 1804248/93289804]

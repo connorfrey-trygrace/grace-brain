@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-09
 deadline: 2026-12-20
 needs_by: none
-last_mentioned: "2026-12-14"
+last_mentioned: "2026-12-16"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
 projects:
   - "Sunday Night Launch"
@@ -45,3 +45,8 @@ blocks: []
 ### 2026-12-14 (quick refresh, email)
 - 11:50 AM · PCO: Sean Liesegang declined Usher (Evening Ushers) 12/20 — new job/family bday; 12/20 Ushers open 1 → 2
 [Source: Outlook Inbox, PCO decline notice, 2026-12-14]
+
+### 2026-12-16 (Connor, chat)
+- Simba is confirmed as 12/20 host (Connor); PCO still shows unconfirmed
+- 12/20 live: Simba host, Seth, JeanPaul, Kaymin (Front Doors), Cameron (Hall), Michael Thompson (Usher). Open 12: Captain 1, Slides 1, Aud Doors 4, Front 1, Hall 3, Ushers 2
+[Source: PCO 1804248/93289804]

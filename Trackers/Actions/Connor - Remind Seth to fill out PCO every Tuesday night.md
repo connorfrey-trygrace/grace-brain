@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-10-22
 deadline: 2026-12-22
 needs_by: none
-last_mentioned: "2026-12-15"
+last_mentioned: "2026-12-16"
 source: "Connor, chat request 2026-10-22"
 projects:
   - "Sunday Night Launch"
@@ -22,6 +22,7 @@ blocks: []
 
 - **Source**: Connor asked for a standing weekly reminder, 2026-10-22.
 - **Deadline rationale**: recurring. Each Tuesday, roll `deadline` forward to the next Tuesday. Never close it. Lyrics are due in PCO by Tuesday (7/22 four-way), and the plan has to be done by Wednesday for Vacca's Thursday-morning render.
+- **Calendar**: Outlook series "TEXT SETH: following week's set list into PCO", Tuesdays 4:00 PM, 12/22/26 to 6/15/27, alert at start. Ask one week ahead.
 - **Notes**: Seth tends to confirm outside PCO, so this reminder is about getting the set content in, not his accept status.
 
 ### 2026-10-22 (quick refresh, sweep, Step 3.5)
@@ -101,3 +102,7 @@ blocks: []
 
 ### 2026-12-07 (Connor, chat)
 - Seth isn't leading 12/13 (Brew band) → no 12/8 nudge needed; deadline rolled 12/08 → 12/15 (recurring)
+
+### 2026-12-16 (Connor, chat)
+- Connor: make the following-week reminder unmissable → weekly Outlook series created (no attendees)
+- 12:20 PM · Connor asked Seth for Sunday's set list [200819 ME]; JeanPaul asked for the songs at the same time [200817 THEM]. No reply yet

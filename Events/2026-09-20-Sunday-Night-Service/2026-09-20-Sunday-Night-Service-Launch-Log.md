@@ -805,3 +805,6 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-12-15 5:38 PM (email) · Derek: 2/14 is a normal Sunday Night at 5 PM (music, sermon, QOTN), Super Bowl party after
 - 2026-12-15 7:14 PM (email) · Derek answers the cleanup question: draw helpers from the 6 PM survey respondents, with full-time staff annotating who they know. Connor (8:03 PM): cleanup ideally a volunteer position. Kay can pull names + contact info 12/21
 - 2026-12-15 10:13 PM (text) · 12/20 QOTN settled: "What happens when you die?" [200790, 200805 ME; John fine with it, 200804 THEM]
+- 2026-12-16 12:25 PM (PCO) · 12/20 QOTN "What happens when you die?" written to Host - QOTN + QOTN Answer: John (plan 93289804); no split
+
+- 2026-12-16 12:31 PM (PCO) · 1/3 plan 93638916 built from empty: 14 items, pizza + Revelation survey in Host - Announcements + Host - Close; CM blocks pass cm-fit, order verified. Slide and booth note 1.3.27 shipped

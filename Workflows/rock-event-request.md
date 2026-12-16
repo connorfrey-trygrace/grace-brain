@@ -45,7 +45,7 @@ How to fill out the two forms that stand up a Grace event: the **Grace Comms Req
 **What it does:** Two jobs in one form. It requests the **registration/sign-up link**, and it is **the facility/room reservation path** — its own intro text: *"This will help us determine if we have the staffing and resources necessary to hold your event on the date/time you have requested… someone will reach out to you with next steps and to provide more information regarding use of our facilities."*
 **Processed by:** **Callie Taylor, Events Coordinator** (callie.taylor@trygrace.org, 434.235.8897) for the facility/resources side — she replies on a thread titled *"Following up on MM/DD/YYYY Event Request."* **Kay Carter-Corker** (kay.cartercorker@trygrace.org) for the registration side; she creates the registration and returns the live sign-up link.
 
-> ⚠️ **There is no room picker on this form.** The only location field is *"Where is your event taking place?"* → **Grace / Not at Grace**. You cannot name the auditorium as a field — it has to go in the short description or Special Instructions. Verified in the live form 2026-08-28.
+> **The form now has a room picker** (seen live 2026-12-16). It appears after you choose **Grace** under *"Where is your event taking place?"*
 >
 > ⚠️ **Facilities reality, from Callie directly (2026-08-06):** *"we do not have a team of people to help with removing the chairs and would request that you assemble a few volunteers to help. However, when the cleaning team comes into the facility, we can request that they clean the floors and put the chairs back."* Chair strike is the requester's; chair reset can be asked of the cleaning team.
 
@@ -70,7 +70,9 @@ How to fill out the two forms that stand up a Grace event: the **Grace Comms Req
 | Event Name | ✅ | Match the Comms "Event/ Series Name" |
 | Short description of the event | ✅ | **Same information as the Comms Promotional Blurb — keep them consistent.** Also the only place to name the room, since there is no room field |
 | Event Start Date / Start time (EDT) / End Date / End Time | ✅ | Match Comms |
-| Where is your event taking place? | ✅ | **Grace / Not at Grace** — that is the whole location field |
+| Which ministry area is this for? | ✅ | Checkboxes (seen 2026-12-16): Counseling, Compassion & Justice, Groups, Women's, Men's, Mid-Career Professionals, Young Professionals, Concerts, Grace Kids, Grace Youth, Facilities. No Sunday Night option |
+| Where is your event taking place? | ✅ | **Grace / Not at Grace** |
+| What room(s) at Grace do you need? | ✅ | Appears after choosing Grace (2026-12-16): Flex Room, Auditorium, Community Room, Co-Lab Space, Lobby, Green Room, Youth Room 1287, Kids Annex |
 | Resources or services needed | — | Checkboxes: Tables · Chairs · Tablecloths · Use of Audio Board · Use of ProPresenter or Lights · Custodian during your event · Special cleaning due to food service · Police or security · Use of Coffee bar · Facilities support |
 | Wait List? | ✅ | None / Yes / No |
 | Max Attendees | — | Venue cap if there is one |

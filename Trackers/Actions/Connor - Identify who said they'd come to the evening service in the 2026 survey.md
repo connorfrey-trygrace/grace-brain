@@ -22,13 +22,13 @@ blocks: []
 
 - [x] Get the names: either Kay's Rock data view or Derek's raw 2026 survey file
 - [ ] Pull everyone who took the survey at a 6 PM service (10/11 or 10/18) or said they'd come to the evening service
-- [ ] Send Derek the full list of 6 PM service survey participants (he asked 12/15)
+- [x] Send Derek the full list of 6 PM service survey participants: not needed (Connor, 12/16)
 - [ ] Use the list: personal follow-ups with one-time attendees, plus a ~20-name core list for invites (Derek)
 
 - **Needs-by rationale**: ask Derek for the raw survey file at the Mon 12/21 sync; the list feeds 1/3 Revelation invites.
 - **Source**: In the 11/25 Derek sync, Derek said the survey has names for everyone who attended those two Sundays, and that Kay (Rock admin) can build a data view of the 6 PM respondents. Derek also committed to send Connor the raw survey file.
 - **Why**: Derek noted that the people on that list "have all been. They've come once." They're the warmest leads for coming back.
-- **Status**: Active. 97 of 122 names in hand; Kay pulls names + contact info on or after 12/21 (back from vacation). Connor owes Derek a short-term answer. Replaces [[Archive/Actions/Connor - Ask Kay Carter-Corker for a Rock list of 6 PM survey respondents]] (Connor, 12/8).
+- **Status**: Active. 97 of 122 names in hand; Kay pulls names + contact info on or after 12/21 (back from vacation). No interim list to Derek (Connor, 12/16). Replaces [[Archive/Actions/Connor - Ask Kay Carter-Corker for a Rock list of 6 PM survey respondents]] (Connor, 12/8).
 
 ### 2026-12-08 (Connor, chat) — created
 - Connor: turn the Kay ask into a task to identify who said they'd come to the evening service, per the 11/25 Derek call
@@ -53,3 +53,6 @@ blocks: []
 - 12/15 10:35 PM · Kay: on vacation; can do it 12/21
 - 12/16 12:20 AM · Connor: will find a short-term solution
 [Source: Outlook Inbox + Sent, "6pm Peeps" + "2026 Survey Respondents - 6PM", 2026-12-15/16]
+
+### 2026-12-16 (Connor, chat)
+- No need to send Derek the 97 names now; cleanup helpers come from the people who volunteered for tear-down (PCO Evening Breakdown, 11 people)

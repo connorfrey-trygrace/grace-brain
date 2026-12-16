@@ -7,7 +7,7 @@ added: 2026-12-14
 deadline:
 needs_by: 2026-12-17
 waiting_on:
-last_mentioned: "2026-12-15"
+last_mentioned: "2026-12-16"
 source: "Text from John Slye, 2026-12-14"
 projects:
   - "Sunday Night Launch"
@@ -23,8 +23,10 @@ blocks: []
 - [x] Survey drafted: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Survey.pdf]] (HTML source beside it)
 - [x] Trivia picked (closest wins): "The new city in Revelation 21 is a perfect cube. How many miles long is each side?" Answer: about 1,400 miles (Rev 21:16 NIV, 12,000 stadia; the footnote says ~1,400 mi). Tiebreak: read the NIV footnote
 - [x] Tell John it's a yes (pizza, drinks, survey)
-- [ ] Hand food/drinks + printing to Callie (likely owner, unconfirmed)
-- [ ] Fold the pizza + survey announcement into the 1/3 service order (12/17 2 PM submission)
+- [ ] Hand food/drinks + printing to Callie via the Rock event request: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Event-Request]] (filled, not submitted)
+- [ ] Send Callie the survey PDF (the form takes no attachment)
+- [x] Fold the pizza + survey announcement into the 1/3 service order (PCO plan 93638916, 12/16)
+- [x] Submit the comms request: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Comms-Request]] (12/16)
 
 - **Notes**: John's proposal (12/14): grab-and-go food/drink in the back, collect what people most want covered in Revelation, fun/casual/fast, maybe trivia [200697]. Any 1/3 service-order or slide addition must ride in [[Trackers/Actions/Connor - Submit Sunday Night service-order and slide changes for 12-20, 12-24, 1-3 by 12-17 2 PM]] — hence needs_by 12/17. Follows [[Trackers/Actions/Connor - Answer John Slye on post-service plans for Sun 1-3]].
 
@@ -45,3 +47,10 @@ blocks: []
 
 ### 2026-12-15 (cloud 5am, Step 3.5)
 - → priority: P2 → P1 (needs_by within 7 days)
+
+### 2026-12-16 (Connor, chat)
+- Slide built: "1.3.27 - Pizza and Revelation Survey.png" (Sunday Visuals; source in Promo-Slides/). In PCO on Host - Announcements + Host - Close
+- Comms request drafted, not submitted (Heather's event cutoff was 12/15)
+- Email to Callie in Outlook Drafts, survey PDF attached: pizza for ~75 (74 attended 12/13), drink, 100 copies. Not sent
+- 9:20 AM · John: "great idea. Let's discuss": fun + curiosity + intrigue around Revelation [200812 THEM]
+- Connor: comms request submitted (ClickUp confirmed). Callie ask goes in as a Rock event request instead of the email; email draft left unsent in Drafts

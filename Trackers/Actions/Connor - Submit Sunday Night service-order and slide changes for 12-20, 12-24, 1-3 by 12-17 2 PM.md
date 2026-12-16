@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-10
 deadline: "2026-12-17 14:00"
 needs_by: 2026-12-17
-last_mentioned: "2026-12-10"
+last_mentioned: "2026-12-16"
 source: "Email from Brian Parker, 2026-12-10 (\"Deadlines: Slides and Service Elements\")"
 projects:
   - "Sunday Night Launch"
@@ -34,3 +34,8 @@ blocks: []
 
 ### 2026-12-14 (Connor, chat)
 - 12/24: nothing for Sunday Night → no submission
+
+### 2026-12-16 (Connor, chat)
+- 1/3 plan 93638916 was empty (snapshot: 0 items) → 14 items added, order verified. Still open: worship songs (Seth), QOTN + answer, John's outline/scripture text, signposts
+- 12/20: QOTN in PCO; open: advent reader, worship songs (Seth)
+- Brian not yet told either plan is ready

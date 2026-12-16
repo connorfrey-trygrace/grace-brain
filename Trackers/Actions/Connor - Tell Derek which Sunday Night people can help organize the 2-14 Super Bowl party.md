@@ -1,12 +1,13 @@
 ---
 name: "🏈 Connor: Tell Derek which Sunday Night people can help organize the 2/14 Super Bowl party"
-status: active
+status: completed
+resolved: 2026-12-16
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-09
 deadline: none
 needs_by: 2026-12-21
-last_mentioned: "2026-12-15"
+last_mentioned: "2026-12-16"
 source: "Outlook, Derek Adye \"Revelation Meeting Notes from Yesterday\", 2026-12-09"
 projects:
   - "Sunday Night Launch"
@@ -19,8 +20,9 @@ blocks: []
 ---
 # 🏈 Connor: Tell Derek which Sunday Night people can help organize the 2/14 Super Bowl party
 
-- [ ] Pick the Sunday Night people who could help organize the 2/14 party and send Derek the names
+- [x] Pick the Sunday Night people who could help organize the 2/14 party: Derek will pull them from Connor's list
 
+- **Status**: **Completed 2026-12-16**. Derek pulls the names from Connor's list (Connor).
 - **Priority rationale**: no hard date, but advertising starts early January.
 - **Needs-by rationale**: bring the names to the Mon 12/21 Derek sync; advertising starts early January.
 - **Notes**: Derek's 12/8 meeting notes: "Need to talk to Connor to see who from Sunday night is up for helping to organize." Callie leads the party specifics. Suggested plan: 5 PM service, food + potluck, 20 round tables.
@@ -44,3 +46,6 @@ blocks: []
 
 ### 2026-12-15 (cloud 5am, Step 3.5)
 - → priority: P2 → P1 (needs_by within 7 days)
+
+### 2026-12-16 (Connor, chat)
+- Derek will pull the names from Connor's list → completed
