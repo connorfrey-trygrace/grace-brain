@@ -56,3 +56,4 @@ blocks: []
 
 ### 2026-12-16 (Connor, chat)
 - No need to send Derek the 97 names now; cleanup helpers come from the people who volunteered for tear-down (PCO Evening Breakdown, 11 people)
+- Later 12/16: Connor asked for a contact spreadsheet for Derek: `2026-12-16-Survey-Contacts-6PM-and-Event-Planning.xlsx` in the Sunday Night event folder (kept out of git). 6 PM: 97 of 122; event planning, any service: 152 of 162; the rest have no Rock ID. Reply to Derek drafted in Outlook, not sent

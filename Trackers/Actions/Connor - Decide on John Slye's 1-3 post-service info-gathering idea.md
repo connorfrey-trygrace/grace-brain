@@ -23,7 +23,8 @@ blocks: []
 - [x] Survey drafted: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Survey.pdf]] (HTML source beside it)
 - [x] Trivia picked (closest wins): "The new city in Revelation 21 is a perfect cube. How many miles long is each side?" Answer: about 1,400 miles (Rev 21:16 NIV, 12,000 stadia; the footnote says ~1,400 mi). Tiebreak: read the NIV footnote
 - [x] Tell John it's a yes (pizza, drinks, survey)
-- [ ] Hand food/drinks + printing to Callie via the Rock event request: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Event-Request]] (filled, not submitted)
+- [x] Hand food/drinks + printing to Callie via the Rock event request: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Event-Request]] (submitted 12/16, Rock 00104)
+- [ ] Confirm Callie accepts food, drinks and printing
 - [ ] Send Callie the survey PDF (the form takes no attachment)
 - [x] Fold the pizza + survey announcement into the 1/3 service order (PCO plan 93638916, 12/16)
 - [x] Submit the comms request: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Comms-Request]] (12/16)
@@ -54,3 +55,6 @@ blocks: []
 - Email to Callie in Outlook Drafts, survey PDF attached: pizza for ~75 (74 attended 12/13), drink, 100 copies. Not sent
 - 9:20 AM · John: "great idea. Let's discuss": fun + curiosity + intrigue around Revelation [200812 THEM]
 - Connor: comms request submitted (ClickUp confirmed). Callie ask goes in as a Rock event request instead of the email; email draft left unsent in Drafts
+- Rock event request submitted, #00104
+- Survey PDF updated: bottom line now "This is your pizza ticket! Trade it for a slice in the back." (was the basket line)
+- Email to Callie with the updated survey PDF drafted in Outlook, not sent

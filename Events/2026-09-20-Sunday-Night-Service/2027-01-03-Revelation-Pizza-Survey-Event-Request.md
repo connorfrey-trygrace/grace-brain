@@ -2,8 +2,9 @@
 title: "Pizza + Revelation (1/3) — Event Request (Rock)"
 event: "[[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]]"
 date: 2027-01-03
-status: draft
-tags: [event, event-request, draft]
+status: submitted
+submitted_date: 2026-12-16
+tags: [event, event-request, submitted]
 ---
 
 # Pizza + Revelation (1/3) — Event Request (Rock)
@@ -33,4 +34,4 @@ For Callie: can you take the food, drinks and printing?
 No registration link needed. This follows the 6 PM service, so the room is already in use.
 
 ## Submission log
-- 2026-12-16: filled in Chrome, awaiting Connor's OK to submit.
+- 2026-12-16: submitted on Connor's "Submit it". Rock request **00104**: "Thank you. Your event request has been sent to the appropriate staff member."

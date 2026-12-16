@@ -1,4 +1,5 @@
 {
   "translucency": true,
-  "accentColor": "#2ab6c0"
+  "accentColor": "#2ab6c0",
+  "showRibbon": true
 }
