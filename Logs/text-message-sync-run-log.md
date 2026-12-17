@@ -534,3 +534,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-16 12:06 ET | agent-hub-visit-local (noon) | no new texts since ROWID 200810 (0 in scope); 0 findings; 0 closure candidates; Step 2 + 2b not run (nothing new; marker already dated today) | OK | elapsed <1m
 
 - 2026-12-17 04:27 ET | agent-hub-visit-local (4 AM) | rowid 200811→200854 | 38 in scope | findings 5, folded 5 (Callie cocoa ask ×2 notes, Seth 12/20 set, new 12/20 cleanup-volunteer item, Joe Lu → Phone-Index) | 0 closure candidates | Step 2: 2 plans added, 1 FYI; Step 2b: Grace Calendar 2 created, 1 heartbeat, 0 cancelled | OK | elapsed 17m
+
+- 2026-12-17 12:09 ET | agent-hub-visit-local (noon) | no new texts since ROWID 200854 (0 in scope); 0 findings; 0 closure candidates; Step 2 + 2b not run (nothing new; marker already dated today) | OK | elapsed <1m
