@@ -51,3 +51,7 @@ blocks: []
 ### 2026-12-14 (quick refresh, email)
 - 11:14 AM · Alexis asked if Boot Camp takes attendance this session + wants weekly attendance emails; John handed lead to Connor; Connor looped in (reply still a draft)
 [Source: Outlook, "Re: Group Attendance", 2026-12-14]
+
+### 2026-12-17 (cloud 5am, email)
+- 12-16 4:46 PM · Connor tells Alexis he'll work with Kay on integrating anonymous Boot Camp attendance with Rock group attendance when Kay returns; Alexis says Rock numbers matter for group metrics
+[Source: Outlook, "Re: Group Attendance", 2026-12-16]

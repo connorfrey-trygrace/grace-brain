@@ -1,7 +1,7 @@
 ---
 name: "📊 Connor: Identify who said they'd come to the evening service in the 2026 survey"
 status: active
-priority: P3
+priority: P1
 owner: "Connor"
 added: 2026-12-08
 deadline: none
@@ -34,3 +34,6 @@ blocks: []
 
 ### 2026-12-14 (Connor, chat)
 - needs_by → 2026-12-21 (Derek sync)
+
+### 2026-12-17 (cloud 5am, Step 3.5)
+- → priority: P3 → P1 (needs_by window)

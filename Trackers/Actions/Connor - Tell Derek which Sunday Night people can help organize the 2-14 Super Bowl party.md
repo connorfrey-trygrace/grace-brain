@@ -1,12 +1,12 @@
 ---
 name: "🏈 Connor: Tell Derek which Sunday Night people can help organize the 2/14 Super Bowl party"
-status: active
+status: closure-candidate
 priority: P2
 owner: "Connor Frey"
 added: 2026-12-09
 deadline: none
 needs_by: 2026-12-21
-last_mentioned: "2026-12-14"
+last_mentioned: "2026-12-17"
 source: "Outlook, Derek Adye \"Revelation Meeting Notes from Yesterday\", 2026-12-09"
 projects:
   - "Sunday Night Launch"
@@ -41,3 +41,9 @@ blocks: []
 
 ### 2026-12-14 (Connor, chat)
 - needs_by → 2026-12-21 (Derek sync)
+
+### 2026-12-17 (cloud 5am, email)
+- 12-16 2:37 PM · Connor sends Derek/Callie/John a Rock contact list: tab 1 = 6 PM survey takers (97 of 122 matched), plus a second tab
+- 12-16 8:38 AM · Derek: once Rock list of 6 PM folks exists, will pick who to tap; alt = people who checked "event planning"
+- → status: active → closure-candidate (list sent; verify Derek needs no hand-picked names before 12/21 sync)
+[Source: Outlook, "Re: Super Bowl Party - Decision and Event/Comms Requests Needed", 2026-12-16]
