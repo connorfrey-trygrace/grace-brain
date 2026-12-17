@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-10
 deadline: 2026-12-16
 needs_by: 2026-12-16
-last_mentioned: "2026-12-16"
+last_mentioned: "2026-12-17"
 source: "Weekly Sunday Night PCO cadence; John's 12/20 outline (Outlook \"Dec. 20-OUTLINE\", 2026-12-10)"
 projects:
   - "Sunday Night Launch"
@@ -64,3 +64,9 @@ blocks: []
 - QOTN written to Host - QOTN (CM block, cm-fit 3/6 lines) and QOTN Answer: John (question text). Snapshot: 2026-12-16-PCO-Snapshot-93289804-QOTN-Items.md
 - Still open: advent reader; worship songs (Seth)
 [Source: PCO 1804248/93289804]
+
+### 2026-12-17 (snl-thursday-alignment)
+- 12/16 3:32 PM · Seth shared Google Doc "12/20 Setlist - Advent" with Connor, Vacca, Brian (JeanPaul not on it): God Rest Ye Merry Gentlemen, O Come O Come Emmanuel, The Joy/Joy To The World
+- PCO Worship header still has no songs under it. Seth (Acoustic Guitar) and JeanPaul (Audio) both confirmed; no other band scheduled
+- No Seth/JeanPaul handoff visible in Connor's texts or email since 12/10; loops and soundcheck time not stated. Text drafted for Connor, not sent
+[Source: PCO 1804248/93289804; Outlook, "12/20 Setlist - Advent", 2026-12-16; iMessage rowids 200819-200829]
