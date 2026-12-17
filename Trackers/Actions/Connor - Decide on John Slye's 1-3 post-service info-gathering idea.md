@@ -7,7 +7,7 @@ added: 2026-12-14
 deadline:
 needs_by: 2026-12-17
 waiting_on:
-last_mentioned: "2026-12-16"
+last_mentioned: "2026-12-17"
 source: "Text from John Slye, 2026-12-14"
 projects:
   - "Sunday Night Launch"
@@ -24,9 +24,12 @@ blocks: []
 - [x] Trivia picked (closest wins): "The new city in Revelation 21 is a perfect cube. How many miles long is each side?" Answer: about 1,400 miles (Rev 21:16 NIV, 12,000 stadia; the footnote says ~1,400 mi). Tiebreak: read the NIV footnote
 - [x] Tell John it's a yes (pizza, drinks, survey)
 - [x] Hand food/drinks + printing to Callie via the Rock event request: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Event-Request]] (submitted 12/16, Rock 00104)
-- [ ] Confirm Callie accepts food, drinks and pens
+- [x] Callie accepts pizza and drinks (12/17)
+- [ ] Pens for the survey: not mentioned in Callie's yes
 - [ ] Connor: print 100 copies of the survey PDF before 1/3
-- [ ] Send Callie the survey PDF (the form takes no attachment)
+- [x] Send Callie the survey PDF: not needed, Connor prints (12/17)
+- [ ] Reply to Heather: swap the slide's "g" logo for Heather's file (or drop it), and say how the questions get collected
+- [ ] Second copy of the slide for the Sunday-morning slideshow, with a time or "after Sunday Night Service"
 - [x] Fold the pizza + survey announcement into the 1/3 service order (PCO plan 93638916, 12/16)
 - [x] Submit the comms request: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Comms-Request]] (12/16)
 
@@ -67,3 +70,13 @@ blocks: []
 - Slide revised for both dates, same filenames: title now fills the slide, pizza dimmed along the bottom
 - Brand pass on the slide, both dates, same filenames: teal date, spaced caps subtitle, white "g" badge
 - 12:57 PM · Heather (cc Gina): asked to see the in-service slide. Reply drafted with the slide attached, asking about the red/orange; not sent
+
+### 2026-12-17 (email, quick refresh)
+- 12/16 4:15 PM · Connor → Heather: asked to run the slide the evenings of 12/20 + 1/3
+- 9:39 AM · Heather (cc Gina): "g" logo looks altered; use the attached white icon or remove it
+- Heather: with the swap, can use the image on website + app; morning slideshow needs a copy with the time
+- Heather: year-end marketing is full; John's text will carry it; maybe a P.S. on the Revelation email
+- Heather asks how the questions will be collected
+- 11:14 AM · Callie: takes pizza + drinks; 2/3 pepperoni, 1/3 cheese, a few GF
+- 12:38 PM · Connor: will print the surveys himself
+[Source: Outlook Inbox + Sent, 2026-12-16/17]

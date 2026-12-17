@@ -23,7 +23,7 @@ blocks: []
 
 - **Status**: **Completed 2026-12-07** — John raised greeters himself on the 12/7 call; vision discussed. No owner set for next steps (see Sunday Night note Open Questions).
 - **Source**: John Slye (THEM), 1:1 text, 2026-12-01 1:59 PM [199646] and 3:13 PM [199653].
-- **Related**: [[Trackers/Actions/John Slye - Set up a meeting with Seth and Connor on the 6pm service for early 2027]] (natural agenda item)
+- **Related**: [[Archive/Actions/John Slye - Set up a meeting with Seth and Connor on the 6pm service for early 2027]] (natural agenda item)
 [Source: iMessage, John Slye, 2026-12-01, rowids 199646, 199653]
 
 ### 2026-12-01 (text, agent-hub-visit-local)

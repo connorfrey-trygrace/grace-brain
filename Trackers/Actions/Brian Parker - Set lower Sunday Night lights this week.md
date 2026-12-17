@@ -40,3 +40,6 @@ flagged: ""
 ### 2026-11-29 (text, agent-hub-visit-local)
 - 5:01 PM · Connor (ME) → Brian: asked him to arrive early to help with lights; the preset Masaya made last week is gone [199557]. Brian on his way, 20–25 min [199558]
 [Source: Text, chat2465 (Brian Parker), 2026-11-29]
+
+### 2026-12-17 (quick refresh, sweep)
+- Step 3: 18 days quiet, 11/22 target long passed; next: ask Brian whether the preset will be back for Sun 12/20

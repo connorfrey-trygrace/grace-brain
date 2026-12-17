@@ -455,3 +455,5 @@ Log the line even when N=M=0 and K=J=0 — a logged "found nothing" run is exact
 - 2026-12-16 02:32 ET | quick refresh: 3 inbox + 6 sent since 12/15 04:38; updated survey list, 2/14 A/V, milestones, launch log; created Michele Smith refunds
 
 - 2026-12-16 05:05 ET | (cloud 5am) window 01:58 ET–05:04 ET 12/16 | 0 scanned (Inbox 0, Sent 0) | 0 written | elapsed 4m
+
+- 2026-12-17 13:03 ET | quick refresh: window 12/16 04:34–12/17 13:00 ET | 33 scanned (Inbox 26, Sent 7) | 9 notes updated, 3 of them closed (1/6 invite, Alexis, Michele refunds); launch log + S4 plan | no 12/17 cloud 5am line seen here | elapsed 5m

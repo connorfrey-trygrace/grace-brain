@@ -60,5 +60,5 @@ Per [[Workflows/rock-event-request]]: dinners need registration → **Rock first
   - D3 2/28 = **00097**
   - D4 3/14 = **00098**
 - The live Rock form has gained fields this file didn't have. I filled them from the 10/18 dinner: Ministry = Young Professionals; Room = Flex Room; resources = Tables, Chairs, Special cleaning due to food service. The form has no Account field any more. Special Instructions say food goes through Callie, as on 10/18.
-- **Still to do**: 4 dinner Comms requests, once Kay returns the live registration links → [[Trackers/Actions/Connor - Submit the 4 curiosity-dinner comms requests once Kay sends links]]
+- **Still to do**: 4 dinner Comms requests, once Kay returns the live registration links → [[Archive/Actions/Connor - Submit the 4 curiosity-dinner comms requests once Kay sends links]]
 - 2026-12-01: D2 (1/17), D3 (2/28), D4 (3/14) Comms requests submitted on Connor's clearance ("Send those please"), each with Callie's 11/30 link in Registration and End Time 9:30 PM on the dinner date. Each confirmed: "Your submission has been received." D1 (12/13) went in 11/27. Additional Details for D2–D4: "Falls during John Slye's Daniel/Revelation series (1/3 to Palm Sunday)."

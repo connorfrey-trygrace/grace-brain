@@ -64,7 +64,7 @@ Setting scenes from about **4:30**, soundcheck **done by 5:30** (he checked: *"I
 
 ### 2026-09-15 (quick refresh, text scan) — first confirmed dated coverage gap: Dec 6
 - Jean Paul (THEM), 6:31 PM ET: he has Sabaton tickets Sunday 2026-12-06 evening and won't be able to run audio that night; will make sure an experienced volunteer is scheduled and briefed. Connor: "Thank you sir!"
-- Spun off as its own dated item: [[Trackers/Actions/Jean Paul - Line up an audio replacement for Dec 6 (Sabaton tickets)]] — no Connor-side action, Jean Paul owns it.
+- Spun off as its own dated item: [[Archive/Actions/Jean Paul - Line up an audio replacement for Dec 6 (Sabaton tickets)]] — no Connor-side action, Jean Paul owns it.
 - No status change to this standing item.
 [Source: iMessage, Jean Paul Tauler ↔ Connor, 2026-09-15]
 
@@ -79,7 +79,7 @@ Setting scenes from about **4:30**, soundcheck **done by 5:30** (he checked: *"I
 [Source: Email, PCO notifications, 2026-09-27–28]
 
 ### 2026-10-04 (Connor, chat) — scope corrected: backup only when Jean Paul is away
-- Connor: Jean Paul only needs a volunteer on dates he's unavailable — not every Sunday. The only known away date is **2026-12-06** (Sabaton), already tracked in [[Trackers/Actions/Jean Paul - Line up an audio replacement for Dec 6 (Sabaton tickets)]]. Closure candidate: this standing item is superseded by that one plus the Thursday check below.
+- Connor: Jean Paul only needs a volunteer on dates he's unavailable — not every Sunday. The only known away date is **2026-12-06** (Sabaton), already tracked in [[Archive/Actions/Jean Paul - Line up an audio replacement for Dec 6 (Sabaton tickets)]]. Closure candidate: this standing item is superseded by that one plus the Thursday check below.
 
 ### 2026-10-13 (quick refresh, sweep, Step 2.5)
 - Scope narrowed 10/4 to away dates only; only known one (12/6) tracked in its own note → superseded

@@ -6,7 +6,7 @@ owner: "Kay Carter-Corker"
 added: 2026-09-23
 deadline: none
 needs_by: none
-last_mentioned: "2026-12-14"
+last_mentioned: "2026-12-17"
 source: "Transcript, Adult Attendance Metrics Zoom (Connor + Kay), 2026-09-23 4:00 PM"
 projects:
   - "Boot Camp Fall Relaunch"
@@ -51,3 +51,9 @@ blocks: []
 ### 2026-12-14 (quick refresh, email)
 - 11:14 AM · Alexis asked if Boot Camp takes attendance this session + wants weekly attendance emails; John handed lead to Connor; Connor looped in (reply still a draft)
 [Source: Outlook, "Re: Group Attendance", 2026-12-14]
+
+### 2026-12-17 (email, quick refresh)
+- 12/16 12:56 PM · Alexis favors anonymous weekly totals, defers to Kay
+- 12/16 4:46 PM · Connor asked Kay what Kay needs, or if a Melissa conversation helps
+- Kay is back Mon 12/21
+[Source: Outlook, "Re: Group Attendance", 2026-12-16]

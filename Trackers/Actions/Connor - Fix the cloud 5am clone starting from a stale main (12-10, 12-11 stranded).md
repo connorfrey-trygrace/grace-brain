@@ -38,3 +38,8 @@ blocks: []
 
 ### 2026-12-14 (cloud 5am)
 - Clone again detached HEAD with stale local main/origin refs; HEAD was current. `git fetch` + `checkout -B main origin/main` fixed it; no conflict
+
+### 2026-12-17 (quick refresh)
+- Stranded again: today's 5 AM run is only on `cloud/2026-12-17-5am` (commit 10:05 UTC), built from a 12/15 04:37 base, two days stale
+- Every email finding in it is now on main through this refresh; nothing merged
+- Yesterday's 12/16 run did land on main, so the fault is intermittent

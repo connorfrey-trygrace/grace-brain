@@ -722,7 +722,7 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-11-16 11:15 AM (email) · Derek: hold off on Sean Liesegang + Liz Goodiel as host candidates for now (re: Connor's 11/13 ask); handle with care ["Re: Hosts as leaders"]
 - 2026-11-16 8:13 PM · YP connect card: Absala Abera → [[Archive/Actions/Connor - Invite Absala Abera (YP connect card) to Sunday Night]]
 - 2026-11-16 8:56 PM (email) · Invitation to Sunday Night sent to Absala Abera
-- 2026-11-16 10:35 PM (email) · Callie: curiosity-dinner menu stays limited; registration links + menu info to Connor by end of week → [[Trackers/Actions/Connor - Submit the 4 curiosity-dinner comms requests once Kay sends links]]
+- 2026-11-16 10:35 PM (email) · Callie: curiosity-dinner menu stays limited; registration links + menu info to Connor by end of week → [[Archive/Actions/Connor - Submit the 4 curiosity-dinner comms requests once Kay sends links]]
 - 2026-11-17 9:22 AM (email) · Absala Abera replied to Connor's invite: requested WhatsApp group, will attend Sunday evenings starting 11/22 (Connor reacted 9:23 AM)
 - 2026-11-17 2:30 PM (email) · Anna Maia sent 11/22 blurb (#DoGood finale, "famous for love"; outline to follow); Connor replied 2:35 PM floating a QOTN segment before her message 11/22 (no pressure)
 - 2026-11-17 8:39 PM (email) · John Slye sent Connor the #1 ask from the 2026 survey: "Teach us how to understand the Bible" (48%) → context for [[Trackers/Actions/Connor - Promote the January Bible teaching from the 12-13 morning stage]]
@@ -808,3 +808,5 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-12-16 12:25 PM (PCO) · 12/20 QOTN "What happens when you die?" written to Host - QOTN + QOTN Answer: John (plan 93289804); no split
 
 - 2026-12-16 12:31 PM (PCO) · 1/3 plan 93638916 built from empty: 14 items, pizza + Revelation survey in Host - Announcements + Host - Close; CM blocks pass cm-fit, order verified. Slide and booth note 1.3.27 shipped
+- 2026-12-16 12:05 PM (email) · Derek to all staff, "Keeping Grace Safe for Everyone Policy": staff or security may ask anyone disruptive or making others uncomfortable to stop, and to leave if they don't; includes a two-line script
+- 2026-12-17 (email + text) · 1/3 pizza: Callie takes pizza + drinks, Connor prints the surveys; Heather wants the slide's "g" logo swapped. 12/20 cocoa: Callie can help, asks what time [200882 THEM]

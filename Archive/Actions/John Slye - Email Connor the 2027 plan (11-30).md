@@ -24,7 +24,7 @@ blocks: []
 
 - **Source**: Text from John Slye, 2026-11-30 10:13 AM (chat2), replying to Connor's 11/29 service recap.
 - **Status**: **Completed 2026-11-30** — John emailed "2027 First Quarter Game Plan" (Revelation series, 1/3–3/21, 6 PM service plan) to staff incl. Connor at 2:00 PM ET.
-- **Related**: [[Trackers/Actions/John Slye - Set up a meeting with Seth and Connor on the 6pm service for early 2027]]
+- **Related**: [[Archive/Actions/John Slye - Set up a meeting with Seth and Connor on the 6pm service for early 2027]]
 
 ### 2026-11-30 (text)
 - 10:13 AM · John: will email the 2027 plan today [199571]; Connor loved it [199572]

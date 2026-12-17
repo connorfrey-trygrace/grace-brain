@@ -5,15 +5,15 @@ priority: P1
 owner: "Connor"
 added: 2026-11-26
 deadline: none
-needs_by: 2026-12-16
-last_mentioned: "2026-12-07"
+needs_by: 2027-01-06
+last_mentioned: "2026-12-17"
 source: "Agent Mail MSG-80 from Personal Claude (Connor's 11/25 ask); plan in [[Events/2027-01-20-Boot-Camp-Season-4/2027-01-20-Boot-Camp-Season-4]]"
 projects:
   - "Boot Camp Season 4"
 people:
   - "[[People/Connor Frey]]"
   - "[[People/John Slye]]"
-waiting_on: "John Slye since 2026-11-30 — telling Callie about the 1/6 room, then emailing Boot Camp leaders"
+waiting_on: "John Slye since 2026-12-16 — collecting RSVPs for the 1/6 leader dinner"
 meeting: 2027-01-06 19:00
 blocked_by: []
 blocks: []
@@ -24,9 +24,9 @@ blocks: []
 - [ ] Gather S4 table leaders with John; confirm a facilitator per table
 
 - **Source**: Agent Mail MSG-80, plan note [[Events/2027-01-20-Boot-Camp-Season-4/2027-01-20-Boot-Camp-Season-4]].
-- **Needs-by rationale**: Proposed: leaders and book settled by 12/16 so promo and the leader guide can start before the holidays.
+- **Needs-by rationale**: the 1/6 dinner, where the leaders gather. The proposed 12/16 date passed; the book is settled.
 - **Priority rationale**: P2. Season 4 opens 1/20; dates are proposed backward-plan targets, not commitments.
-- **Status**: Waiting on John's reply to the 11/27 email, which listed: invite S3 leaders to the 1/6 roundup (7 PM), send the survey, set the 8-week grid. Connor offered to draft invite + survey.
+- **Status**: Waiting on RSVPs to John's 1/6 dinner invite (sent 12/16). Facilitators per table get settled from who comes.
 
 ### 2026-11-26 (cloud 5am, agent hub)
 - Created from MSG-80 plan
@@ -52,3 +52,10 @@ blocks: []
 
 ### 2026-12-09 (cloud 5am, Step 3.5)
 - → priority: P2 → P1 (7 days to needs_by 12/16)
+
+### 2026-12-17 (email, quick refresh)
+- 12/16 7:23 PM · John sent the 1/6 dinner invite to ~23; Keith Toney in
+- John's invite says Season 4 launches late January
+- → waiting_on: John's invite → RSVPs to John
+- → needs_by: 2026-12-16 → 2027-01-06
+[Source: Outlook, "The Red Dragon", 2026-12-16]

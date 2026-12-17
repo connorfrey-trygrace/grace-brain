@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-10
 deadline: "2026-12-17 14:00"
 needs_by: 2026-12-17
-last_mentioned: "2026-12-16"
+last_mentioned: "2026-12-17"
 source: "Email from Brian Parker, 2026-12-10 (\"Deadlines: Slides and Service Elements\")"
 projects:
   - "Sunday Night Launch"
@@ -39,3 +39,10 @@ blocks: []
 - 1/3 plan 93638916 was empty (snapshot: 0 items) → 14 items added, order verified. Still open: worship songs (Seth), QOTN + answer, John's outline/scripture text, signposts
 - 12/20: QOTN in PCO; open: advent reader, worship songs (Seth)
 - Brian not yet told either plan is ready
+
+### 2026-12-17 (email + PCO, quick refresh)
+- 9:39 AM · Heather wants the "g" logo on the pizza slide swapped or removed; slide is used 12/20 + 1/3
+- 1:00 PM · PCO 12/20: Advent Reading has no reader; no songs under Worship (Brian has Seth's set list doc)
+- 1:00 PM · PCO 1/3: QOTN + answer empty, no songs, message has title + Daniel 1 only
+- No note to Brian seen in Sent
+[Source: Outlook; PCO 93289804, 93638916]

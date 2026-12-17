@@ -31,7 +31,7 @@ blocks: []
 
 ### 2026-11-30 (text)
 - 10:13 AM · John → Connor: will email the 2027 plan today [199571]; Connor loved it [199572]
-- See [[Trackers/Actions/John Slye - Email Connor the 2027 plan (11-30)]]
+- See [[Archive/Actions/John Slye - Email Connor the 2027 plan (11-30)]]
 
 ### 2026-12-01 (quick refresh, email)
 - 1:46 PM · Connor fwd John's 11/30 "2027 First Quarter Game Plan" to Seth (no comment)

@@ -21,7 +21,7 @@ blocks: []
 
 - [x] Reply to John: anything special after the 1/3 Sunday Night service?
 
-- **Notes**: **Closure candidate (12/14):** Connor answered — nothing planned beyond QOTN. John's counter-proposal is tracked in [[Trackers/Actions/Connor - Decide on John Slye's 1-3 post-service info-gathering idea]]. Nothing in the vault plans anything after the 1/3 service; the only January curiosity dinner on file is 1/17 ([[Trackers/Actions/Connor - Submit the 4 curiosity-dinner comms requests once Kay sends links]]). Context: John's 12/12 text — Revelation series starts 1/3, Bible Labs starts 1/10 7 PM [200556]. Any 1/3 addition may need to ride in [[Trackers/Actions/Connor - Submit Sunday Night service-order and slide changes for 12-20, 12-24, 1-3 by 12-17 2 PM]].
+- **Notes**: **Closure candidate (12/14):** Connor answered — nothing planned beyond QOTN. John's counter-proposal is tracked in [[Trackers/Actions/Connor - Decide on John Slye's 1-3 post-service info-gathering idea]]. Nothing in the vault plans anything after the 1/3 service; the only January curiosity dinner on file is 1/17 ([[Archive/Actions/Connor - Submit the 4 curiosity-dinner comms requests once Kay sends links]]). Context: John's 12/12 text — Revelation series starts 1/3, Bible Labs starts 1/10 7 PM [200556]. Any 1/3 addition may need to ride in [[Trackers/Actions/Connor - Submit Sunday Night service-order and slide changes for 12-20, 12-24, 1-3 by 12-17 2 PM]].
 
 ### 2026-12-14 (quick refresh, text) — created
 - 12/14 10:19 AM · John → Connor: great time yesterday; asked if anything special is planned after the service Sun 1/3 [200673 THEM]

@@ -54,7 +54,7 @@ participants:
 - With Brian's added Sunday-evening hours, the open pieces are Jean Paul's audio volunteer per week (offered, "not guaranteed") and his Dec 6 absence (Sabaton tickets), where a replacement isn't lined up.
 - The launch note's hard rule from John says not to pull Sunday-morning AVL volunteers for the evening, which the audio volunteer would have to be drawn from.
 - **Ask:** does the added staff time settle the volunteer question, or does the rule still bind?
-- Ref: [[Archive/Actions/Jean Paul - Supply one audio volunteer per Sunday evening]] · [[Trackers/Actions/Jean Paul - Line up an audio replacement for Dec 6 (Sabaton tickets)]]
+- Ref: [[Archive/Actions/Jean Paul - Supply one audio volunteer per Sunday evening]] · [[Archive/Actions/Jean Paul - Line up an audio replacement for Dec 6 (Sabaton tickets)]]
 
 ---
 

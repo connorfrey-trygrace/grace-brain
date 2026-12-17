@@ -21,9 +21,13 @@ blocks: []
 # 🎚️ Jean Paul: Line up audio coverage for Sun 1-3 (vacation 12-26 to 1-6)
 
 - [ ] JP names Jan 3 audio coverage (asking Jason, Kevin, Joel)
-- [ ] Check: JP's window also covers Sun 12/27 — is there a Sunday Night that night, and who runs audio?
+- [x] Check: JP's window also covers Sun 12/27. No Sunday Night that night
 
 - **Status**: Waiting on JP — off Dec 26 → Jan 6, back Thu Jan 7; will report who covers 1/3.
 - **Source**: Jean Paul Tauler (THEM), 1:1 text, 2026-12-01 4:46 PM [199654]; Connor: "Thanks bro" [199655].
 - **Related**: [[Trackers/Actions/Connor - Fill Sunday Night roster gaps and extend plan runway]]
 [Source: iMessage, Jean Paul Tauler, 2026-12-01, rowids 199654-199655]
+
+### 2026-12-17 (quick refresh, sweep)
+- 12/27 check closed: no Sunday Night that night (Connor)
+- Step 3: 16 days quiet; JP leaves 12/26, so the next chance to ask in person is Sun 12/20

@@ -44,3 +44,7 @@ blocks: []
 
 ### 2026-12-16 (quick refresh, sweep, Step 3.5)
 - → priority: P3 → P2 (21 days to needs_by 1/6)
+
+### 2026-12-17 (email, quick refresh)
+- 12/16 2:10 PM · Callie recommends a personal email/text invite with RSVP for the 1/6 dinner; John did that 7:23 PM
+[Source: Outlook, "Jan 6 dinner", 2026-12-16]

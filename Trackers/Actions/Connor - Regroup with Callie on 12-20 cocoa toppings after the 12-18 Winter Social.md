@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-10
 deadline: 2026-12-20
 needs_by: 2026-12-19
-last_mentioned: "2026-12-16"
+last_mentioned: "2026-12-17"
 source: "Text from Callie Taylor, 2026-12-10"
 projects:
   - "Sunday Night Launch"
@@ -33,3 +33,7 @@ blocks: []
 ### 2026-12-17 (text, agent-hub-visit-local)
 - 12/16 12:44 PM · Connor (ME) asked Callie if she can still help with cocoa this weekend [200820]; no reply yet. Toppings not discussed
 [Source: Text, Callie Taylor, rowid 200820]
+
+### 2026-12-17 (text, quick refresh)
+- 11:10 AM · Callie may have leftover cocoa supplies from the Winter Social; will say what's left [200883 THEM]
+[Source: Text, Callie Taylor, rowid 200883]
