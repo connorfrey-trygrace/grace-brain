@@ -35,3 +35,4 @@ No registration link needed. This follows the 6 PM service, so the room is alrea
 
 ## Submission log
 - 2026-12-16: submitted on Connor's "Submit it". Rock request **00104**: "Thank you. Your event request has been sent to the appropriate staff member."
+- 2026-12-16, after submission: Connor is printing the surveys. The submitted request still asks Callie to; the email to Callie corrects it.

@@ -24,7 +24,8 @@ blocks: []
 - [x] Trivia picked (closest wins): "The new city in Revelation 21 is a perfect cube. How many miles long is each side?" Answer: about 1,400 miles (Rev 21:16 NIV, 12,000 stadia; the footnote says ~1,400 mi). Tiebreak: read the NIV footnote
 - [x] Tell John it's a yes (pizza, drinks, survey)
 - [x] Hand food/drinks + printing to Callie via the Rock event request: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Event-Request]] (submitted 12/16, Rock 00104)
-- [ ] Confirm Callie accepts food, drinks and printing
+- [ ] Confirm Callie accepts food, drinks and pens
+- [ ] Connor: print 100 copies of the survey PDF before 1/3
 - [ ] Send Callie the survey PDF (the form takes no attachment)
 - [x] Fold the pizza + survey announcement into the 1/3 service order (PCO plan 93638916, 12/16)
 - [x] Submit the comms request: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Comms-Request]] (12/16)
@@ -58,3 +59,11 @@ blocks: []
 - Rock event request submitted, #00104
 - Survey PDF updated: bottom line now "This is your pizza ticket! Trade it for a slice in the back." (was the basket line)
 - Email to Callie with the updated survey PDF drafted in Outlook, not sent
+- Connor will print the surveys (not Callie). Callie draft changed to ask for food, drinks and pens only; still not sent
+- Advance promo slide for 12/20 built in the Revelation series look: "12.20.26 - Pizza and Revelation (Jan 3).png" (Sunday Visuals; source in Promo-Slides/). On the 12/20 Host - Announcements item
+- Connor: first version looked too AI and had logistics on it. Replaced with "12.20.26 - Four Cheeses of the Apocalypse.png" (real cheese-pull photo, navy box like Country Night, title only). First version moved to Sunday Night/Archive
+- Slide revised again, same filename: title "Jan 3 Pizza + Revelation", subtitle "The Four Cheeses of the Apocalypse", wood-fired oven photo with a navy-to-ember wash. Earlier version in Sunday Night/Archive
+- Connor: same slide used on 1/3. "1.3.27 - Four Cheeses of the Apocalypse.png" replaces the blue question-mark slide on Host - Announcements + Host - Close; old one in Sunday Night/Archive
+- Slide revised for both dates, same filenames: title now fills the slide, pizza dimmed along the bottom
+- Brand pass on the slide, both dates, same filenames: teal date, spaced caps subtitle, white "g" badge
+- 12:57 PM · Heather (cc Gina): asked to see the in-service slide. Reply drafted with the slide attached, asking about the red/orange; not sent

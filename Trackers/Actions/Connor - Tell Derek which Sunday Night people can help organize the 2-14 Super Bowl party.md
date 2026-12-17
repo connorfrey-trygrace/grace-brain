@@ -50,3 +50,4 @@ blocks: []
 ### 2026-12-16 (Connor, chat)
 - Derek will pull the names from Connor's list → completed
 - 8:38 AM · Derek: wants the 6 PM list, or everyone who checked "event planning" on the survey. Spreadsheet with both built; reply drafted, not sent
+- 2:37 PM · Connor sent the contact spreadsheet to Derek, Callie and John
