@@ -34,3 +34,8 @@ blocks: []
 ### 2026-12-16 (Connor, chat)
 - Connor: ask Callie. Text drafted in chat, not sent
 - 9:20–11:19 AM · John sent a text promoting this week's cocoa bar; Connor had confirmed it's on [200812–200814]
+
+### 2026-12-17 (text, agent-hub-visit-local)
+- 12/16 12:44 PM · Connor (ME) asked Callie if she can still help with cocoa this weekend [200820]; no reply from Callie yet in this window
+- Same text: Connor is lining up a cleanup volunteer → [[Trackers/Actions/Connor - Line up a cleanup volunteer for the 12-20 Sunday Night cocoa]]
+[Source: Text, Callie Taylor, rowid 200820]

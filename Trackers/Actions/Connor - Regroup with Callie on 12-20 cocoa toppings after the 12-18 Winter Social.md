@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-10
 deadline: 2026-12-20
 needs_by: 2026-12-19
-last_mentioned: "2026-12-10"
+last_mentioned: "2026-12-16"
 source: "Text from Callie Taylor, 2026-12-10"
 projects:
   - "Sunday Night Launch"
@@ -29,3 +29,7 @@ blocks: []
 - Callie: can't do 12/13; will help Sky with cocoa 12/20; has 12/18 leftovers [200366 THEM]
 - Connor: we've got 12/13; cocoa on for 12/20; regroup on toppings after 12/18 [200367 ME]
 [Source: iMessage, Callie Taylor, 2026-12-10]
+
+### 2026-12-17 (text, agent-hub-visit-local)
+- 12/16 12:44 PM · Connor (ME) asked Callie if she can still help with cocoa this weekend [200820]; no reply yet. Toppings not discussed
+[Source: Text, Callie Taylor, rowid 200820]

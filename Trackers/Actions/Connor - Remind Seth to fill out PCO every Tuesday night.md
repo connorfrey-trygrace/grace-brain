@@ -106,3 +106,9 @@ blocks: []
 ### 2026-12-16 (Connor, chat)
 - Connor: make the following-week reminder unmissable → weekly Outlook series created (no attendees)
 - 12:20 PM · Connor asked Seth for Sunday's set list [200819 ME]; JeanPaul asked for the songs at the same time [200817 THEM]. No reply yet
+
+### 2026-12-17 (text, agent-hub-visit-local)
+- 12/16 2:13 PM · Seth (THEM): 12/20 set not in yet, will be shortly [200826]; 4:41 PM Connor (ME) thanked him [200829]
+- 12/16 4:47 PM · Connor (ME) told Brian Parker, who had asked for Sunday's songs, that they have them now [200817, 200830]. PCO not checked in this run
+- Correction: the 12:20 PM songs question logged above [200817] came from Brian Parker, not JeanPaul
+[Source: Text, Seth Addison / Brian Parker, rowids 200817–200831]
