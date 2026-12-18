@@ -1,12 +1,12 @@
 ---
 name: "☕ Connor: Regroup with Callie on 12/20 cocoa toppings after the 12/18 Winter Social"
-status: active
+status: closure-candidate
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-10
 deadline: 2026-12-20
 needs_by: 2026-12-19
-last_mentioned: "2026-12-17"
+last_mentioned: "2026-12-18"
 source: "Text from Callie Taylor, 2026-12-10"
 projects:
   - "Sunday Night Launch"
@@ -37,3 +37,8 @@ blocks: []
 ### 2026-12-17 (text, quick refresh)
 - 11:10 AM · Callie may have leftover cocoa supplies from the Winter Social; will say what's left [200883 THEM]
 [Source: Text, Callie Taylor, rowid 200883]
+
+### 2026-12-18 (text, agent-hub-visit-local)
+- 12:12 AM · Sky (group w/ Connor + Callie) listed toppings on hand; only whipped cream needs a refresh; Jennifer lending peppermint syrup [200960 THEM]
+- Closure candidate: toppings question answered by Sky. Verify: Connor agrees nothing else to buy beyond whipped cream
+[Source: Text, Skylar Frey (group chat), rowid 200960]

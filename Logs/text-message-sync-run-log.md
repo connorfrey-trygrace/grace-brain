@@ -540,3 +540,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-17 13:03 ET | quick refresh: rowid 200854→200912 | 43 in scope | findings 2, folded 2 (Callie: yes to 12/20 cocoa, leftover supplies) | 0 closure candidates | OK | elapsed 5m
 
 - 2026-12-18 04:26 ET | agent-hub-visit-local: rowid 200912→200939 | 25 in scope | findings 2, folded 2 (JP: PCO blank for 12/20; Connor asked Seth to send JP equipment) | 0 closure candidates | OK | elapsed 4m
+
+- 2026-12-18 14:58 ET | agent-hub-visit-local: rowid 200939→200975 | 33 in scope | findings 1, folded 2 (Sky in cocoa group: mid-service timing + toppings for 12/20) | 2 closure candidates | 1 unresolved (703-890-2222, personal) | OK | elapsed 4m

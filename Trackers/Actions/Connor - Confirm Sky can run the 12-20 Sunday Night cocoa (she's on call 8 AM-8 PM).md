@@ -1,12 +1,12 @@
 ---
 name: "☕ Connor: Confirm Sky can run the 12/20 Sunday Night cocoa (she's on call 8 AM-8 PM)"
-status: active
+status: closure-candidate
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-13
 deadline: 2026-12-18
 needs_by: none
-last_mentioned: "2026-12-17"
+last_mentioned: "2026-12-18"
 source: "Agent Hub task G-143, added by Personal Claude 2026-12-13"
 projects:
   - "Sunday Night Launch"
@@ -45,3 +45,8 @@ blocks: []
 - 11:10 AM · Callie can still help 12/20; asks what times help most [200882 THEM]
 - No reply from Connor yet
 [Source: Text, Callie Taylor, rowid 200882]
+
+### 2026-12-18 (text, agent-hub-visit-local)
+- 12:12 AM · Sky (group w/ Connor + Callie) briefed Callie: cocoa moves mid-service (between message and QOTN), 3 carafes + toppings; asked Callie to keep them posted on availability [200960–200961 THEM]
+- Closure candidate: Sky is running 12/20 cocoa and gave Callie the timing. Verify: Callie's arrival time settled
+[Source: Text, Skylar Frey (group chat), rowids 200960–200961]
