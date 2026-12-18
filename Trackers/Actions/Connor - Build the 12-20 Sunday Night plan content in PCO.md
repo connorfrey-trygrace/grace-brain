@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-10
 deadline: 2026-12-16
 needs_by: 2026-12-16
-last_mentioned: "2026-12-17"
+last_mentioned: "2026-12-18"
 source: "Weekly Sunday Night PCO cadence; John's 12/20 outline (Outlook \"Dec. 20-OUTLINE\", 2026-12-10)"
 projects:
   - "Sunday Night Launch"
@@ -70,3 +70,8 @@ blocks: []
 - PCO Worship header still has no songs under it. Seth (Acoustic Guitar) and JeanPaul (Audio) both confirmed; no other band scheduled
 - No Seth/JeanPaul handoff visible in Connor's texts or email since 12/10; loops and soundcheck time not stated. Text drafted for Connor, not sent
 [Source: PCO 1804248/93289804; Outlook, "12/20 Setlist - Advent", 2026-12-16; iMessage rowids 200819-200829]
+
+### 2026-12-18 (text, agent-hub-visit-local)
+- 12/17 5:55 PM · JeanPaul (THEM): PCO blank on his end for 12/20, asked if anything special [200916]; 5:58 PM Connor (ME): "2 hosts" [200928]
+- 12/17 5:58 PM · Connor (ME) asked Seth to tell JeanPaul the equipment for Sunday [200936]; no reply from Seth in this window. PCO not checked in this run
+[Source: Text, JeanPaul Tauler / Seth Addison, rowids 200916–200936]
