@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-12-11
 deadline: none
 needs_by: none
-last_mentioned: "2026-12-12"
+last_mentioned: "2026-12-18"
 flagged: "weekly-synthesis scheduler heartbeat 2026-12-11: cloud 5am routine fired 12/10 and 12/11 but neither run reached main; both pushed to cloud/ fallback branches after merge conflicts"
 source: "[[Workflows/weekly-synthesis]] scheduler heartbeat, 2026-12-11"
 projects: []
@@ -17,6 +17,10 @@ blocked_by: []
 blocks: []
 ---
 # 🤖 Connor: Fix the cloud 5am clone starting from a stale main (12/10, 12/11 stranded)
+
+---
+
+> 📓 **Earlier history: [[Trackers/Action-Logs/Connor - Fix the cloud 5am clone starting from a stale main (12-10, 12-11 stranded)-Log]]** — 3 dated entries moved there 2026-12-18 so this note stays cheap to read on every sync run. **Not read on a normal run.** The 2 newest entries are kept below; anything that changes *current* state still gets folded into the fields and bullets above, not left only in the log.
 
 - [ ] Decide whether to merge `origin/cloud/2026-12-10-5am` and `origin/cloud/2026-12-11-5am` into main (or drop them as already covered).
 - [ ] Fix the routine's Step 1.0 so it never works from a stale local `main`.
@@ -30,16 +34,11 @@ blocks: []
 - **Notes**: this job didn't merge anything or edit the routine (ask-first).
 - **Blocked by**: none · **Blocks**: trusting cloud-run output
 
-### 2026-12-12 (cloud 5am)
-- This run's clone started on `main` at origin/main tip (5306869), clean — no stale-main symptom today; routine prompt not yet changed
-
-### 2026-12-13 (cloud 5am)
-- Run began on detached HEAD at origin/main tip while local main sat at 5306869; fetch + checkout main + ff-merge was enough. No stranded commits
-
-### 2026-12-14 (cloud 5am)
-- Clone again detached HEAD with stale local main/origin refs; HEAD was current. `git fetch` + `checkout -B main origin/main` fixed it; no conflict
-
 ### 2026-12-17 (quick refresh)
 - Stranded again: today's 5 AM run is only on `cloud/2026-12-17-5am` (commit 10:05 UTC), built from a 12/15 04:37 base, two days stale
 - Every email finding in it is now on main through this refresh; nothing merged
 - Yesterday's 12/16 run did land on main, so the fault is intermittent
+
+### 2026-12-18 (weekly-synthesis heartbeat)
+- Week 12/12–12/18: cloud 5am lines on main for 12/12, 12/13, 12/14, 12/15, 12/16, 12/18; 12/17 stranded on `cloud/2026-12-17-5am` (parent 12/15 04:37, same stale-main cause). Intermittent, ~1 in 7 this week
+- Routine prompt still unchanged (Tier 2, Connor's call); runs that self-healed did so by running the fetch + `checkout -B` by hand. Nothing merged here
