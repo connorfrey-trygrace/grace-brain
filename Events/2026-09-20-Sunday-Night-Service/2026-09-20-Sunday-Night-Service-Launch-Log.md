@@ -810,3 +810,4 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-12-16 12:31 PM (PCO) · 1/3 plan 93638916 built from empty: 14 items, pizza + Revelation survey in Host - Announcements + Host - Close; CM blocks pass cm-fit, order verified. Slide and booth note 1.3.27 shipped
 - 2026-12-16 12:05 PM (email) · Derek to all staff, "Keeping Grace Safe for Everyone Policy": staff or security may ask anyone disruptive or making others uncomfortable to stop, and to leave if they don't; includes a two-line script
 - 2026-12-17 (email + text) · 1/3 pizza: Callie takes pizza + drinks, Connor prints the surveys; Heather wants the slide's "g" logo swapped. 12/20 cocoa: Callie can help, asks what time [200882 THEM]
+- 2026-12-17 1:38 PM (email, sent) · Connor to Callie on Pizza + Revelation: all sounds great, Connor does the printing, trusts Callie's pizza split
