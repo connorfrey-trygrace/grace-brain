@@ -10,26 +10,27 @@ F = (W / "assets/fonts").as_uri()
 PHOTO = (HERE / "assets/pizza-oven-fire.jpg").as_uri()
 ICON = (W / "assets/brand/GC_Icon_White_RGB.png").as_uri()
 
-# (month, day, title, optional note, pizza?)
+# (month, day, title, optional note, kind, optional tag pill)
 EVENTS = [
-    ("JAN", "3",  "Pizza + Revelation", "", "pz"),
+    ("JAN", "3",  "Pizza + Revelation", "", "pz", ""),
     ("JAN", "10", "Bible Lab", "", "lab"),
     ("JAN", "17", "Curiosity Dinner", "By registration", "din"),
     ("JAN", "24", "Country Night at Inspira", "", ""),
     ("JAN", "31", "Bible Lab", "", "lab"),
-    ("FEB", "7",  "Pizza + Draw the Beast", "", "pz"),
+    ("FEB", "7",  "Pizza + Revelation", "", "pz", "Game Night"),
     ("FEB", "14", "Super Bowl Party", "Service at 5 PM", ""),
-    ("FEB", "21", "Pizza + Game Night", "", "pz"),
+    ("FEB", "21", "Pizza + Revelation", "", "pz", "Draw the Beast"),
     ("FEB", "28", "Curiosity Dinner", "By registration", "din"),
     ("MAR", "7",  "Bible Lab", "", "lab"),
     ("MAR", "14", "Curiosity Dinner", "By registration", "din"),
-    ("MAR", "21", "Pizza + Trivia", "Palm Sunday", "pz"),
+    ("MAR", "21", "Pizza + Revelation", "Palm Sunday", "pz", "Trivia"),
 ]
 
-def card(m, n, t, note, pz):
+def card(m, n, t, note, pz, tag=""):
     cls = "nt reg" if note == "By registration" else "nt"
     nt = f'<span class="{cls}">{note}</span>' if note else ''
-    return f'<div class="c {pz}"><div class=dt><span class=m>{m}</span><span class=n>{n}</span></div><div class=tt>{t}{nt}</div></div>'
+    tg = f'<span class="nt tag">{tag}</span>' if tag else ''
+    return f'<div class="c {pz}"><div class=dt><span class=m>{m}</span><span class=n>{n}</span></div><div class=tt>{t}{tg}{nt}</div></div>'
 
 def cards(evs): return "".join(card(*e) for e in evs)
 
@@ -46,6 +47,7 @@ h1{{font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:-.01
 .pz .dt{{background:#2F97A0}} .lab .dt{{background:#E3E3E3;color:#1C3B6B}} .din .dt{{background:#ABABAB;color:#1C3B6B}}
 .m{{font-weight:900;letter-spacing:.14em}} .n{{font-weight:900;line-height:1}}
 .tt{{font-weight:900;line-height:1.05}} .nt{{display:block;font-weight:700;opacity:.75}}
+.tt .tag{{opacity:1;font-weight:900;color:#fff;background:#2F97A0;border-radius:999px;padding:4px 16px 6px;vertical-align:middle;letter-spacing:.02em}}
 .tt .reg{{opacity:1;font-weight:900;color:#1C3B6B;background:#ABABAB;border-radius:999px;padding:4px 16px 6px;vertical-align:middle;letter-spacing:.02em}}
 .ft{{font-weight:900;line-height:1.15}}
 img.g{{position:absolute;display:block}}

@@ -17,7 +17,7 @@ sources: "Connor, chat 2026-12-20; template = [[Events/2026-09-20-Sunday-Night-S
 ## Shared values (all three nights)
 | Field | Value |
 |---|---|
-| Event Name | per night: **Pizza + Draw the Beast** / **Pizza + Game Night** / **Pizza + Trivia** |
+| Event Name | **Pizza + Revelation: Game Night** (2/7) / **Pizza + Revelation: Draw the Beast** (2/21) / **Pizza + Revelation: Trivia** (all four nights are "Pizza + Revelation"; the activity is a tag after it, per Connor 12/20) |
 | Time | **7:15 PM – 8:00 PM** |
 | Location | Grace, auditorium (back) |
 | Registration | *(blank, no registration)* |
@@ -30,19 +30,19 @@ sources: "Connor, chat 2026-12-20; template = [[Events/2026-09-20-Sunday-Night-S
 ## Per night
 | # | Date | Note |
 |---|---|---|
-| P1 | **Sun 2/7/2027** | Mid-Revelation series · **Hook: Draw the Beast** (Connor, 12/20; night assignment swappable with P2) |
-| P2 | **Sun 2/21/2027** | Week after Super Bowl Sunday · **Hook: Game Night** (Connor, 12/20) |
+| P1 | **Sun 2/7/2027** | Mid-Revelation series · **Hook: Game Night** (Connor, 12/20; swapped from Draw the Beast 12/20) |
+| P2 | **Sun 2/21/2027** | Week after Antichrist Sunday (Rev 12–13, where the beasts appear) · **Hook: Draw the Beast** (Connor, 12/20; swapped from Game Night) |
 | P3 | **Sun 3/21/2027** | Palm Sunday, last week of the Revelation series · **Hook: trivia** (Connor, 12/20) |
 
 ## Event names, Promotional Blurbs / Rock short descriptions (one per night)
 
-**P1 — Pizza + Draw the Beast (2/7):** Revelation is full of creatures that are hard to picture, so let's try. Stay after the 6 PM Sunday evening service on February 7 for pizza and drinks in the back of the auditorium. We'll read a description straight from the text, and you sketch what you see. No art skills needed. No sign-up. Just come, and bring a friend!
+**P1 — Pizza + Revelation: Game Night (2/7):** Stay after the 6 PM Sunday evening service on February 7 for pizza, drinks and games in the back of the auditorium. Grab a table, pick a game and meet some new people. No sign-up. Just come, and bring a friend!
 
-**P2 — Pizza + Game Night (2/21):** Stay after the 6 PM Sunday evening service on February 21 for pizza, drinks and games in the back of the auditorium. Grab a table, pick a game and meet some new people. No sign-up. Just come, and bring a friend!
+**P2 — Pizza + Revelation: Draw the Beast (2/21):** Revelation is full of creatures that are hard to picture, so let's try. Stay after the 6 PM Sunday evening service on February 21 for pizza and drinks in the back of the auditorium. We'll read a description straight from the text, and you sketch what you see. No art skills needed. No sign-up. Just come, and bring a friend!
 
-**P3 — Pizza + Trivia (3/21):** Our Revelation series wraps up on Palm Sunday, March 21. Stay after the 6 PM Sunday evening service for pizza, drinks and Revelation trivia in the back of the auditorium. Prizes for the top table. No sign-up. Just come, and bring a friend!
+**P3 — Pizza + Revelation: Trivia (3/21):** Our Revelation series wraps up on Palm Sunday, March 21. Stay after the 6 PM Sunday evening service for pizza, drinks and Revelation trivia in the back of the auditorium. Prizes for the top table. No sign-up. Just come, and bring a friend!
 
-**Supplies (Connor/Callie, not on the forms):** P1 paper + markers on every table; P2 board/card games; P3 question set + prize.
+**Supplies (Connor/Callie, not on the forms):** P1 board/card games; P2 paper + markers on every table; P3 question set + prize.
 
 ## Comms Additional Details (each)
 Follows the 6 PM Sunday evening service, in the back of the auditorium. No registration. The ask is promotion: social, website and the weekly email.
@@ -55,7 +55,7 @@ For Callie: can you take the food and drinks?
 No registration link needed. This follows the 6 PM service, so the room is already in use.
 
 ## Open before submitting
-- Hooks set 12/20 (Connor): 2/7 Draw the Beast, 2/21 Game Night, 3/21 Trivia. 2/7 vs 2/21 assignment was Claude's default, so swap if wanted. Ruled out: Q&A (sermons cover it), taste test, topping bracket, craft night (too much).
+- Hooks set 12/20 (Connor): 2/7 Game Night, 2/21 Draw the Beast, 3/21 Trivia (Connor swapped 2/7 and 2/21 on 12/20 after reviewing John's sermon road map). Ruled out: Q&A (sermons cover it), taste test, topping bracket, craft night (too much).
 - Draw the Beast: which passage (e.g. Rev 4 living creatures, Rev 13 beast, Daniel 7) should match where John is in the series that week.
 - 3/21 "prizes for the top table" is new. Drop it if there's no prize.
 - Partiful: all four created 12/20 (links below). These links can go in the Comms Registration field.
@@ -71,6 +71,6 @@ No registration link needed. This follows the 6 PM service, so the room is alrea
 
 ## Partiful (created 2026-12-20, Connor's account, Private/link-only, 7:15–8:00 PM, Grace Community Church 4238 Wilson Blvd — Auditorium (back), cover = spring-dates slide)
 - 1/3 Pizza + Revelation: https://partiful.com/e/gljxnZGyPSXs5z5UULqT
-- 2/7 Pizza + Draw the Beast: https://partiful.com/e/pfCl08No8RBAwFDrwiAU
-- 2/21 Pizza + Game Night: https://partiful.com/e/AyufT5bXzHERvMQBaoog
-- 3/21 Pizza + Trivia: https://partiful.com/e/G1OGmYo9kFMyr7IS6d7o (no prize promised on Partiful)
+- 2/7 Pizza + Revelation: Game Night: https://partiful.com/e/pfCl08No8RBAwFDrwiAU
+- 2/21 Pizza + Revelation: Draw the Beast: https://partiful.com/e/AyufT5bXzHERvMQBaoog
+- 3/21 Pizza + Revelation: Trivia: https://partiful.com/e/G1OGmYo9kFMyr7IS6d7o (no prize promised on Partiful)
