@@ -16,6 +16,7 @@ people:
   - "[[People/Michael Vacca]]"
 blocked_by: []
 blocks: []
+flagged: "2026-12-19 — reason: past deadline by 3 days (advent reader + worship songs still open as of 12/17; service is 12/20)"
 ---
 # 📋 Connor: Build the 12-20 Sunday Night plan content in PCO
 
@@ -75,3 +76,6 @@ blocks: []
 - 12/17 5:55 PM · JeanPaul (THEM): PCO blank on his end for 12/20, asked if anything special [200916]; 5:58 PM Connor (ME): "2 hosts" [200928]
 - 12/17 5:58 PM · Connor (ME) asked Seth to tell JeanPaul the equipment for Sunday [200936]; no reply from Seth in this window. PCO not checked in this run
 [Source: Text, JeanPaul Tauler / Seth Addison, rowids 200916–200936]
+
+### 2026-12-19 (quick refresh, sweep)
+- Step 3: flagged, past deadline by 3 days; next: check PCO 12/20 for songs + advent reader

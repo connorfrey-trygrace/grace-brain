@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-17
 deadline: 2026-12-20
 needs_by: none
-last_mentioned: "2026-12-16"
+last_mentioned: "2026-12-19"
 source: "Text from Connor to Callie Taylor, 2026-12-16"
 projects:
   - "Sunday Night Launch"
@@ -30,3 +30,7 @@ blocks: []
 - 12/15 9:03 AM · Connor (ME) raised evening cleanup on refreshment nights and asking for volunteers [200760]
 - 12/16 12:44 PM · Connor (ME) told Callie he's working on lining up a cleanup volunteer [200820]
 [Source: Text, Callie Taylor, rowid 200820; Text, Derek Adye, rowid 200760]
+
+### 2026-12-19 (text, quick refresh)
+- 9:46 AM · Callie out for 12/20 [201059 THEM], so the night is one helper thinner. No cleanup volunteer found in texts yet
+[Source: Text, Callie Taylor (group chat), rowid 201059]

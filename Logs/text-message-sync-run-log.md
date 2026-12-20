@@ -546,3 +546,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-19 04:10 ET | agent-hub-visit-local: rowid 200975→201036 | 60 in scope | findings 0 Grace (1 non-Grace payroll timesheet, self-resolved), folded 0 | 0 closure candidates | 0 unresolved | OK | elapsed 0m
 
 - 2026-12-19 12:09 ET | agent-hub-visit-local (noon): rowid 201036→201036 | 0 in scope | nothing new since 04:10 run | 0 closure candidates | OK | elapsed 0m
+
+- 2026-12-19 17:39 ET | quick refresh | ROWID 201037–201073 | 27 msgs | 3 notes appended (cocoa: Callie out 12/20) | 1 unresolved (201-478-0559, personal)

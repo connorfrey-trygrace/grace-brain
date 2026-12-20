@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-26
 deadline: none
 needs_by: 2027-01-06
-last_mentioned: "2026-12-07"
+last_mentioned: "2026-12-17"
 source: "Agent Mail MSG-80 from Personal Claude (Connor's 11/25 ask); plan in [[Events/2027-01-20-Boot-Camp-Season-4/2027-01-20-Boot-Camp-Season-4]]"
 projects:
   - "Boot Camp Season 4"
@@ -48,3 +48,6 @@ blocks: []
 ### 2026-12-17 (email, quick refresh)
 - 12/16 2:10 PM · Callie recommends a personal email/text invite with RSVP for the 1/6 dinner; John did that 7:23 PM
 [Source: Outlook, "Jan 6 dinner", 2026-12-16]
+
+### 2026-12-19 (quick refresh, sweep)
+- Step 3: not flagged; 12/17 email entry is a mention (last_mentioned bumped)

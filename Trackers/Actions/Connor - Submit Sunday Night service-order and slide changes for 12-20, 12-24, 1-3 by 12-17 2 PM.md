@@ -16,6 +16,7 @@ people:
 workstream: "Sunday Service (weekly)"
 blocked_by: []
 blocks: []
+flagged: "2026-12-19 — reason: past deadline by 2 days (1/3 box open; no note to Brian seen in Sent)"
 ---
 # 🖥️ Connor: Submit Sunday Night service-order and slide changes for 12/20, 12/24, 1/3 by 12/17 2 PM
 
@@ -46,3 +47,6 @@ blocks: []
 - 1:00 PM · PCO 1/3: QOTN + answer empty, no songs, message has title + Daniel 1 only
 - No note to Brian seen in Sent
 [Source: Outlook; PCO 93289804, 93638916]
+
+### 2026-12-19 (quick refresh, sweep)
+- Step 3: flagged, Brian's 12/17 2 PM cutoff passed with the 1/3 box open

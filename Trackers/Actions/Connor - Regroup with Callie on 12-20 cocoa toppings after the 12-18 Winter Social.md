@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-10
 deadline: 2026-12-20
 needs_by: 2026-12-19
-last_mentioned: "2026-12-18"
+last_mentioned: "2026-12-19"
 source: "Text from Callie Taylor, 2026-12-10"
 projects:
   - "Sunday Night Launch"
@@ -42,3 +42,7 @@ blocks: []
 - 12:12 AM · Sky (group w/ Connor + Callie) listed toppings on hand; only whipped cream needs a refresh; Jennifer lending peppermint syrup [200960 THEM]
 - Closure candidate: toppings question answered by Sky. Verify: Connor agrees nothing else to buy beyond whipped cream
 [Source: Text, Skylar Frey (group chat), rowid 200960]
+
+### 2026-12-19 (text, quick refresh)
+- 9:46 AM · Callie can't make 12/20 [201059 THEM]. Her Winter Social leftovers never confirmed; whipped cream still the only known restock
+[Source: Text, Callie Taylor (group chat), rowid 201059]

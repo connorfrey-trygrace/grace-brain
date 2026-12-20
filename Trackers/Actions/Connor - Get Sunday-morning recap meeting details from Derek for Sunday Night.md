@@ -1,11 +1,10 @@
 ---
 name: "🔁 Connor: Get Sunday-morning recap meeting details from Derek for Sunday Night"
-status: waiting-on
+status: active
 priority: P3
 owner: "Connor Frey"
 added: 2026-12-07
 deadline:
-waiting_on: "Brian Parker since 2026-12-09 — standing Tuesday recap agenda"
 last_mentioned: "2026-12-10"
 source: "Text from Seth Addison, 2026-12-06"
 projects:
@@ -22,7 +21,7 @@ blocks: []
 
 - [ ] Ask Derek how the Tuesday Sunday-morning recap works; propose a Sunday Night version (or ask Seth what needs to be conveyed to whom).
 
-- **Status**: Waiting on Brian (12/9) — Derek says Brian runs the Tuesday recap. Title still names Derek; retitle is Connor's call.
+- **Status**: Active (12/19 sweep) — awaited Brian on the Tuesday recap agenda since 12/9; text him again. Derek says Brian runs the Tuesday recap. Title still names Derek; retitle is Connor's call.
 - **Notes**: Last Sunday Night recap was the first-night recap in September [200053 ME].
 
 ### 2026-12-07 (agent-hub-visit-local, text) — created
@@ -39,3 +38,6 @@ blocks: []
 ### 2026-12-10 (quick refresh, text)
 - 9:48 AM · Connor told Seth he's still waiting on Brian for the agenda [200344 ME]
 [Source: iMessage, Seth Addison, 2026-12-10]
+
+### 2026-12-19 (quick refresh, sweep)
+- Step 3: awaited Brian 10 days since 12/9 ask, no response → active. Next: text Brian again for the Tuesday recap agenda

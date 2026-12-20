@@ -15,6 +15,7 @@ people:
   - "[[People/John Slye]]"
 blocked_by: []
 blocks: []
+flagged: "2026-12-19 — reason: no follow-up in 12 days"
 ---
 # 🥾 Connor: Prepare Boot Camp Season 4 leader guide and reminder emails
 
@@ -37,3 +38,6 @@ blocks: []
 - Connor: will draft his points and review them with John before 1/6
 - Flag cleared (mentioned)
 [Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]]
+
+### 2026-12-19 (quick refresh, sweep)
+- Step 3: flagged, 12 days quiet (needs_by 1/13)

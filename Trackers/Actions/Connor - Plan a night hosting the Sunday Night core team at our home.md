@@ -1,12 +1,11 @@
 ---
 name: "💬 Connor: Plan a night hosting the Sunday Night core team at our home"
-status: waiting-on
+status: active
 priority: P1
 owner: "Connor"
 added: 2026-11-19
 deadline: 2026-12-12
 needs_by: none
-waiting_on: "Skylar Frey since 2026-12-09 — confirming Sat 1/30"
 last_mentioned: "2026-12-08"
 source: "Agent Hub Grace Tasks #85 (added by Personal Claude at Connor's request)"
 projects:
@@ -53,3 +52,6 @@ blocks: []
 
 ### 2026-12-09 (Connor, chat)
 - Still pending Sky's answer on 1/30. Keep live
+
+### 2026-12-19 (quick refresh, sweep)
+- Step 3: awaited Sky 10 days on Sat 1/30, no answer in vault → active. Next: confirm 1/30 with Sky
