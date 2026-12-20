@@ -1,12 +1,13 @@
 ---
 name: "☕ Connor: Regroup with Callie on 12/20 cocoa toppings after the 12/18 Winter Social"
-status: closure-candidate
+status: completed
+resolved: 2026-12-20
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-10
 deadline: 2026-12-20
 needs_by: 2026-12-19
-last_mentioned: "2026-12-19"
+last_mentioned: "2026-12-20"
 source: "Text from Callie Taylor, 2026-12-10"
 projects:
   - "Sunday Night Launch"
@@ -19,6 +20,8 @@ blocked_by: []
 blocks: []
 ---
 # ☕ Connor: Regroup with Callie on 12/20 cocoa toppings after the 12/18 Winter Social
+
+- **Status**: **Closed 2026-12-20** — dismissed by Connor; Callie out 12/20.
 
 - [ ] Text Callie which toppings are left from 12/13 + 12/18 and what 12/20 still needs 📅 2026-12-19
 
@@ -46,3 +49,6 @@ blocks: []
 ### 2026-12-19 (text, quick refresh)
 - 9:46 AM · Callie can't make 12/20 [201059 THEM]. Her Winter Social leftovers never confirmed; whipped cream still the only known restock
 [Source: Text, Callie Taylor (group chat), rowid 201059]
+
+### 2026-12-20 (Connor, chat)
+- Connor: closed

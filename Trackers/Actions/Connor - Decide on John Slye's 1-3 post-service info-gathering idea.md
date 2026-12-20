@@ -28,8 +28,8 @@ blocks: []
 - [ ] Pens for the survey: not mentioned in Callie's yes
 - [ ] Connor: print 100 copies of the survey PDF before 1/3
 - [x] Send Callie the survey PDF: not needed, Connor prints (12/17)
-- [ ] Reply to Heather: swap the slide's "g" logo for Heather's file (or drop it), and say how the questions get collected
-- [ ] Second copy of the slide for the Sunday-morning slideshow, with a time or "after Sunday Night Service"
+- [ ] Reply to Heather: swap the slide's "g" logo for Heather's file (or drop it), and say how the questions get collected. 12/20: revised slide built with her icon + dates/time ("Pizza and Revelation - Spring Dates.png"); reply not sent
+- [x] Second copy of the slide for the Sunday-morning slideshow, with a time or "after Sunday Night Service" (12/20: same spring-dates slide carries both)
 - [x] Fold the pizza + survey announcement into the 1/3 service order (PCO plan 93638916, 12/16)
 - [x] Submit the comms request: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Comms-Request]] (12/16)
 

@@ -1,0 +1,31 @@
+---
+name: "🍕 Connor: Submit Rock + comms requests for 2-7, 2-21, 3-21 Sunday Night pizza"
+status: active
+priority: P2
+owner: "Connor"
+added: 2026-12-20
+deadline: none
+needs_by: 2027-01-24
+last_mentioned: "2026-12-20"
+source: "Connor, chat 2026-12-20 — \"lets plan on pizza for 2/7, 2/21, and 3/21\" (open Sundays in the spring calendar)"
+workstream: "Sunday Night"
+projects:
+  - "Sunday Night Launch"
+people:
+  - "[[People/Connor Frey]]"
+  - "[[People/Callie Taylor]]"
+blocked_by: []
+blocks: []
+---
+# 🍕 Connor: Submit Rock + comms requests for 2-7, 2-21, 3-21 Sunday Night pizza
+
+Pizza after the 6 PM service on three otherwise-open Sundays: **2/7, 2/21, 3/21** (3/21 = Palm Sunday, last week of the Revelation series).
+
+- [x] Decide format per night (12/20): 1/3 template + a hook each: 2/7 Draw the Beast, 2/21 Game Night, 3/21 Trivia
+- [ ] Partiful events for all four pizza nights, 1/3 included (Connor's account; needs his OK before creating)
+- [ ] Gather supplies: paper + markers (2/7), games (2/21), trivia questions + prize (3/21)
+- [x] Draft Rock event request + comms request for each (2026-12-20): [[Events/2026-09-20-Sunday-Night-Service/2026-12-20-Spring-Pizza-Nights-Requests-Draft]]. Modeled on [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Event-Request]] and [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Comms-Request]] (per [[Workflows/rock-event-request]])
+- [ ] Submit on Connor's clearance
+
+- **needs_by** is a guess (~2 weeks before 2/7 for Callie's food order); adjust if comms lead time differs.
+- Added to [[Trackers/Milestones]] 2026-12-20.

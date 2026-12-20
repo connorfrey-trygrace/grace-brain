@@ -23,11 +23,14 @@
 | 2027-01-24 | Inspira night | Inspira |
 | 2027-01-30 | Church-wide text blast before Bible Lab #2 (tentative, Sat AM) | Bible Labs |
 | 2027-01-31 | Bible Lab #2 | Bible Labs |
+| 2027-02-07 | Pizza after the evening service (planned 12/20; Rock + comms requests not yet submitted) | Sunday Service (weekly) |
 | 2027-02-10 | Ash Wednesday (no Boot Camp) · idea: Boot Camp leader pairs serve ashes | Boot Camp |
 | 2027-02-14 | Super Bowl Sunday Night + party (normal service at 5 PM, party at 6 PM; Callie leads) | Off-ramps |
+| 2027-02-21 | Pizza after the evening service (planned 12/20; Rock + comms requests not yet submitted) | Sunday Service (weekly) |
 | 2027-02-28 | Curiosity Dinner #3 | Curiosity Dinners |
 | 2027-03-06 | Church-wide text blast before Bible Lab #3 (tentative, Sat AM) | Bible Labs |
 | 2027-03-07 | Bible Lab #3 | Bible Labs |
 | 2027-03-14 | Curiosity Dinner #4 | Curiosity Dinners |
 | 2027-03-17 | Boot Camp S4 week 8 — room booked only through 3/10? | Boot Camp |
+| 2027-03-21 | Palm Sunday, end of Revelation series · Pizza after the evening service (planned 12/20; Rock + comms requests not yet submitted) | Sunday Service (weekly) |
 | 2027-03-28 | Easter | Sunday Service (weekly) |

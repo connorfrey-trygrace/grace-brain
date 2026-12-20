@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-09
 deadline: 2026-12-20
 needs_by: none
-last_mentioned: "2026-12-19"
+last_mentioned: "2026-12-20"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
 projects:
   - "Sunday Night Launch"
@@ -25,12 +25,13 @@ blocks: []
 - [x] Send PCO schedule requests for 11/15, 11/22, 11/29: Connection (hosts), Captain, Greeters, Band
 - [x] Run **`snl-extend-plans`** ("Run now") again — done 11/27: runway → 2/14/27
 - [x] Fill 11/29 host + Captain 11/29–12/13 — Connor himself (scheduled confirmed in PCO 11/27)
-- [ ] Fill 12/20 Captain, Slides, Greeters 8, Ushers 2; 1/3 + 1/10 entire roster (0 scheduled each)
+- [x] 12/20: running lean (Connor, 12/20)
+- [ ] Fill 1/3 + 1/10 entire roster (0 scheduled each)
 
 - **Priority rationale**: 12/20 is 6 days out with 11 open; 1/3 and 1/10 have nobody scheduled.
 - **Deadline rationale**: 12/20 is the next under-staffed Sunday.
 - **Needs-by rationale**: requests out by Wed so volunteers can confirm before Sunday.
-- **Status**: Active 12/14 — runway healthy (2/14/27, 8.9 wks); open gaps 12/20, 1/3, 1/10 (see 12/14 entry). Standing note for the weekly `snl-week-ahead` check; supersedes [[Archive/Actions/Connor - Schedule Sunday Night volunteers for 10-18 onward]] (completed 11/7). Update this note weekly; don't mint a new one.
+- **Status**: Active 12/20 — 12/20 running lean by Connor's call; open gaps 1/3 and 1/10. Standing note for the weekly `snl-week-ahead` check; supersedes [[Archive/Actions/Connor - Schedule Sunday Night volunteers for 10-18 onward]] (completed 11/7). Update this note weekly; don't mint a new one.
 - **Notes**: Set Up / Breakdown / Events teams are out of scope (Connor, 10/28). PCO read tool gives plan-level `needed_positions_count` only, not per team. Host blockouts: [[Trackers/Actions/Sunday Night hosts - Enter blockouts through November in PCO]].
 - **Blocked by**: none
 
@@ -54,3 +55,6 @@ blocks: []
 ### 2026-12-20 (text, agent-hub-visit-local)
 - 12/19 8:43 PM · Simba (THEM) out for 12/20 host [201083]; Connor (ME) agreed to cover [201084] → [[Trackers/Actions/Connor - Cover Simba's 12-20 Sunday Night host slot]]
 [Source: Text, Simba Kanjanda, rowids 201083–201084]
+
+### 2026-12-20 (Connor, chat)
+- Connor: 12/20 runs lean, OK. Open gaps now 1/3 and 1/10

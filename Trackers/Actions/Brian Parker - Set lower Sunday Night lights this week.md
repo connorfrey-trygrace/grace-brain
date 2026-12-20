@@ -1,12 +1,13 @@
 ---
 name: "💡 Brian Parker: Set lower Sunday Night lights (auditorium worship setting + dimmer lobby preset)"
-status: active
+status: waiting-on
+waiting_on: "House Right since 2026-12-20 — Brian waiting to hear back; not ready for 12/20"
 priority: P1
 owner: "Brian Parker"
 added: 2026-11-18
 deadline: 2026-11-22
 needs_by: none
-last_mentioned: 2026-11-29
+last_mentioned: "2026-12-20"
 source: "Email, \"Sunday Night/Claude Powow\", Brian Parker 2026-11-18 12:27 PM"
 projects:
   - "Sunday Night Launch"
@@ -20,6 +21,8 @@ flagged: ""
 ---
 
 # 💡 Brian Parker: Set lower Sunday Night lights (auditorium worship setting + dimmer lobby preset)
+
+- **Status**: Waiting on House Right (via Brian) since 12/20 — not ready for 12/20.
 
 - [ ] Brian sets a separate, dimmer auditorium worship setting (not overriding preset 8; light-board cue OK) and lowers the dimmest lobby preset.
 
@@ -45,3 +48,6 @@ flagged: ""
 
 ### 2026-12-19 (quick refresh, sweep)
 - Step 3: awaited Brian 21 days, no response → active. Next: text Brian whether the lower-light preset is set for Sun 12/20
+
+### 2026-12-20 (Connor, chat)
+- Connor: won't be ready for 12/20; waiting to hear from House Right → waiting-on

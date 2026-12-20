@@ -24,7 +24,7 @@ blocks: []
 - **Status**: **Completed 2026-12-05** — Connor ticked Done in Grace Tasks #105 on 12/4.
 - **Priority rationale**: JP is away 12/6; Joel runs audio from what JP passes on Thursday.
 - **Source**: Jean Paul Tauler (THEM), group text w/ Connor, Seth, Alexis, 2026-12-01 11:38 AM — reminder he's out 12/6, Joel covers audio, asks for anything different from PCO by Thursday and asks Seth for the band setup.
-- **Related**: [[Trackers/Actions/Connor - Build the 12-06 Sunday Night plan content in PCO]] · [[Archive/Actions/Jean Paul - Line up an audio replacement for Dec 6 (Sabaton tickets)]]
+- **Related**: [[Archive/Actions/Connor - Build the 12-06 Sunday Night plan content in PCO]] · [[Archive/Actions/Jean Paul - Line up an audio replacement for Dec 6 (Sabaton tickets)]]
 [Source: iMessage, Jean Paul Tauler, 2026-12-01, rowid 199621]
 
 ### 2026-12-01 (quick refresh, text)

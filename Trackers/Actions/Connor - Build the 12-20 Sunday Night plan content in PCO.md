@@ -1,12 +1,13 @@
 ---
 name: "📋 Connor: Build the 12-20 Sunday Night plan content in PCO"
-status: active
+status: completed
+resolved: 2026-12-20
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-10
 deadline: 2026-12-16
 needs_by: 2026-12-16
-last_mentioned: "2026-12-18"
+last_mentioned: "2026-12-20"
 source: "Weekly Sunday Night PCO cadence; John's 12/20 outline (Outlook \"Dec. 20-OUTLINE\", 2026-12-10)"
 projects:
   - "Sunday Night Launch"
@@ -16,9 +17,11 @@ people:
   - "[[People/Michael Vacca]]"
 blocked_by: []
 blocks: []
-flagged: "2026-12-19 — reason: past deadline by 3 days (advent reader + worship songs still open as of 12/17; service is 12/20)"
+flagged: ""
 ---
 # 📋 Connor: Build the 12-20 Sunday Night plan content in PCO
+
+- **Status**: **Completed 2026-12-20** — Connor ticked Done on the Grace Tasks row (GRC-139), 12/20 11:12 AM.
 
 - [x] Order of service built from the 12/13 plan (15 items, 12/14)
   - [x] Host items + Confidence Monitor Notes (Welcome, Transition/Announcements, QOTN hand-off, Close)
@@ -79,3 +82,7 @@ flagged: "2026-12-19 — reason: past deadline by 3 days (advent reader + worshi
 
 ### 2026-12-19 (quick refresh, sweep)
 - Step 3: flagged, past deadline by 3 days; next: check PCO 12/20 for songs + advent reader
+
+### 2026-12-20 (Connor, Agent Hub)
+- 11:12 AM · Connor: Done on GRC-139 → closed
+[Source: Notion Grace Tasks, Connor: Done]

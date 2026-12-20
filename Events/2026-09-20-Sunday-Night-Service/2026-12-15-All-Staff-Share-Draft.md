@@ -1,7 +1,7 @@
 ---
 title: "Sunday Night: All Staff share, 12/15 (prep)"
 date: 2026-12-14
-tags: [sunday-night-service, all-staff, draft]
+tags: [sunday-night-service, all-staff, prep]
 related: "[[Trackers/Actions/Connor - Share the evening-service experience at the 10-20 All Staff]]"
 ---
 

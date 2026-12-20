@@ -461,3 +461,5 @@ Log the line even when N=M=0 and K=J=0 — a logged "found nothing" run is exact
 - 2026-12-18 05:04 ET | (cloud 5am) window 12/17 12:30 ET–12/18 05:04 ET | 3 scanned (Inbox 2, Sent 1) | 1 written (launch log, Pizza+Revelation reply) | elapsed 6m
 
 - 2026-12-19 17:39 ET | quick refresh | window 12/18 04:34–12/19 17:38 ET | 0 emails (inbox+sent) | 0 writes
+
+- 2026-12-20 11:17 ET | quick refresh: 3 inbox / 0 sent (PCO 1/24 band confirmations) → folded into new 1/24 guest-leader action; no closures

@@ -550,3 +550,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-19 17:39 ET | quick refresh | ROWID 201037–201073 | 27 msgs | 3 notes appended (cocoa: Callie out 12/20) | 1 unresolved (201-478-0559, personal)
 
 - 2026-12-20 04:10 ET | agent-hub-visit-local (4am): ROWID 201074–201087 | 14 in scope | 1 note created (Simba 12/20 host cover), 1 appended | 0 closure candidates | OK
+
+- 2026-12-20 11:17 ET | quick refresh: rowids 201088–201109, 22 msgs; new action 1/24 Kim Walker-Smith worship setup; Brandon co-host appended to Simba-cover note; no unresolved numbers

@@ -20,7 +20,7 @@ blocks: []
 - [ ] Merge `origin/main` into the Mac vault, resolve the one conflicting file, push.
 
 - **Status**: **Completed 2026-12-06** — merged `origin/main` into the Mac vault (10 conflicts resolved) and pushed.
-- **Conflicting file (1)**: `Trackers/Actions/Connor - Tell JP about any 12-06 Sunday Night changes from PCO by Thu 12-3.md`. Both sides edited it:
+- **Conflicting file (1)**: `Archive/Actions/Connor - Tell JP about any 12-06 Sunday Night changes from PCO by Thu 12-3.md`. Both sides edited it:
   - Mac (agent-hub-visit-local, 12/3): `last_mentioned` → 12-03, appended a `### 2026-12-03` entry: JP opened a Joel + Connor thread for Sunday night (Christmas playlist; iPad via Bluetooth adapter).
   - Cloud 5am (12/4): `status` active → closure-candidate, rewrote the Status bullet ("no Connor → JP text is on record"), appended a `### 2026-12-04` sweep entry.
   - Resolution looks like a union: keep both history entries and the cloud's status change, take `last_mentioned: 2026-12-03`. Worth noting the cloud's "no JP text found" didn't see the Mac's 12/3 JP thread.

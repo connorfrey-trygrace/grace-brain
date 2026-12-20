@@ -53,7 +53,7 @@ blocks: []
 [Source: Outlook, "Fw: 11/29 Advent Reading" 2026-11-29; "Blurb & Outline for 12/6" 2026-11-30]
 
 ### 2026-12-01 (quick refresh, text)
-- 11:38 AM · JP briefs audio sub Joel Thu 12/3 off PCO; anything different from PCO after that goes to JP. Asked Seth for band setup by then → [[Trackers/Actions/Connor - Tell JP about any 12-06 Sunday Night changes from PCO by Thu 12-3]]
+- 11:38 AM · JP briefs audio sub Joel Thu 12/3 off PCO; anything different from PCO after that goes to JP. Asked Seth for band setup by then → [[Archive/Actions/Connor - Tell JP about any 12-06 Sunday Night changes from PCO by Thu 12-3]]
 [Source: iMessage, Jean Paul Tauler, 2026-12-01, rowid 199621]
 
 ### 2026-12-01 (Connor, chat)
