@@ -34,3 +34,4 @@ blocks: []
 
 ### 2026-12-20 (Connor, chat)
 - Connor asked JP about 1/3 coverage (12/20); still waiting on JP's answer
+[Source: iMessage, Connor to Jean Paul Tauler, 2026-12-20 11:26 AM, rowid 201113 ME]

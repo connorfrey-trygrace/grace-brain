@@ -811,3 +811,4 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-12-16 12:05 PM (email) · Derek to all staff, "Keeping Grace Safe for Everyone Policy": staff or security may ask anyone disruptive or making others uncomfortable to stop, and to leave if they don't; includes a two-line script
 - 2026-12-17 (email + text) · 1/3 pizza: Callie takes pizza + drinks, Connor prints the surveys; Heather wants the slide's "g" logo swapped. 12/20 cocoa: Callie can help, asks what time [200882 THEM]
 - 2026-12-17 1:38 PM (email, sent) · Connor to Callie on Pizza + Revelation: all sounds great, Connor does the printing, trusts Callie's pizza split
+- 2026-12-20 11:38 AM (text) · 12/20 cocoa: Jennifer Claffey asked where the bar goes and whether to clear the coffee bar; Connor: no, a table at the back of the auditorium in front of the AV booth [201115 THEM, 201116-201117 ME]
