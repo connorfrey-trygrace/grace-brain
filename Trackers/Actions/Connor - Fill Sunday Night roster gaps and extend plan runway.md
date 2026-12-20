@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-09
 deadline: 2026-12-20
 needs_by: none
-last_mentioned: "2026-12-16"
+last_mentioned: "2026-12-19"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
 projects:
   - "Sunday Night Launch"
@@ -50,3 +50,7 @@ blocks: []
 - Simba is confirmed as 12/20 host (Connor); PCO still shows unconfirmed
 - 12/20 live: Simba host, Seth, JeanPaul, Kaymin (Front Doors), Cameron (Hall), Michael Thompson (Usher). Open 12: Captain 1, Slides 1, Aud Doors 4, Front 1, Hall 3, Ushers 2
 [Source: PCO 1804248/93289804]
+
+### 2026-12-20 (text, agent-hub-visit-local)
+- 12/19 8:43 PM · Simba (THEM) out for 12/20 host [201083]; Connor (ME) agreed to cover [201084] → [[Trackers/Actions/Connor - Cover Simba's 12-20 Sunday Night host slot]]
+[Source: Text, Simba Kanjanda, rowids 201083–201084]
