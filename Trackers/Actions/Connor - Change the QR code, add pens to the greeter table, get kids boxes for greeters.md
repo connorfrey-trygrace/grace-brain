@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-11-03
 deadline: 2026-11-22
 needs_by: none
-last_mentioned: "2026-12-14"
+last_mentioned: "2026-12-20"
 on_hold_since: "2026-11-18 — Connor ticked Done on GRC-39 (11/15 instance). Date-locked: re-activate 2026-11-22 (GRC-40); GRC-50 follows 11/29."
 source: "Siri capture routed to Grace Tasks by Personal Claude (GRC-38/39/40), 2026-11-03"
 projects:
@@ -61,3 +61,6 @@ blocks: []
 
 ### 2026-12-14 (Connor, chat → HoverCode)
 - Seatback QR (Auditorium Seatbacks) scan destination flipped back to the morning link: https://bit.ly/QR_SunNight → https://bit.ly/QR_25 (Content tab only; design untouched)
+
+### 2026-12-20 (Connor, chat → HoverCode)
+- Seatback QR (Auditorium Seatbacks) scan destination: https://bit.ly/QR_25 → https://bit.ly/QR_SunNight for tonight (Content tab only; design untouched). Verified hovqr.to/10b72531 → trygrace.org/sundaynightqr (200)
