@@ -88,6 +88,8 @@ Output: `<stem>-1-QOTN.png` and `<stem>-2-Discussion.png`, both 1920×1080, writ
 
 ## Design spec — do not re-derive this per week
 
+Brand rules (colors, logo, type) come from the `grace-brand` skill and [[Reference/Grace-Brand-Guideline]]; run `python3 Workflows/brand-check.py` on any changed renderer.
+
 > [!important] No chrome. Connor, 2026-09-16: *"Remove the headers and footers — it is too noticeable AI generated."*
 > **No eyebrow label, no accent rule, no footer metadata, no date, no scripture reference.** The question sits alone on the field. A small tracked-out label over a thin accent rule with a timestamp in the corner is the house style of every generated deck on the internet — and a room that clocks the slide as machine-made discounts the question on it. Do not add chrome back, per week or per slide.
 

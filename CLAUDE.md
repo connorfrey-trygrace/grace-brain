@@ -52,6 +52,7 @@ RULES:
 - NEVER add a changelog section to a workflow file or to this file. New changes get their own dated file in /Changelog (see /Changelog/README.md)
 - NEVER delete files. Move to /Archive instead.
 - NEVER edit transcript body content except when renaming speaker labels per the speaker-identification workflow
+- GRAPHICS: any slide, promo, schedule, sign or social image follows the `grace-brand` skill (the brand book's four colors only, Heather's logo file unaltered) and passes `python3 "Workflows/brand-check.py"` before it ships
 - NEVER modify anything in /Raw From Grace — it is a read-only source folder. Read from it, never write to it.
 - DON'T fabricate. If it's not in the source, don't claim it.
 - ASK BEFORE: merging, archiving, or anything destructive. Routine work that follows a documented workflow doesn't need confirmation.

@@ -1,14 +1,14 @@
 ---
 title: "Sunday Night volunteer notice — sign-ups open for all of January (draft)"
 date: 2026-12-20
-status: draft — awaiting Connor's OK
+status: sent 2026-12-20 via PCO to 24 (Evening Greeters + Ushers)
 event: "[[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]]"
-tags: [sunday-night-service, email, draft]
+tags: [sunday-night-service, email, sent]
 ---
 
 **Send via:** PCO Services email (same path as the 11/10 "Sunday Night sign-ups open through December 20" send), with the sign-up sheet link.
-**Gate:** January plans exist for 1/3, 1/10, 1/17, 1/24, 1/31 (93638916–93638920, API-verified 12/20). PCO sign-up sheet date range must be extended through Jan 31 before sending — not verifiable via API.
-**To:** Evening Greeters + Evening Ushers (as 11/10, incl. Skylar), minus test person. Signature: `{{from.signature}}`.
+**Gate:** January plans exist for 1/3, 1/10, 1/17, 1/24, 1/31 (93638916–93638920, API-verified 12/20). Cleared 2026-12-20 — sign-up sheet already reads Dec 20 – Feb 14 with all five January Sundays listed.
+**To:** Evening Greeters + Evening Ushers (24, incl. Skylar), minus test person Azure Fake-Carter-Corker and Connor. Signature: `{{from.signature}}`.
 **Tracked in:** [[Trackers/Actions/Connor - Fill Sunday Night roster gaps and extend plan runway]]
 
 **Subject:** Sunday Night sign-ups open for all of January
