@@ -58,7 +58,7 @@ No registration link needed. This follows the 6 PM service, so the room is alrea
 - Hooks set 12/20 (Connor): 2/7 Draw the Beast, 2/21 Game Night, 3/21 Trivia. 2/7 vs 2/21 assignment was Claude's default, so swap if wanted. Ruled out: Q&A (sermons cover it), taste test, topping bracket, craft night (too much).
 - Draw the Beast: which passage (e.g. Rev 4 living creatures, Rev 13 beast, Daniel 7) should match where John is in the series that week.
 - 3/21 "prizes for the top table" is new. Drop it if there's no prize.
-- Partiful: four events, 1/3 Pizza + Revelation (survey) included (Connor, 12/20). Not yet created. 1/3 Rock/Comms already submitted separately.
+- Partiful: all four created 12/20 (links below). These links can go in the Comms Registration field.
 - Headcount: 75 is carried from 1/3. Adjust once 1/3 actuals are in.
 - Billing code: N/A per 1/3, vs. the usual 8106.
 
@@ -67,3 +67,10 @@ No registration link needed. This follows the 6 PM service, so the room is alrea
 
 ## Promo slide
 - 2026-12-20: "Pizza and Revelation - Spring Dates.png" (Sunday Visuals/Sunday Night; source in Promo-Slides/): all four dates, "7:15 PM, right after Sunday Night Service", Heather's unaltered GC_Icon_White_RGB per her 12/17 email. Not yet in PCO or sent to Heather.
+- 2026-12-20: schedule graphics, same four cards: "Pizza Nights Schedule - Phone.png" (1080x1920) + "Pizza Nights Schedule - Slide.png" (1920x1080), Sunday Visuals/Sunday Night; source "Pizza Nights Schedule.py" in Promo-Slides/.
+
+## Partiful (created 2026-12-20, Connor's account, Private/link-only, 7:15–8:00 PM, Grace Community Church 4238 Wilson Blvd — Auditorium (back), cover = spring-dates slide)
+- 1/3 Pizza + Revelation: https://partiful.com/e/gljxnZGyPSXs5z5UULqT
+- 2/7 Pizza + Draw the Beast: https://partiful.com/e/pfCl08No8RBAwFDrwiAU
+- 2/21 Pizza + Game Night: https://partiful.com/e/AyufT5bXzHERvMQBaoog
+- 3/21 Pizza + Trivia: https://partiful.com/e/G1OGmYo9kFMyr7IS6d7o (no prize promised on Partiful)

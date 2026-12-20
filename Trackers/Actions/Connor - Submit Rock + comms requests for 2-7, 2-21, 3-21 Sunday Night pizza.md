@@ -22,7 +22,7 @@ blocks: []
 Pizza after the 6 PM service on three otherwise-open Sundays: **2/7, 2/21, 3/21** (3/21 = Palm Sunday, last week of the Revelation series).
 
 - [x] Decide format per night (12/20): 1/3 template + a hook each: 2/7 Draw the Beast, 2/21 Game Night, 3/21 Trivia
-- [ ] Partiful events for all four pizza nights, 1/3 included (Connor's account; needs his OK before creating)
+- [x] Partiful events for all four pizza nights, 1/3 included (12/20; links in [[Events/2026-09-20-Sunday-Night-Service/2026-12-20-Spring-Pizza-Nights-Requests-Draft]])
 - [ ] Gather supplies: paper + markers (2/7), games (2/21), trivia questions + prize (3/21)
 - [x] Draft Rock event request + comms request for each (2026-12-20): [[Events/2026-09-20-Sunday-Night-Service/2026-12-20-Spring-Pizza-Nights-Requests-Draft]]. Modeled on [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Event-Request]] and [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Comms-Request]] (per [[Workflows/rock-event-request]])
 - [ ] Submit on Connor's clearance
