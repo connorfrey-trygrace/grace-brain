@@ -463,3 +463,5 @@ Log the line even when N=M=0 and K=J=0 — a logged "found nothing" run is exact
 - 2026-12-19 17:39 ET | quick refresh | window 12/18 04:34–12/19 17:38 ET | 0 emails (inbox+sent) | 0 writes
 
 - 2026-12-20 11:17 ET | quick refresh: 3 inbox / 0 sent (PCO 1/24 band confirmations) → folded into new 1/24 guest-leader action; no closures
+
+- 2026-12-20 18:38 ET | quick refresh: window 2026-12-20 10:46–18:40 ET (Inbox+Sent) | 1 email (PCO confirmation: Shirell 1/24 vocalist) | 0 notes touched | elapsed <1m | OK

@@ -1,13 +1,14 @@
 ---
 name: "💬 Connor: Decide on John Slye's 1/3 post-service info-gathering idea"
-status: active
+status: completed
+resolved: 2026-12-17
 priority: P1
 owner: "Connor"
 added: 2026-12-14
 deadline:
 needs_by: 2026-12-17
 waiting_on:
-last_mentioned: "2026-12-17"
+last_mentioned: "2026-12-20"
 source: "Text from John Slye, 2026-12-14"
 projects:
   - "Sunday Night Launch"
@@ -80,3 +81,8 @@ blocks: []
 - 11:14 AM · Callie: takes pizza + drinks; 2/3 pepperoni, 1/3 cheese, a few GF
 - 12:38 PM · Connor: will print the surveys himself
 [Source: Outlook Inbox + Sent, 2026-12-16/17]
+
+- **Status**: Completed 12/17 — Connor marked it Done in the Agent Hub (12/17 9:33 PM); mirrored 12/20.
+
+### 2026-12-20 (quick refresh, Agent Hub) — completed
+- Connor: Done in Grace Tasks 12/17; not mirrored until now

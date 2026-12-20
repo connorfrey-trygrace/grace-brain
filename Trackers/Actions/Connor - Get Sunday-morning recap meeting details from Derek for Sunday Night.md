@@ -1,11 +1,12 @@
 ---
 name: "🔁 Connor: Get Sunday-morning recap meeting details from Derek for Sunday Night"
-status: active
+status: on-hold
+on_hold_since: "2026-12-20 — Brian busy; follow up in the new year. Date-locked: re-activate 2027-01-04"
 priority: P3
 owner: "Connor Frey"
 added: 2026-12-07
 deadline:
-last_mentioned: "2026-12-10"
+last_mentioned: "2026-12-20"
 source: "Text from Seth Addison, 2026-12-06"
 projects:
   - "Sunday Night Launch"
@@ -21,7 +22,7 @@ blocks: []
 
 - [ ] Ask Derek how the Tuesday Sunday-morning recap works; propose a Sunday Night version (or ask Seth what needs to be conveyed to whom).
 
-- **Status**: Active (12/19 sweep) — awaited Brian on the Tuesday recap agenda since 12/9; text him again. Derek says Brian runs the Tuesday recap. Title still names Derek; retitle is Connor's call.
+- **Status**: On hold until Mon 1/4 — Brian is swamped; follow up in the new year (Connor, 12/20).
 - **Notes**: Last Sunday Night recap was the first-night recap in September [200053 ME].
 
 ### 2026-12-07 (agent-hub-visit-local, text) — created
@@ -41,3 +42,6 @@ blocks: []
 
 ### 2026-12-19 (quick refresh, sweep)
 - Step 3: awaited Brian 10 days since 12/9 ask, no response → active. Next: text Brian again for the Tuesday recap agenda
+
+### 2026-12-20 (Connor, chat)
+- Brian told Connor how busy he is; follow up in the new year → on-hold to 2027-01-04

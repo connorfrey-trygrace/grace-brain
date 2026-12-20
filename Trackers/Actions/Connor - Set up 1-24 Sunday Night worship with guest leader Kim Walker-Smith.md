@@ -27,7 +27,7 @@ blocks: []
 
 - **Priority rationale**: a month out, but PCO is due Wed 1/20 and the set list isn't settled.
 - **Deadline rationale**: the service is Sun 1/24; Wednesday-before is the PCO deadline.
-- **Notes**: Kim Walker-Smith leads worship with the Grace Worship team at all Sunday services 1/24 (Steve, via Jonathan). Band for the 1/24 evening plan is confirmed in PCO: Steven Coy (bass), William Brew IV (drums), Esau Merino (electric). 4:30 PM onward is held for speaking parts. 1/24 is also the Inspira Country Night off-ramp.
+- **Notes**: Kim Walker-Smith leads worship with the Grace Worship team at all Sunday services 1/24 (Steve, via Jonathan). Band for the 1/24 evening plan is confirmed in PCO: Steven Coy (bass), William Brew IV (drums), Esau Merino (electric), Shirell Brew (vocals). 4:30 PM onward is held for speaking parts. 1/24 is also the Inspira Country Night off-ramp.
 - **Related**: [[Trackers/Actions/Connor - Submit comms request for 1-24 Inspira night]], [[Trackers/Actions/Connor - Fill Sunday Night roster gaps and extend plan runway]]
 
 ### 2026-12-20 (text + email, grace-quick-refresh) — created
@@ -35,5 +35,6 @@ blocks: []
 - 12/20 · Connor (ME) will close the loop with Seth, offered Sunday-afternoon rehearsal [201095]; Steve (THEM): need to go over evening songs [201104]; Connor (ME): start run-through by 3:30 PM, 4:30+ is speaking parts [201107]
 - 12/20 9:28 AM · Connor (ME) told Seth about the guest leader [201096]; no reply yet
 - 12/20 2:11–9:16 AM · PCO: Steven Coy (Bass), William Brew IV (Drums), Esau Merino (Electric) confirmed on 1/24 Evening Band
+- 12/20 3:11 PM · PCO: Shirell Brew confirmed Vocalist (1/24 Evening Band) [Source: Outlook Inbox, PCO confirmation, 2026-12-20]
 - Earlier: Dec 3 Callie to All Staff already announced Kim leads all four services 1/24 (see Inspira comms-request log)
 [Source: Text, Steve Coy + Seth Addison, rowids 201090–201107; Email, 3 PCO notices 12/20]

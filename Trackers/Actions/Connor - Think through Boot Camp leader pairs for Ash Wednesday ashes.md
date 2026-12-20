@@ -1,12 +1,14 @@
 ---
 name: "✝️ Connor: Think through Boot Camp leader pairs for Ash Wednesday ashes"
-status: active
+status: on-hold
+on_hold_since: "2026-12-20 — raise at the 1/6 leader roundup. Date-locked: re-activate 2027-01-06"
+meeting: "2027-01-06 19:00"
 priority: P2
 owner: "Connor Frey"
 added: 2026-12-07
 deadline: none
 needs_by: 2027-01-06
-last_mentioned: "2026-12-14"
+last_mentioned: "2026-12-20"
 source: "[[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]"
 projects:
   - "Boot Camp Season 4"
@@ -23,7 +25,7 @@ blocks: []
 - **Priority rationale**: John asked Connor to "think about that"; no date; Ash Wednesday is 2/10.
 - **Needs-by rationale**: raise it at the 1/6 leader roundup, while the leaders are together.
 - **Notes**: Two Ash Wednesday services; ashes imposed in teams of 2. Boot Camp skips 2/10.
-- **Status**: Active.
+- **Status**: On hold — on the agenda for the Wed 1/6 7 PM leader roundup (Connor, 12/20).
 - **Related**: [[Events/2027-01-20-Boot-Camp-Season-4/2027-01-20-Boot-Camp-Season-4]]
 
 ### 2026-12-07 (transcript) — created
@@ -35,3 +37,6 @@ blocks: []
 
 ### 2026-12-16 (quick refresh, sweep, Step 3.5)
 - → priority: P3 → P2 (21 days to needs_by 1/6)
+
+### 2026-12-20 (Connor, chat)
+- Connor: put it on the 1/6 roundup agenda → on-hold to 2027-01-06

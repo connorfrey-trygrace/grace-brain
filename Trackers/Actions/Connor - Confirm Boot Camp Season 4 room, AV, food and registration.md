@@ -1,12 +1,13 @@
 ---
 name: "🥾 Connor: Confirm Boot Camp Season 4 room, AV, food and registration"
-status: active
+status: completed
+resolved: 2026-12-20
 priority: P2
 owner: "Connor"
 added: 2026-11-26
 deadline: none
 needs_by: 2027-01-06
-last_mentioned: "2026-12-17"
+last_mentioned: "2026-12-20"
 source: "Agent Mail MSG-80 from Personal Claude (Connor's 11/25 ask); plan in [[Events/2027-01-20-Boot-Camp-Season-4/2027-01-20-Boot-Camp-Season-4]]"
 projects:
   - "Boot Camp Season 4"
@@ -23,7 +24,7 @@ blocks: []
 - **Source**: Agent Mail MSG-80, plan note [[Events/2027-01-20-Boot-Camp-Season-4/2027-01-20-Boot-Camp-Season-4]].
 - **Needs-by rationale**: Proposed: everything confirmed by 1/6, two weeks before 1/20.
 - **Priority rationale**: P3. Season 4 opens 1/20; dates are proposed backward-plan targets, not commitments.
-- **Status**: Active — created 2026-11-26 from the Season 4 plan.
+- **Status**: Completed 12/20 — not Connor's: Brian Sulc and Felipe own room, setup, AV, food and registration (Connor, 12/20).
 
 ### 2026-11-26 (cloud 5am, agent hub)
 - Created from MSG-80 plan
@@ -51,3 +52,6 @@ blocks: []
 
 ### 2026-12-19 (quick refresh, sweep)
 - Step 3: not flagged; 12/17 email entry is a mention (last_mentioned bumped)
+
+### 2026-12-20 (Connor, chat)
+- Connor: logistics are all Sulc and Felipe; off Connor's list

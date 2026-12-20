@@ -1,5 +1,5 @@
 ---
-title: "Spring pizza nights (2/7, 2/21, 3/21) — Rock + Comms request drafts"
+title: "Winter pizza nights (2/7, 2/21, 3/21) — Rock + Comms request drafts"
 event: "[[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]]"
 date: 2026-12-20
 status: draft
@@ -10,7 +10,7 @@ participants:
 sources: "Connor, chat 2026-12-20; template = [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Event-Request]] + [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Comms-Request]]; [[Workflows/rock-event-request]]"
 ---
 
-# Spring pizza nights: Rock + Comms request drafts
+# Winter pizza nights: Rock + Comms request drafts
 
 > **Status: DRAFT.** Nothing submitted. Each night gets its own Rock request and its own Comms request (6 submissions). No registration, so the order doesn't matter: Rock reserves the room and gives Callie the food ask, and Comms handles promotion.
 
@@ -57,6 +57,7 @@ No registration link needed. This follows the 6 PM service, so the room is alrea
 ## Open before submitting
 - Hooks set 12/20 (Connor): 2/7 Game Night, 2/21 Mark the Beast, 3/21 Trivia (Connor swapped 2/7 and 2/21 on 12/20 after reviewing John's sermon road map). Ruled out: Q&A (sermons cover it), taste test, topping bracket, craft night (too much). Renamed Draw the Beast → Mark the Beast 12/20.
 - Mark the Beast: which passage (e.g. Rev 4 living creatures, Rev 13 beast, Daniel 7) should match where John is in the series that week.
+  - 12/20 John (text): 2/14 Antichrist Sunday, 2/28 Mark of the Beast Sunday. So 2/21 sits between them; Connor told John 2/21 is the beast primer.
 - 3/21 "prizes for the top table" is new. Drop it if there's no prize.
 - Partiful: all four created 12/20 (links below). These links can go in the Comms Registration field.
 - Headcount: 75 is carried from 1/3. Adjust once 1/3 actuals are in.
