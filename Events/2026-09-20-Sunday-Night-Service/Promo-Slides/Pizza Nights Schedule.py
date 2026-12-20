@@ -19,7 +19,7 @@ EVENTS = [
     ("JAN", "31", "Bible Lab", "", "lab"),
     ("FEB", "7",  "Pizza + Revelation", "", "pz", "Game Night"),
     ("FEB", "14", "Super Bowl Party", "Service at 5 PM", ""),
-    ("FEB", "21", "Pizza + Revelation", "", "pz", "Draw the Beast"),
+    ("FEB", "21", "Pizza + Revelation", "", "pz", "Mark the Beast"),
     ("FEB", "28", "Curiosity Dinner", "By registration", "din"),
     ("MAR", "7",  "Bible Lab", "", "lab"),
     ("MAR", "14", "Curiosity Dinner", "By registration", "din"),
