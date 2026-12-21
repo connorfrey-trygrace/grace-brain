@@ -1,6 +1,7 @@
 ---
 name: "🧾 Connor: Confirm with Derek that Jonathan Mark's 12/13 bill.com invoice was processed"
-status: closure-candidate
+status: completed
+resolved: 2026-12-21
 priority: P2
 owner: "Connor"
 added: 2026-12-14
@@ -20,7 +21,7 @@ blocks: []
 # 🧾 Connor: Confirm with Derek that Jonathan Mark's 12/13 bill.com invoice was processed
 
 - [x] Derek confirms Jonathan Mark's invoice went through bill.com (12/14)
-- [ ] Text Jonathan Mark ((240) 595-5902): $200 check mailed 12/11 by bill.com, should arrive ~12/16
+- [x] ~~Text Jonathan Mark~~ (dropped — Connor, 12/21: don't bother him) ((240) 595-5902): $200 check mailed 12/11 by bill.com, should arrive ~12/16
 
 - **Notes**: **Closure candidate (12/14):** Derek confirmed payment went through — bill.com mailed a $200 check 12/11, expected ~12/16. Verify: Jonathan receives it. Follow-up to [[Trackers/Actions/Connor - Send the five 12-13 band invoices to Derek for bill.com]] (completed 12/7; all 5 forwarded to graceccbills@bill.com).
 - **Blocked by**: Derek's reply
@@ -48,3 +49,6 @@ blocks: []
 - 12/14 5:54 PM · Jonathan: will watch for it and tell Connor when it arrives [200713 THEM]
 - → status: active → closure-candidate. Verify: follow-up text sent (done); check actually arrives ~12/16
 [Source: iMessage, chat 2760, 2026-12-14]
+
+### 2026-12-21 (Connor, chat)
+- Connor: "Nah - I don't want to bother him." Derek already confirmed 12/14 → completed

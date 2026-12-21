@@ -22,6 +22,7 @@ flagged: "2026-12-21 — reason: past deadline by 9 days; no follow-up in 13 day
 - [x] Pick a date: Sat 1/30 (Connor, 12/8)
 - [ ] Confirm 1/30 with Sky, then the guest list and the purpose for the night
 
+- **Guest list (Connor, 12/21)**: Jean Paul, Michael Vacca, Seth Addison, Brandon Geddes, Simba Kanjanda, Sean Liesegang, Liz Goodiel, Michael Thompson (Connor counts him core team — more reliable than Cameron Wagner or Kaymin). **Not** Felipe Gomez. Open: John/Krista Slye, Steve Coy, Brian Sulc, Callie Taylor
 - **Source**: Agent Hub Grace Tasks #85, added by Personal Claude 11/19 at Connor's request. No transcript.
 - **Priority rationale**: P3 per Notion; no date set.
 - **Context**: No longer blocked on Emily, who is off the core team per [[Archive/Actions/Connor - Tell John Slye Emily Horneffer is off the Sunday Night core team]].
