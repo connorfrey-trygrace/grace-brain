@@ -1,6 +1,7 @@
 ---
 name: "🖥️ Connor: Submit Sunday Night service-order and slide changes for 12/20, 12/24, 1/3 by 12/17 2 PM"
-status: active
+status: completed
+resolved: 2026-12-21
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-10
@@ -16,7 +17,7 @@ people:
 workstream: "Sunday Service (weekly)"
 blocked_by: []
 blocks: []
-flagged: "2026-12-19 — reason: past deadline by 2 days (1/3 box open; no note to Brian seen in Sent)"
+flagged: ""
 ---
 # 🖥️ Connor: Submit Sunday Night service-order and slide changes for 12/20, 12/24, 1/3 by 12/17 2 PM
 
@@ -50,3 +51,6 @@ flagged: "2026-12-19 — reason: past deadline by 2 days (1/3 box open; no note 
 
 ### 2026-12-19 (quick refresh, sweep)
 - Step 3: flagged, Brian's 12/17 2 PM cutoff passed with the 1/3 box open
+
+### 2026-12-21 (quick refresh, Agent Hub)
+- Connor: Done checked in Grace Tasks → completed; flag cleared

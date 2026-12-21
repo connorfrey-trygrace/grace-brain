@@ -467,3 +467,5 @@ Log the line even when N=M=0 and K=J=0 — a logged "found nothing" run is exact
 - 2026-12-20 18:38 ET | quick refresh: window 2026-12-20 10:46–18:40 ET (Inbox+Sent) | 1 email (PCO confirmation: Shirell 1/24 vocalist) | 0 notes touched | elapsed <1m | OK
 
 - 2026-12-21 05:04 ET | 2026-12-21 cloud 5am: inbox 3, sent 0; 0 notes changed (2 PCO confirmations, 1 AhaSlides digest, no matching note); dups 0; elapsed <1m
+
+- 2026-12-21 08:49 ET | quick refresh | window 12/21 04:34→08:49 ET | inbox 0, sent 0 | 0 findings | elapsed <1m

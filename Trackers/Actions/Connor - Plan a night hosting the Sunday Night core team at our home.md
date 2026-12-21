@@ -14,6 +14,7 @@ people:
   - "[[People/Connor Frey]]"
 blocked_by: []
 blocks: []
+flagged: "2026-12-21 — reason: past deadline by 9 days; no follow-up in 13 days (1/30 still unconfirmed with Sky)"
 ---
 
 # 💬 Connor: Plan a night hosting the Sunday Night core team at our home
@@ -55,3 +56,6 @@ blocks: []
 
 ### 2026-12-19 (quick refresh, sweep)
 - Step 3: awaited Sky 10 days on Sat 1/30, no answer in vault → active. Next: confirm 1/30 with Sky
+
+### 2026-12-21 (quick refresh, sweep)
+- Step 3: flagged — 12/12 deadline passed, 13 days quiet. Next: confirm Sat 1/30 with Sky

@@ -4,7 +4,7 @@ status: active
 priority: P1
 owner: "Connor"
 added: 2026-11-09
-deadline: 2026-12-20
+deadline: 2027-01-03
 needs_by: none
 last_mentioned: "2026-12-20"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
@@ -29,7 +29,7 @@ blocks: []
 - [ ] Fill 1/3 + 1/10 entire roster (0 scheduled each)
 
 - **Priority rationale**: 12/20 is 6 days out with 11 open; 1/3 and 1/10 have nobody scheduled.
-- **Deadline rationale**: 12/20 is the next under-staffed Sunday.
+- **Deadline rationale**: 1/3 is the next under-staffed Sunday (no 12/27 plan by design).
 - **Needs-by rationale**: requests out by Wed so volunteers can confirm before Sunday.
 - **Status**: Active 12/20 — 12/20 running lean by Connor's call; open gaps 1/3 and 1/10; January sign-up email sent 12/20 (24). Standing note for the weekly `snl-week-ahead` check; supersedes [[Archive/Actions/Connor - Schedule Sunday Night volunteers for 10-18 onward]] (completed 11/7). Update this note weekly; don't mint a new one.
 - **Notes**: Set Up / Breakdown / Events teams are out of scope (Connor, 10/28). PCO read tool gives plan-level `needed_positions_count` only, not per team. Host blockouts: [[Trackers/Actions/Sunday Night hosts - Enter blockouts through November in PCO]].
@@ -60,3 +60,6 @@ blocks: []
 - Connor: 12/20 runs lean, OK. Open gaps now 1/3 and 1/10
 - 12:49 PM · Sign-up sheet checked: already Dec 20 – Feb 14 (all 5 January Sundays listed), no extension needed. PCO email "Sunday Night sign-ups open for all of January" sent to 24 (Evening Greeters + Ushers incl. Skylar; excl. test person + Connor) → [[Events/2026-09-20-Sunday-Night-Service/2026-12-20-Volunteer-Signups-January-Draft]]
 [Source: PCO Services, Connor-approved send, 2026-12-20]
+
+### 2026-12-21 (quick refresh, sweep)
+- 12/20 deadline passed (ran lean by Connor's call) → deadline: 2026-12-20 → 2027-01-03

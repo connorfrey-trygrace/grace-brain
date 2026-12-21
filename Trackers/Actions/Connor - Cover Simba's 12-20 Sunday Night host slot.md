@@ -1,6 +1,7 @@
 ---
 name: "🎤 Connor: Cover Simba's 12/20 Sunday Night host slot"
-status: active
+status: completed
+resolved: 2026-12-20
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-20
@@ -19,9 +20,10 @@ blocks: []
 ---
 # 🎤 Connor: Cover Simba's 12/20 Sunday Night host slot
 
-- [ ] Host 12/20 in Simba's place or line up a replacement 📅 2026-12-20
+- [x] Host 12/20 in Simba's place or line up a replacement 📅 2026-12-20
 - [x] Add Brandon Geddes to the PCO Host position on plan 93289804 (co-hosting tonight)
 
+- **Status**: Completed 12/20 — Connor covered; Brandon Geddes co-hosted (accepted by text, added to PCO Host).
 - **Priority rationale**: the service is tonight.
 - **Deadline rationale**: Simba's slot is Sun 12/20 Sunday Night.
 - **Notes**: Simba was the scheduled 12/20 host (PCO still showed him unconfirmed). If a replacement takes it, update the PCO Host position. Host CM items are already in plan 93289804.
@@ -37,3 +39,6 @@ blocks: []
 
 ### 2026-12-20 (Connor, chat)
 - Brandon added to Evening Connection › Host on plan 93289804 (unconfirmed, notification unsent); Simba left on the plan
+
+### 2026-12-21 (quick refresh, sweep)
+- Step 2.5: 12/20 service past; replacement lined up (Brandon accepted [201105], PCO Host added) → completed
