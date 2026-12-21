@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-19
 deadline: 2026-12-12
 needs_by: none
-last_mentioned: "2026-12-08"
+last_mentioned: "2026-12-21"
 source: "Agent Hub Grace Tasks #85 (added by Personal Claude at Connor's request)"
 projects:
   - "Sunday Night Launch"
@@ -60,3 +60,7 @@ flagged: "2026-12-21 — reason: past deadline by 9 days; no follow-up in 13 day
 
 ### 2026-12-21 (quick refresh, sweep)
 - Step 3: flagged — 12/12 deadline passed, 13 days quiet. Next: confirm Sat 1/30 with Sky
+
+### 2026-12-21 (text, agent-hub-visit-local)
+- 10:44 AM · Connor (ME) thanked core team group (Michael, Liz, Sean, Brandon, Simba, Seth) + announced Fairfax dinner; poll coming: Fridays vs Saturdays, then exact date [201174]. Brandon, Liz, Michael loved it [201177–201179]
+[Source: Text, core team group, rowids 201174–201181]

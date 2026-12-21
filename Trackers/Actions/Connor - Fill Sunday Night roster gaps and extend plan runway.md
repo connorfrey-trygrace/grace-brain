@@ -71,3 +71,8 @@ blocks: []
 - 1/17: 0 on, 18 open — A/V 2; Band 1; Captain 1; Host 1; Greeters 10 (Aud Doors 4, Front 2, Hall 4); Ushers 3
 - New sign-ups, all confirmed 12/20–21: Michael Thompson (Usher 1/3, 1/10), Mikka Mendoza (Aud Doors 1/3, 1/10), Shannon Coen (Aud Doors 1/3). None declined/unconfirmed
 [Source: PCO Services 1804248, plans 93638916, 93638917, 93638918]
+
+### 2026-12-21 (text, agent-hub-visit-local)
+- Connor (ME) asked Brandon + Simba which Sundays 1/3–3/28 they can NOT host; 1/3 + 1/10 open first [201182] (stamped 5:00 PM, likely scheduled send)
+- 12:01 PM · Connor (ME) invited Cameron Waggner to host; asked for Jan–Mar dates, 4:30–8 [201183]
+[Source: Text, rowids 201182–201183]
