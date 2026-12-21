@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grace 2027 calendar</title>
+<meta name="claude:search" content="A phone-friendly version of a church's 2027 Sunday calendar. Each Sunday is a row showing the sermon series and speaker, the stage announcement, and that week's events, grouped by month with a jump bar. Like a printed ministry year-at-a-glance, reflowed into a scrolling list.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1720);--ink:light-dark(#1e2a36,#e6ecf0);--mut:light-dark(#5f6b76,#9aa7b2);--line:light-dark(#e3e3e3,#26333f);--blue:#1C3B6B;--teal:light-dark(#2F97A0,#4fb8c1);--soft:light-dark(#eef5f6,#16212c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Lato,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+header{background:var(--blue);color:#fff;padding:28px 16px 22px}
+header div,main,footer{max-width:640px;margin:0 auto}
+h1{font-size:36px;line-height:1.05;margin:0 0 8px;font-weight:900}
+header p{margin:0;color:#cfdbe8;font-size:14px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav div{display:flex;gap:6px;overflow-x:auto;padding:10px 16px;max-width:640px;margin:0 auto;scrollbar-width:none}
+nav a{flex:none;padding:8px 12px;border-radius:99px;background:var(--soft);color:var(--ink);text-decoration:none;font-weight:700;font-size:14px}
+nav a:focus-visible{outline:2px solid var(--teal)}
+main{padding:0 16px 24px}
+h2{font-size:24px;margin:28px 0 2px;color:var(--teal);font-weight:900;scroll-margin-top:64px}
+.obs{color:var(--mut);font-size:14px;font-style:italic;margin:0 0 6px}
+.wk{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.wk.next{background:var(--soft);border-radius:10px;padding:12px;margin:0 -12px;border-top-color:transparent}
+.d{font-size:28px;font-weight:900;line-height:1;color:var(--blue)}
+:root[data-theme=dark] .d{color:#9fb9e0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .d{color:#9fb9e0}}
+.d small{display:block;font-size:11px;font-weight:700;color:var(--mut);margin-top:4px;letter-spacing:0}
+.s{font-weight:900}
+.cm{font-size:15px}.cm b{color:var(--mut);font-weight:700}
+ul{margin:4px 0 0;padding:0;list-style:none}
+li{font-size:15px;padding:1px 0}
+li.big{font-weight:900}
+li.wd{color:var(--mut)}
+li s{color:var(--mut)}
+.tag{display:inline-block;font-size:12px;font-weight:700;background:var(--teal);color:#fff;border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.empty .s{color:var(--mut);font-weight:400;font-size:15px}
+footer{padding:8px 16px 40px;font-size:15px}
+footer h3{font-size:18px;margin:20px 0 6px}
+footer li{padding:3px 0}
+.src{color:var(--mut);font-size:13px;margin-top:20px}
+</style>
+</head>
+<body>
+<header><div>
+<h1>Grace 2027 calendar</h1>
+<p>Every Sunday: series and speaker, the stage announcement (CM), and that week's events.</p>
+</div></header>
+<nav><div id="jump"></div></nav>
+<main id="cal"></main>
+<footer>
+<h3>Notes on the draft</h3>
+<ul>
+<li>Second Sunday C&amp;J?</li>
+<li><b>Grace Kids + Grace Youth volunteer recruitment</b>, proposed annual rhythm:</li>
+<li>Late Jan / early Feb (stage): fresh-start invite to invest in the next generation and build teams for spring.</li>
+<li>Late May / early June (stage): celebrate the school year, recruit for summer, Move Up and fall.</li>
+<li>Aug / Sept (other channels): emails, personal invites, referrals, shadowing; no second big stage ask.</li>
+</ul>
+<p class="src">From the "2027 Calendar.pdf" in the Office folder (12/21 draft). Bold = in bold on the draft. Gray lines = weekday events that week. Highlighted = the next Sunday.</p>
+</footer>
+<script>
+{
+const M=[
+["January","",[
+[3,"Revelation, John","C&J (2026 Recap)",["Pizza & Revelation (after the 6pm service)"],[]],
+[10,"Revelation, John","Group Sign-ups (Video)",["Newcomers","Bible Labs (7:15pm)"],["*11: IJM (All Building)","*15: KB Concert (All Building)"]],
+[17,"Revelation, John","Group Sign-ups (Video)",["Curiosity Dinner","Communion"],["18: MLK Jr Day","22: Women's Line Dancing","23: Mid-Career Prof. Game Night (Youth space)","*23–24: Kim Walker Smith Night of Worship & Sunday Service Worship (all 4 services, All Building)"]],
+[24,"Revelation, Brian","Group Sign-ups / Coat Drive (Anna)",["Group Launch","Kim Walker-Smith (all 4 services)"],["*27–30: DMM Global Conference (All Building)","29: Worship Team Gathering"]],
+[31,"Revelation (Title TBD), John","Coat Drive / Path Forward",["Racial Reconciliation Lunch","Bible Labs (7:15pm)"],["Feb 5–7: Grace Youth Skycroft Weekend Retreat"]]]],
+["February","Black History Month",[
+[7,"Revelation (Title TBD), John","Ash Wednesday",["Galentine's Day Hot Cocoa (10 am)","Newcomers","Bible Labs (7:15pm)"],["10: Ash Wednesday (in the round)","*13: Potential Concert (Corey Asbury, All Building)"]],
+[14,"Revelation (Title TBD), John","",["Start of Lent, 1st Sunday","Valentine's Day","Super Bowl","5pm Service, Super Bowl Watch Party"],["15: Presidents' Day"]],
+[21,"Revelation (Title TBD), Brian","Kids & Youth",["2nd Sunday of Lent"],[]],
+[28,"Revelation (Title TBD), John","None",["Communion","Curiosity Dinner","3rd Sunday of Lent"],[]]]],
+["March","",[
+[7,"Revelation (Title TBD), John","None",["Baptism Service","~Newcomers","4th Sunday of Lent"],[]],
+[14,"Revelation (Title TBD), John/Brian","Group sign-ups",["Curiosity Dinner","5th Sunday of Lent","Time Change"],[]],
+[21,"Revelation (Title TBD), Derek","Group Sign-ups",["Palm Sunday"],["26: Good Friday Service w/ Communion"]],
+[28,"Revelation, John","C&J",["Easter Sunday: 8:30, 9:45, 11:00, 12:15"],["*Apr 3: Rhett Walker Potential Concert (All Building)"]]]],
+["April","",[
+[4,"Relationships (8 weeks)","Women's Forum?",["Newcomers","Group Launch"],["10: Gary Chapman (Marriage Seminar)?"]],
+[11,"","Women's Forum / Men's Event",[],["16–20: Youth Mexico Trip"]],
+[18,"","",[],["*24: Women's Spring Forum"]],
+[25,"","",["Communion"],[]]]],
+["May","Asian American and Pacific Islander Month",[
+[2,"","",["Newcomers"],[]],
+[9,"","",["Mother's Day","Kids' choir"],[]],
+[16,"","Kids & Youth",[],["22: Women's Sip and Walk"]],
+[23,"","",["Series End"],["*21–22: Potential KingdomCore Festival (All Building)","*28–29: Potential Meal Pack Date"]],
+[30,"","",["Communion"],["31: Memorial Day"]]]],
+["June","",[
+[6,"","",["Newcomers"],["5th or 12th: Father-Daughter Dance"]],
+[13,"","",["Grace Kids Open House","Baptism Recordings?"],["19: Juneteenth"]],
+[20,"","",["Father's Day"],["21–25: VBS"]],
+[27,"","",["Communion","Group Leader Recruitment?"],[]]]],
+["July","",[
+[4,"","",["No Grace Kids"],[]],
+[11,"","Group Leader Recruitment?",["Newcomers"],[]],
+[18,"","",["Baptism?"],[]],
+[25,"","",["Communion"],[]]]],
+["August","",[
+[1,"","",[],[]],
+[8,"","",["Newcomers"],[]],
+[15,"","",[],[]],
+[22,"","Group Sign-ups",["Back-to-School Bash"],[]],
+[29,"","Group Sign-ups",["Communion","Group Leader Training"],[]]]],
+["September","Hispanic Heritage Month 9/15–10/15",[
+[5,"","Group Sign-ups",["Labor Day Weekend"],[]],
+[12,"(8 weeks)","",["Newcomers","Group Launch"],[]],
+[19,"","",[],[]],
+[26,"","Women's Fall Forum?",["Communion","Group Leader Appreciation"],[]]]],
+["October","",[
+[3,"","Women's Fall Forum?",["Baptism Recordings?"],[]],
+[10,"","Annual Survey",["Newcomers","Columbus Day Weekend"],[]],
+[17,"","Annual Survey",[],[]],
+[24,"","None",["Baptisms"],[]],
+[31,"","",["Communion","Grace Kids Costumes"],[]]]],
+["November","",[
+[7,"Do Good","",[],["11: Veterans Day"]],
+[14,"Do Good","",["Newcomers"],[]],
+[21,"Do Good","",[],["25: Thanksgiving Day"]],
+[28,"","",["Advent Week 1"],[]]]],
+["December","",[
+[5,"","",["Advent Week 2","Annual Meeting"],[]],
+[12,"","",["Advent Week 3","Ugly Sweater"],[]],
+[19,"","",["Advent Week 4"],["24 (Fri): Christmas Eve Advent Reading. 2026 times were 3:30, 4:30, 5:30; move to AM services in 2027?"]],
+[26,"","",["No in-person services"],[]]]]
+];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const li=(t,cl)=>t[0]==="*"?`<li class="big ${cl}">${esc(t.slice(1))}</li>`:t[0]==="~"?`<li class="${cl}"><s>${esc(t.slice(1))}</s> (crossed out)</li>`:`<li class="${cl}">${esc(t)}</li>`;
+const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+let next=null;
+M.forEach(([,,w],mi)=>w.forEach(r=>{const dt=new Date(2027,mi,r[0]);if(!next&&dt>=today)next=`${mi}-${r[0]}`}));
+const id=n=>n.slice(0,3).toLowerCase();
+document.getElementById("jump").innerHTML=M.map(([n])=>`<a href="#${id(n)}">${n.slice(0,3)}</a>`).join("");
+document.getElementById("cal").innerHTML=M.map(([n,obs,w],mi)=>`<h2 id="${id(n)}">${n}</h2>${obs?`<p class="obs">${esc(obs)}</p>`:""}`+w.map(([d,s,cm,it,wd])=>{
+ const empty=!s&&!cm&&!it.length&&!wd.length,nx=next===`${mi}-${d}`;
+ return `<div class="wk${nx?" next":""}${empty?" empty":""}"><div class="d">${d}<small>${n.slice(0,3)}</small></div><div>`+
+ (s?`<div class="s">${esc(s)}${nx?'<span class="tag">Next</span>':""}</div>`:`<div class="s">${empty?"Nothing planned yet":"Series TBD"}${nx?'<span class="tag">Next</span>':""}</div>`)+
+ (cm?`<div class="cm"><b>CM:</b> ${esc(cm)}</div>`:"")+
+ (it.length||wd.length?`<ul>${it.map(t=>li(t,"")).join("")}${wd.map(t=>li(t,"wd")).join("")}</ul>`:"")+
+ `</div></div>`}).join("")).join("");
+}
+</script>
+</body>
+</html>
