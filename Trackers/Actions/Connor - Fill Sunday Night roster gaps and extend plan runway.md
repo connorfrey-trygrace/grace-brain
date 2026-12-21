@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-09
 deadline: 2027-01-03
 needs_by: none
-last_mentioned: "2026-12-20"
+last_mentioned: "2026-12-21"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
 projects:
   - "Sunday Night Launch"
@@ -26,12 +26,12 @@ blocks: []
 - [x] Run **`snl-extend-plans`** ("Run now") again — done 11/27: runway → 2/14/27
 - [x] Fill 11/29 host + Captain 11/29–12/13 — Connor himself (scheduled confirmed in PCO 11/27)
 - [x] 12/20: running lean (Connor, 12/20)
-- [ ] Fill 1/3 + 1/10 entire roster (0 scheduled each)
+- [ ] Fill 1/3, 1/10, 1/17 rosters (3 / 2 / 0 on; 15 / 16 / 18 open)
 
-- **Priority rationale**: 12/20 is 6 days out with 11 open; 1/3 and 1/10 have nobody scheduled.
+- **Priority rationale**: 1/3 is 13 days out with 15 open, incl. Host, Captain, Audio, Slides, Acoustic; only Greeter/Usher sign-ups landing so far.
 - **Deadline rationale**: 1/3 is the next under-staffed Sunday (no 12/27 plan by design).
 - **Needs-by rationale**: requests out by Wed so volunteers can confirm before Sunday.
-- **Status**: Active 12/20 — 12/20 running lean by Connor's call; open gaps 1/3 and 1/10; January sign-up email sent 12/20 (24). Standing note for the weekly `snl-week-ahead` check; supersedes [[Archive/Actions/Connor - Schedule Sunday Night volunteers for 10-18 onward]] (completed 11/7). Update this note weekly; don't mint a new one.
+- **Status**: Active 12/21 — January sign-up email (12/20) has drawn 3 Greeter/Usher sign-ups; Host, Captain, A/V, Acoustic still open on 1/3, 1/10, 1/17. Runway healthy (2/14). Standing note for the weekly `snl-week-ahead` check; supersedes [[Archive/Actions/Connor - Schedule Sunday Night volunteers for 10-18 onward]] (completed 11/7). Update this note weekly; don't mint a new one.
 - **Notes**: Set Up / Breakdown / Events teams are out of scope (Connor, 10/28). PCO read tool gives plan-level `needed_positions_count` only, not per team. Host blockouts: [[Trackers/Actions/Sunday Night hosts - Enter blockouts through November in PCO]].
 - **Blocked by**: none
 
@@ -63,3 +63,11 @@ blocks: []
 
 ### 2026-12-21 (quick refresh, sweep)
 - 12/20 deadline passed (ran lean by Connor's call) → deadline: 2026-12-20 → 2027-01-03
+
+### 2026-12-21 (snl-week-ahead, PCO read)
+- Runway: furthest plan 2/14/27 (7.9 wks, 7 future plans; no 12/27 by design) — healthy
+- 1/3: 3 on, 15 open — A/V 2 (Audio, Slides); Band 1 (Acoustic); Captain 1; Host 1; Greeters 8 (Aud Doors 2, Front 2, Hall 4); Ushers 2
+- 1/10: 2 on, 16 open — A/V 2; Band 1; Captain 1; Host 1; Greeters 9 (Aud Doors 3, Front 2, Hall 4); Ushers 2
+- 1/17: 0 on, 18 open — A/V 2; Band 1; Captain 1; Host 1; Greeters 10 (Aud Doors 4, Front 2, Hall 4); Ushers 3
+- New sign-ups, all confirmed 12/20–21: Michael Thompson (Usher 1/3, 1/10), Mikka Mendoza (Aud Doors 1/3, 1/10), Shannon Coen (Aud Doors 1/3). None declined/unconfirmed
+[Source: PCO Services 1804248, plans 93638916, 93638917, 93638918]
