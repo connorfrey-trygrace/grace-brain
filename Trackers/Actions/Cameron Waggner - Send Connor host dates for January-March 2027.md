@@ -1,0 +1,34 @@
+---
+name: "📅 Cameron Waggner: Send Connor host dates for January-March 2027"
+status: waiting-on
+priority: P2
+owner: "Cameron Waggner"
+added: 2026-12-21
+deadline: none
+needs_by: none
+chase_by: "2026-12-30 12:00"
+last_mentioned: "2026-12-21"
+waiting_on: "Cameron Waggner since 2026-12-21 — said yes to hosting, dates in the next week or so"
+source: "Text from Cameron Waggner, 2026-12-21"
+projects:
+  - "Sunday Night Launch"
+people:
+  - "[[People/Connor Frey]]"
+  - "[[People/Good Noodles]]"
+blocked_by: []
+blocks: []
+---
+# 📅 Cameron Waggner: Send Connor host dates for January-March 2027
+
+- [ ] Cameron sends the January-March Sundays that work for hosting (at church 4:30–8).
+
+- **Chase-by rationale**: Cameron said "the next week or so" on 12/21; 12/30 leaves time before 1/3.
+- **Source**: Text from Cameron Waggner, 2026-12-21.
+- **Status**: Waiting on dates; Connor said no rush.
+- **Related**: [[Trackers/Actions/Connor - Fill Sunday Night roster gaps and extend plan runway]]
+
+### 2026-12-21 (text, agent-hub-visit-local) — created
+- 12:01 PM · Connor (ME) invited Cameron to host and asked for Jan–Mar dates [201183]
+- 12:34 PM · Cameron (THEM): yes, dates in the next week or so [201208]
+- 1:09 PM · Connor (ME): no rush [201211]
+[Source: Text, Cameron Waggner, rowids 201183, 201208, 201211]

@@ -76,3 +76,8 @@ blocks: []
 - Connor (ME) asked Brandon + Simba which Sundays 1/3–3/28 they can NOT host; 1/3 + 1/10 open first [201182] (stamped 5:00 PM, likely scheduled send)
 - 12:01 PM · Connor (ME) invited Cameron Waggner to host; asked for Jan–Mar dates, 4:30–8 [201183]
 [Source: Text, rowids 201182–201183]
+
+### 2026-12-21 (text, agent-hub-visit-local, evening)
+- 9:12 PM · Brandon Geddes (THEM) can host all Sundays 1/3–3/28 except 1/17, 2/7 [201250]; not yet in PCO
+- 12:34 PM · Cameron Waggner (THEM) is up for hosting; dates to come in the next week or so [201208] → [[Trackers/Actions/Cameron Waggner - Send Connor host dates for January-March 2027]]
+[Source: Text, rowids 201208, 201250]

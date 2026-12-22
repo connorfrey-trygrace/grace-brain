@@ -1,13 +1,13 @@
 ---
 name: "📅 Brandon Geddes: Send Connor availability through Easter 2027"
-status: waiting-on
+status: closure-candidate
 priority: P2
 owner: "Brandon Geddes"
 added: 2026-11-15
 deadline: none
 needs_by: none
 chase_by: "2026-12-21 12:00"
-last_mentioned: "2026-12-14"
+last_mentioned: "2026-12-21"
 waiting_on: "Brandon Geddes since 2026-11-15 — asked at huddle"
 source: "[[Transcripts/2026-11-15 20.17 Sunday Night Huddle — Revelation Series Plan & Host Availability]]"
 projects:
@@ -25,7 +25,7 @@ blocks: []
 - **Chase-by rationale**: 1/3 and 1/10 have no hosts. If nothing by Mon 12/21, text Brandon.
 - **Source**: Connor: "I'm going to ask Brandon and Simba that you guys as soon as you can, send your availability basically until Easter" (31:37).
 - **Why it matters**: skeleton of who hosts / attends each dinner, teaching and question night.
-- **Status**: Waiting; asked "as soon as you can," chase by text 12/21 if nothing.
+- **Status**: Closure candidate 12/21 — Brandon can host every Sunday 1/3–3/28 except 1/17 and 2/7; Connor to confirm the close.
 
 ### 2026-11-15 (transcript) — created
 [Source: [[Transcripts/2026-11-15 20.17 Sunday Night Huddle — Revelation Series Plan & Host Availability]]]
@@ -39,3 +39,10 @@ blocks: []
 
 ### 2026-12-14 (Connor, chat)
 - Connor texted Brandon + Simba (group thread) asking for availability through Easter 3/28, 1/3 and 1/10 first. Chase sent early; chase_by 12/21 stays as the next nudge
+
+### 2026-12-21 (text, agent-hub-visit-local) — closure candidate
+- 9:12 PM · Brandon (THEM): out 1/17 and 2/7, can do all other Sundays on Connor's 1/3–3/28 list [201250]
+- 10:01 PM · Connor (ME) thanked him [201252]
+- → status: waiting-on → closure-candidate
+- Verify: nothing else needed from Brandon before booking him in PCO (1/3, 1/10 first)
+[Source: Text, Brandon Geddes, rowids 201250, 201252]

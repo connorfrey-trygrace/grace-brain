@@ -7,7 +7,7 @@ added: 2026-11-15
 deadline: none
 needs_by: none
 chase_by: "2026-12-21 12:00"
-last_mentioned: "2026-12-14"
+last_mentioned: "2026-12-21"
 waiting_on: "Simba Kanjanda since 2026-11-15 — asked at huddle"
 source: "[[Transcripts/2026-11-15 20.17 Sunday Night Huddle — Revelation Series Plan & Host Availability]]"
 projects:
@@ -35,3 +35,7 @@ blocks: []
 
 ### 2026-12-14 (Connor, chat)
 - Connor texted Brandon + Simba (group thread) asking for availability through Easter 3/28, 1/3 and 1/10 first. Chase sent early; chase_by 12/21 stays as the next nudge
+
+### 2026-12-21 (text, agent-hub-visit-local)
+- 10:01 PM · Connor (ME) nudged Simba in the group thread after Brandon answered; no reply yet [201252]
+[Source: Text, rowid 201252]

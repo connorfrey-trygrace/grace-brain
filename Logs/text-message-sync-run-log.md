@@ -562,3 +562,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-21 08:49 ET | quick refresh | ROWID 201162–201163 | 1 msg (marketing short code 79316) | 0 findings | elapsed <1m
 
 - 2026-12-21 12:10 ET | 22 scanned (201164–201192), 3 Grace findings → 2 notes appended, 0 new, 0 closure candidates
+
+- 2026-12-22 04:06 ET | agent-hub-visit-local: rowid 201192→201254 | 45 in scope | findings 5, folded 5 (4 notes + event log, 1 new note) | closure candidates 1 (Brandon Geddes availability) | elapsed 3m

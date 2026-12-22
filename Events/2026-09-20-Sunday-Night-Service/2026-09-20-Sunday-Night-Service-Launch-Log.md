@@ -813,3 +813,6 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-12-17 1:38 PM (email, sent) · Connor to Callie on Pizza + Revelation: all sounds great, Connor does the printing, trusts Callie's pizza split
 - 2026-12-20 11:38 AM (text) · 12/20 cocoa: Jennifer Claffey asked where the bar goes and whether to clear the coffee bar; Connor: no, a table at the back of the auditorium in front of the AV booth [201115 THEM, 201116-201117 ME]
 - 2026-12-20 7:07 PM (text) · Final count 64 (Michael Thompson submitted it [201136 THEM]); Connor: it went through, Rock report shows "12/13 - 64" until the date refreshes 12/21 [201156 ME]
+
+- 2026-12-21 (text) · 12/20 debrief: Connor to John: 64 attended, good QOTN, few lingered after, possibly because QOTN now follows the message; will keep tinkering [201235 ME]. No reply yet
+- 2026-12-21 (text) · Derek check-in skipped by agreement; Connor told Derek cocoa has been a big hit and sent next year's plan as an image (not readable by the scan) [201212 THEM, 201213–201214 ME]
