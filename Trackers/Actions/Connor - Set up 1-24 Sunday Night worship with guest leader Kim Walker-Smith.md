@@ -38,3 +38,7 @@ blocks: []
 - 12/20 3:11 PM · PCO: Shirell Brew confirmed Vocalist (1/24 Evening Band) [Source: Outlook Inbox, PCO confirmation, 2026-12-20]
 - Earlier: Dec 3 Callie to All Staff already announced Kim leads all four services 1/24 (see Inspira comms-request log)
 [Source: Text, Steve Coy + Seth Addison, rowids 201090–201107; Email, 3 PCO notices 12/20]
+
+### 2026-12-22 (email, cloud 5am)
+- 12/21 10:58 AM · PCO: Janelle Kreykes confirmed Vocalist (1/24 Evening Band)
+- 12/21 11:05 AM · PCO: Neesa Ndiaye confirmed Vocalist (1/24 Evening Band)
