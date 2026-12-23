@@ -19,7 +19,8 @@ blocks: []
 ---
 # 🧪 Connor: Spin up the matching survey app and confer with Brandon and Simba
 
-- [ ] Test Matchbox (match.box); its test event needs a host phone + email and takes up to 6 people
+- [x] Create the Matchbox test event (12/23)
+- [ ] Get up to 6 people through the survey (https://match.box/romantic-maximum-beige-cow), then run matches and the reveal
 - [ ] Try it several times
 - [ ] Confer with Brandon and Simba
 
@@ -43,3 +44,12 @@ blocks: []
 - Pricing on the site: Free up to 50 (phone numbers shared with matches); Basic $4/guest; Premium $95 + $5/guest (hides numbers, block pairs, avoid age gaps); Elite $95 + $8/guest (up to 3 matches each)
 - Test event not created: needs Connor's OK to enter a phone + email
 [Source: Text, rowid 199871; match.box home, privacy, terms]
+- Walked host setup to the question picker with placeholder details (nothing submitted): platonic / romantic / professional modes; romantic asks everyone gender + orientation; age matching optional; host picks 20-30 questions from their list; no write-your-own option seen
+- Not tested yet: taking the survey, match quality, reveal
+- Faith-friendly picks on the list: "Faith gives my life meaning"; "My religion is the foundation of my moral compass"; "I believe in people's ability to change"; "I always have room for new people in my life"; "I befriend all my neighbors". Avoid the themed sets (Spicy etc.); hand-pick
+
+### 2026-12-23 (Connor, chat → Matchbox)
+- Test event created under Connor's work email + cell; 0 of 6 seats used. Admin: https://match.box/romantic-maximum-beige-cow/admin
+- Mode: Romantic (Connor, after a short switch to Platonic); the survey asks everyone gender + sexual orientation
+- Questions: the 6 dating/marriage presets swapped for friendship ones, plus 4 more because the editor wouldn't save at 12; 16 total, saved and confirmed
+- Real phone numbers are shared with matches by default; the reveal step has a switch for temporary numbers
