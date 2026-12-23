@@ -20,14 +20,17 @@ blocks: []
 # 🧪 Connor: Spin up the matching survey app and confer with Brandon and Simba
 
 - [x] Create the Matchbox test event (12/23)
-- [ ] Get up to 6 people through the survey (https://match.box/romantic-maximum-beige-cow), then run matches and the reveal
-- [ ] Try it several times
-- [ ] Confer with Brandon and Simba
+- [x] Run matching with demo people (12/23)
+- [x] Build our own matcher and test on made-up people (12/23)
+- [ ] John okays storing the answers
+- [ ] Connor approves the questions
+- [ ] Get the Rock form set up on its own template (Super Bowl Party currently uses the shared "General Men's Event" template)
+- [ ] First real run: Super Bowl party, Sun 2/14
 
 - **Priority rationale**: P2 `[inferred]`; the note gives no date or purpose.
 - **Source**: Text from Connor to himself, 2026-12-22.
 - **Status**: Active; not started as far as the texts show.
-- **Plan** (Connor, 12/23): try Matchbox (match.box, from Maggie 12/5) first → wider test at the Sun 2/14 Super Bowl party (Valentine's Day) → real mixer Sun 4/11, maybe Sat 4/10 after the Gary Chapman conference. Neither April date is final.
+- **Plan** (Connor, 12/23): build our own, sign-ups through Rock → man/woman matching at the Sun 2/14 Super Bowl party → real mixer Sun 4/11, maybe Sat 4/10 after the Gary Chapman conference. Neither April date is final. Matchbox test event stays as backup.
 - **Related**: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]
 
 ### 2026-12-22 (text, agent-hub-visit-local) — created
@@ -53,3 +56,11 @@ blocks: []
 - Mode: Romantic (Connor, after a short switch to Platonic); the survey asks everyone gender + sexual orientation
 - Questions: the 6 dating/marriage presets swapped for friendship ones, plus 4 more because the editor wouldn't save at 12; 16 total, saved and confirmed
 - Real phone numbers are shared with matches by default; the reveal step has a switch for temporary numbers
+- Tested with Matchbox's 4 demo people (Connor: no need to test with Brandon and Simba). Matching ran and all 4 got a romantic match. Not tested: the guest survey itself, the text messages and reveal. Demo people hold 4 of the 6 seats until removed
+- Orientation question: no setting found to remove it in Romantic mode, and match.box's FAQ doesn't mention one. Possible workaround, not tried: Platonic mode + a custom "man / woman" question set to strict "match people with a different answer". Custom questions are Elite only ($95 + $8/guest)
+
+### 2026-12-23 (Connor, chat) — our own instead of Matchbox
+- Five people each, name cards, no phone numbers; man with woman at both events; Rock for privacy; John okays the data plan first
+- Built: [[Workflows/mixer-match]]. 100 made-up crowds of 22 men / 18 women: everyone got five in 93
+- Rock: Super Bowl Party is instance 590, open, max 200, 0 registered, template "General Men's Event"
+[Source: Connor, chat; trygrace.rockcloud.com/RegistrationInstance/590]
