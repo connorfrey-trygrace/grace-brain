@@ -46,3 +46,7 @@ blocks: []
 
 ### 2026-12-23 (Connor, chat)
 - Surveys, pens and trivia prize: Connor handles them day-of (1/3)
+
+### 2026-12-23 (text, agent-hub-visit-local)
+- 10:55 AM · Connor (ME) sent Derek the morning-service pitch bullets [201297] → the "bigger pizza count / more surveys" checkbox is now live
+[Source: Text, rowid 201297]

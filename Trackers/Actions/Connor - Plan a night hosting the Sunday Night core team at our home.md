@@ -71,3 +71,8 @@ flagged: "2026-12-21 — reason: past deadline by 9 days; no follow-up in 13 day
 
 ### 2026-12-23 (Connor, chat)
 - Connor will send an additional poll; date reopens until it's back
+
+### 2026-12-23 (text, agent-hub-visit-local)
+- 10:37 AM · Connor (ME) posted in the core team group, no readable text, possibly the additional poll [201291]; blank or unreadable replies from Sean, Liz, Michael 10:52–11:00 AM [201296, 201298, 201300]
+- Verify: whether that was the poll, and the results
+[Source: Text, core team group, rowids 201291–201300]

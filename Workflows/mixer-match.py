@@ -11,7 +11,7 @@ avoid (ids separated by ;). Keep real sign-up files OUT of this vault: it syncs 
 
 Method (John + Connor, 2026-12-07 call): rule out bad fits, then let chance do the rest.
 """
-import argparse, collections, csv, html, os, random, sys
+import argparse, bisect, collections, csv, html, os, random, sys
 
 AGES = ["18-24", "25-29", "30-34", "35-39", "40-49", "50+"]
 # (text, type, starter). hard = far-apart answers rule a pair out; soft = small nudge.
@@ -27,6 +27,12 @@ QUESTIONS = [
     ("I laugh at myself easily", "soft", "What's your best embarrassing story?"),
     ("I see myself staying in the DC area", "soft", "What brought you to the DC area?"),
 ]
+# Used when a pair has no unused topic they both rated 4-5.
+GENERAL = ["What's been the best part of your week?", "What's something you're looking forward to?",
+           "What's a meal you could eat every week?", "What did you want to be when you were ten?",
+           "What's the best trip you've ever taken?", "What song have you had on repeat lately?",
+           "What's something you're good at that surprises people?", "Who's had the biggest influence on you?"]
+FIT_WEIGHT = 0.5   # share of the score from similar answers; the rest is luck
 # Rules loosen one step at a time, only for people still short of names.
 # Never loosened: man <-> woman, and "please avoid". (label, age bands apart, hard gap that
 # rules a pair out, may repeat an earlier match, extra names a partner may take on)
@@ -75,12 +81,16 @@ def ruled_out(a, b, past, step=STEPS[0]):
 def match(people, meet, past, rng):
     men = [p for p in people if p["sex"] == "Man"]
     women = [p for p in people if p["sex"] == "Woman"]
-    why, score = collections.Counter(), {}
+    why, score, fits = collections.Counter(), {}, {}
     for m in men:
         for w in women:
             why[ruled_out(m, w, past)] += 1
-            fit = sum(4 - abs(x - y) for x, y in zip(m["q"], w["q"])) / (4 * len(QUESTIONS))
-            score[m["id"], w["id"]] = score[w["id"], m["id"]] = 0.4 * fit + 0.6 * rng.random()  # mostly chance, on purpose
+            fits[m["id"], w["id"]] = sum(4 - abs(x - y) for x, y in zip(m["q"], w["q"]))
+    # Raw similarity bunches in a narrow band, so rank it 0-1 across all pairs to put it on luck's scale.
+    vals = sorted(fits.values())
+    for (i, j), v in fits.items():
+        rank = (bisect.bisect_left(vals, v) + bisect.bisect_right(vals, v)) / (2 * len(vals))
+        score[i, j] = score[j, i] = FIT_WEIGHT * rank + (1 - FIT_WEIGHT) * rng.random()
     why.pop(None, None)
     # The smaller side has to meet more people when numbers are uneven; spread that load.
     small, large = sorted((men, women), key=len)
@@ -111,11 +121,16 @@ def match(people, meet, past, rng):
     return got, how, why
 
 
-def starter(a, b, used):
-    order = sorted(range(len(QUESTIONS)), key=lambda i: (used[a["id"]][i] + used[b["id"]][i], abs(a["q"][i] - b["q"][i]), i))
-    i = order[0]
-    used[a["id"]][i] += 1; used[b["id"]][i] += 1
-    return QUESTIONS[i][2]
+def starter(a, b, used, rng):
+    """A topic both rated 4-5 and neither card has yet; otherwise a general question."""
+    ua, ub = used[a["id"]], used[b["id"]]
+    shared = [s for i, (_, _k, s) in enumerate(QUESTIONS) if a["q"][i] >= 4 and b["q"][i] >= 4 and not ua[s] and not ub[s]]
+    if shared: s = rng.choice(shared)
+    else:
+        low = min(ua[g] + ub[g] for g in GENERAL)
+        s = rng.choice([g for g in GENERAL if ua[g] + ub[g] == low])
+    ua[s] += 1; ub[s] += 1
+    return s
 
 
 def main():
@@ -142,7 +157,7 @@ def main():
     os.makedirs(a.out, exist_ok=True)
     used, line = collections.defaultdict(collections.Counter), {}
     pairs = sorted({tuple(sorted((i, j))) for i in got for j in got[i]})
-    for i, j in pairs: line[i, j] = line[j, i] = starter(by[i], by[j], used)
+    for i, j in pairs: line[i, j] = line[j, i] = starter(by[i], by[j], used, rng)
     with open(os.path.join(a.out, "pairs.csv"), "w", newline="") as f:
         w = csv.writer(f); w.writerow(["a", "b"]); w.writerows(pairs)
     cards = ""

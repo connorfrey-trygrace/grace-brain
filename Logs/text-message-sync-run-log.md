@@ -570,3 +570,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-23 04:10 ET | agent-hub-visit-local: rowid 201254→201284 | 30 in scope | findings 6, folded 6 (4 notes updated, 1 new note, 2 Events rows) | closure candidates 1 (Cameron Waggner host dates) | elapsed 1m
 
 - 2026-12-23 10:04 ET | quick refresh: rowid 201284→201289 | 5 in scope | findings 2, folded 2 (3 notes updated, 1 new note) | closure candidates 0 | elapsed 3m
+
+- 2026-12-23 12:10 ET | agent-hub-visit-local (noon): rowid 201289→201308 | 17 in scope | findings 4, folded 3 (3 notes updated; roster + pitch notes already current) | closure candidates 1 (Cameron Waggner host dates, still pending) | elapsed <1m
