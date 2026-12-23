@@ -66,5 +66,5 @@ blocks: []
 
 ### 2026-12-23 (Connor, chat) — trivia dropped
 - Trivia off 1/3: survey PDF rebuilt without it (old version in /Archive), Host - Close updated in PCO; no prize needed
-- The submitted comms blurb (ClickUp, 12/16) still promises trivia and a prize; Heather not told yet
+- The submitted comms blurb (ClickUp, 12/16) promised trivia and a prize; 4:38 PM · Connor asked Heather (cc Gina) to drop that line, no rush, Heather is on time off [Source: Outlook Sent, "Re: Pizza and Revelation"]
 - 1/3 Partiful description edited to drop the trivia sentence (0 guests at the time)
