@@ -1,7 +1,7 @@
 ---
 name: "🍕 Connor: Prep the Sun 1/3 Pizza + Revelation night (food, drinks, survey, trivia prize)"
 status: active
-priority: P2
+priority: P1
 owner: "Connor Frey"
 added: 2026-12-22
 deadline: 2026-12-30
@@ -31,3 +31,6 @@ blocks: []
 
 ### 2026-12-22 (cloud 5am, Agent Hub) — created
 - Created from Personal Claude's Notion task #160
+
+### 2026-12-23 (cloud 5am, Step 3.5)
+- → priority: P2 → P1 (7 days to deadline)

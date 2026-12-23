@@ -1,7 +1,7 @@
 ---
 name: "🥾 Connor: Prepare Boot Camp Season 4 leader guide and reminder emails"
 status: active
-priority: P3
+priority: P2
 owner: "Connor"
 added: 2026-11-26
 deadline: none
@@ -45,3 +45,6 @@ blocks: []
 - Connor asked for help → drafted S4 leader-guide template (S3 Week 4 format), Mon/Wed email cadence for 1/20–3/10, and a proposed John/Connor split for 1/6
 - Flag cleared
 [Source: Outlook, John's S3 leader emails 9/14–11/2]
+
+### 2026-12-23 (cloud 5am, Step 3.5)
+- → priority: P3 → P2 (needs_by within 21 days)

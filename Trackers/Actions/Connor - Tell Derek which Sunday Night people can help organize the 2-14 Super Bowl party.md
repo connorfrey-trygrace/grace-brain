@@ -51,3 +51,8 @@ blocks: []
 - Derek will pull the names from Connor's list → completed
 - 8:38 AM · Derek: wants the 6 PM list, or everyone who checked "event planning" on the survey. Spreadsheet with both built; reply drafted, not sent
 - 2:37 PM · Connor sent the contact spreadsheet to Derek, Callie and John
+
+### 2026-12-23 (cloud 5am, email)
+- 12-22 8:00 AM · Derek (to Anna, Alexis, Connor): asks Anna/Alexis about Taylor or Maddie as 2/14 party event planner (survey event-planning gift)
+- 12-22 10:41 AM · Anna: both Maddie and Taylor would like to help; Maddie needs encouragement
+[Source: Outlook Inbox, "Super Bowl Event Coordinator", 2026-12-22]
