@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-09
 deadline: 2027-01-03
 needs_by: none
-last_mentioned: "2026-12-21"
+last_mentioned: "2026-12-22"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
 projects:
   - "Sunday Night Launch"
@@ -81,3 +81,7 @@ blocks: []
 - 9:12 PM · Brandon Geddes (THEM) can host all Sundays 1/3–3/28 except 1/17, 2/7 [201250]; not yet in PCO
 - 12:34 PM · Cameron Waggner (THEM) is up for hosting; dates to come in the next week or so [201208] → [[Trackers/Actions/Cameron Waggner - Send Connor host dates for January-March 2027]]
 [Source: Text, rowids 201208, 201250]
+
+### 2026-12-22 (text, agent-hub-visit-local)
+- 1:42 PM · Cameron Waggner (THEM) can host 1/24, 1/31, 2/7, any March Sunday [201265] → [[Trackers/Actions/Cameron Waggner - Send Connor host dates for January-March 2027]]
+[Source: Text, Cameron Waggner, rowid 201265]

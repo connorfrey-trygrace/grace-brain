@@ -7,7 +7,7 @@ added: 2026-11-15
 deadline: none
 needs_by: none
 chase_by: "2026-12-21 12:00"
-last_mentioned: "2026-12-21"
+last_mentioned: "2026-12-22"
 waiting_on: "Simba Kanjanda since 2026-11-15 — asked at huddle"
 source: "[[Transcripts/2026-11-15 20.17 Sunday Night Huddle — Revelation Series Plan & Host Availability]]"
 projects:
@@ -39,3 +39,8 @@ blocks: []
 ### 2026-12-21 (text, agent-hub-visit-local)
 - 10:01 PM · Connor (ME) nudged Simba in the group thread after Brandon answered; no reply yet [201252]
 [Source: Text, rowid 201252]
+
+### 2026-12-22 (text, agent-hub-visit-local)
+- 12/21 10:41 PM · Simba (THEM): will check calendar and answer 12/22 [201261]
+- No dates in texts as of 12/23 4 AM
+[Source: Text, Simba Kanjanda, rowid 201261]
