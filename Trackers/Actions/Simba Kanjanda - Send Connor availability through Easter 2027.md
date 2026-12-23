@@ -6,9 +6,9 @@ owner: "Simba Kanjanda"
 added: 2026-11-15
 deadline: none
 needs_by: none
-chase_by: "2026-12-21 12:00"
-last_mentioned: "2026-12-22"
-waiting_on: "Simba Kanjanda since 2026-11-15 — asked at huddle"
+chase_by: none
+last_mentioned: "2026-12-23"
+waiting_on: "Simba Kanjanda since 2026-12-23 — January answered; Feb–Mar dates still to come"
 source: "[[Transcripts/2026-11-15 20.17 Sunday Night Huddle — Revelation Series Plan & Host Availability]]"
 projects:
   - "Sunday Night Launch"
@@ -22,10 +22,9 @@ blocks: []
 
 - [ ] Simba sends his Sunday Night availability through Easter (3/28/2027).
 
-- **Chase-by rationale**: 1/3 and 1/10 have no hosts. If nothing by Mon 12/21, text Simba.
 - **Source**: Connor: "I'm going to ask Brandon and Simba that you guys as soon as you can, send your availability basically until Easter" (31:37).
 - **Why it matters**: skeleton of who hosts / attends each dinner, teaching and question night.
-- **Status**: Waiting; asked "as soon as you can," chase by text 12/21 if nothing.
+- **Status**: January answered 12/23: 1/3 yes if flights hold (back from Texas 1/2), 1/10 unlikely (lab), 1/17 good, 1/24 + 1/31 TBD. Feb–Mar not sent; no chase needed yet.
 
 ### 2026-11-15 (transcript) — created
 [Source: [[Transcripts/2026-11-15 20.17 Sunday Night Huddle — Revelation Series Plan & Host Availability]]]
@@ -44,3 +43,8 @@ blocks: []
 - 12/21 10:41 PM · Simba (THEM): will check calendar and answer 12/22 [201261]
 - No dates in texts as of 12/23 4 AM
 [Source: Text, Simba Kanjanda, rowid 201261]
+
+### 2026-12-23 (quick refresh, text)
+- 5:42 AM · Simba (THEM) gave January only: 1/3 if flights hold, 1/10 likely in lab ~5 PM, 1/17 good, 1/24 + 1/31 TBD [201288]
+- → chase_by: 2026-12-21 → none; waiting_on: since 2026-12-23 (Feb–Mar)
+[Source: Text, Simba Kanjanda, rowid 201288]

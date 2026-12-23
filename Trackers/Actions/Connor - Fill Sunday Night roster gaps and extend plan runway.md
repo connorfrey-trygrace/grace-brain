@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-09
 deadline: 2027-01-03
 needs_by: none
-last_mentioned: "2026-12-22"
+last_mentioned: "2026-12-23"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
 projects:
   - "Sunday Night Launch"
@@ -26,13 +26,14 @@ blocks: []
 - [x] Run **`snl-extend-plans`** ("Run now") again — done 11/27: runway → 2/14/27
 - [x] Fill 11/29 host + Captain 11/29–12/13 — Connor himself (scheduled confirmed in PCO 11/27)
 - [x] 12/20: running lean (Connor, 12/20)
+- [ ] Book January hosts in PCO. Offered: Brandon all but 1/17 + 2/7; Simba 1/17 (1/3 if flights hold); Cameron 1/24, 1/31, 2/7
 - [ ] Fill 1/3, 1/10, 1/17 rosters (3 / 2 / 0 on; 15 / 16 / 18 open)
 
 - **Priority rationale**: 1/3 is 13 days out with 15 open, incl. Host, Captain, Audio, Slides, Acoustic; only Greeter/Usher sign-ups landing so far.
 - **Deadline rationale**: 1/3 is the next under-staffed Sunday (no 12/27 plan by design).
 - **Needs-by rationale**: requests out by Wed so volunteers can confirm before Sunday.
 - **Status**: Active 12/21 — January sign-up email (12/20) has drawn 3 Greeter/Usher sign-ups; Host, Captain, A/V, Acoustic still open on 1/3, 1/10, 1/17. Runway healthy (2/14). Standing note for the weekly `snl-week-ahead` check; supersedes [[Archive/Actions/Connor - Schedule Sunday Night volunteers for 10-18 onward]] (completed 11/7). Update this note weekly; don't mint a new one.
-- **Notes**: Set Up / Breakdown / Events teams are out of scope (Connor, 10/28). PCO read tool gives plan-level `needed_positions_count` only, not per team. Host blockouts: [[Trackers/Actions/Sunday Night hosts - Enter blockouts through November in PCO]].
+- **Notes**: Set Up / Breakdown / Events teams are out of scope (Connor, 10/28). PCO read tool gives plan-level `needed_positions_count` only, not per team. Host blockouts: [[Archive/Actions/Sunday Night hosts - Enter blockouts through November in PCO]].
 - **Blocked by**: none
 
 ### 2026-12-14 (snl-week-ahead, PCO read)
@@ -85,3 +86,8 @@ blocks: []
 ### 2026-12-22 (text, agent-hub-visit-local)
 - 1:42 PM · Cameron Waggner (THEM) can host 1/24, 1/31, 2/7, any March Sunday [201265] → [[Trackers/Actions/Cameron Waggner - Send Connor host dates for January-March 2027]]
 [Source: Text, Cameron Waggner, rowid 201265]
+
+### 2026-12-23 (quick refresh, text + PCO read)
+- 5:42 AM · Simba (THEM): 1/17 good, 1/3 if flights hold, 1/10 unlikely [201288] → every Sunday 1/3–2/7 now has at least one host offer; none booked in PCO
+- 1/3 roster unchanged: 3 confirmed (Michael Thompson, Shannon Coen, Mikka Mendoza)
+[Source: Text, Simba Kanjanda, rowid 201288; PCO 1804248/93638916]

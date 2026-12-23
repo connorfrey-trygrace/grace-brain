@@ -22,11 +22,11 @@ participants:
 
 ## Since last time *(recap — since the 11/25 sync)*
 - **Attendance at 6 PM:** 75 on 11/29 and 90 on 12/6.
-- **12/13 worship is covered.** Cheryl Brew (via Steve Coy) is leading with a full band. Derek OK'd the band budget 12/2. → [[Trackers/Actions/John Slye - Find a replacement Sunday Night worship leader for 12-13]]
+- **12/13 worship is covered.** Cheryl Brew (via Steve Coy) is leading with a full band. Derek OK'd the band budget 12/2. → [[Archive/Actions/John Slye - Find a replacement Sunday Night worship leader for 12-13]]
 - **12/6 audio was covered** by Joel Osmandjian; JP briefed him 12/3.
 - **2027 Q1 plan is out.** John emailed the Revelation game plan (1/3–3/21) on 11/30.
 - **Curiosity dinners:** all 4 comms requests submitted by 12/1. The 12/13 dinner's Rock registration showed 0 of 12 seats on 12/6; the invite email and SMS to Grace Young Professionals are pending Rock approval. → [[Trackers/Actions/Connor - Prep the Sun 12-13 Curiosity Dinner after Sunday Night (host, food, headcount)]]
-- **Inspira Country Night ran 12/6.** We've asked Inspira for their final headcount. → [[Trackers/Actions/Inspira - Send Grace the final 12-6 Country Night attendance]]
+- **Inspira Country Night ran 12/6.** We've asked Inspira for their final headcount. → [[Archive/Actions/Inspira - Send Grace the final 12-6 Country Night attendance]]
 - **Emily Horneffer recap** went to Derek and team 11/25.
 - **Survey data:** Derek sent survey data 11/25; Connor flagged it as 2025 data on 11/27; Derek replied 11/30 ("Sure did!") with an attachment.
 
@@ -36,7 +36,7 @@ participants:
 - The band sent its invoices to Connor instead of to Derek: William Brew, Shirell, Jonathan Mark, Fred Mason III, Jason Seiler. $200 each, $1,000 total.
 - Connor is forwarding them per Derek's 10/1 routing (vendors invoice Derek directly; Jen sets up bill.com; Derek authorizes).
 - **Ask:** does forwarding work this time, or should the musicians resend to Derek directly?
-- Ref: [[Trackers/Actions/Connor - Send the five 12-13 band invoices to Derek for bill.com]]
+- Ref: [[Archive/Actions/Connor - Send the five 12-13 band invoices to Derek for bill.com]]
 
 ## 2. A Sunday Night recap meeting
 - On 12/6, Seth asked whether Sunday Night has a recap like the Sunday-morning Tuesday one. Connor said there's no system yet and offered to get the details from Derek.
@@ -58,7 +58,7 @@ participants:
 ## 5. Sean and Liz as host candidates *(only if it didn't come up at 3 PM)*
 - Derek's standing answer (11/16) is to hold off. On 11/18 he said "you two go ahead" to Connor and John. The item is on Connor's add-list for today's 3 PM call with John.
 - **Ask:** report what John said, or confirm it stays on hold.
-- Ref: [[Trackers/Actions/Connor - Talk with John Slye about Sean and Liz as host candidates]]
+- Ref: [[Archive/Actions/Connor - Talk with John Slye about Sean and Liz as host candidates]]
 
 ---
 

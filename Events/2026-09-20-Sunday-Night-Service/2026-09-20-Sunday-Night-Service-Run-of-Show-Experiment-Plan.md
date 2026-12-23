@@ -140,7 +140,7 @@ So a person who comes on **9/20**, has the exact conversation this whole design 
 
 | Piece | Where it lives | State |
 |---|---|---|
-| Small-groups funnel | [[Trackers/Actions/Connor - Ask Alexis Hendrickson to encourage young-professional small groups out of the Sunday night service]] | On Hold, date-locked **2026-12-01** |
+| Small-groups funnel | [[Archive/Actions/Connor - Ask Alexis Hendrickson to encourage young-professional small groups out of the Sunday night service]] | On Hold, date-locked **2026-12-01** |
 | Tap-to-connect / Meet Grace | [[Archive/Actions/Connor - Ask Heather Noble whether NFC tapping will be ready for Sept 20]] | Waiting on Heather |
 | Leader-watch ("nobody named up front") | 8-Week Plan, *Things that have to be true* → Ongoing | Connor, ongoing |
 | Feedback form (the only weekly instrument that could ask) | [[Archive/Actions/Connor - Build the Sunday night feedback form as a Rock connect form]] | Active |

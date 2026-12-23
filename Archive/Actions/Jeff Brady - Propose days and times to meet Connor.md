@@ -35,8 +35,8 @@ blocks: []
 ### 2026-11-10 (text, quick refresh)
 - 8:09 AM · Connor (ME) picked Sat 12/5 noon (maps link); offered to come to Arlington [198319–198321]
 - 8:20 AM · Jeff (THEM) agreed [198324]
-- → dated meeting split out: [[Trackers/Actions/Connor - Meet Jeff Brady 12-5 noon]]
+- → dated meeting split out: [[Archive/Actions/Connor - Meet Jeff Brady 12-5 noon]]
 [Source: Text, Jeff Brady, rowids 198319, 198324]
 
 ### 2026-11-10 (Connor, chat) — closed
-- Connor confirmed; meeting tracked in [[Trackers/Actions/Connor - Meet Jeff Brady 12-5 noon]]
+- Connor confirmed; meeting tracked in [[Archive/Actions/Connor - Meet Jeff Brady 12-5 noon]]

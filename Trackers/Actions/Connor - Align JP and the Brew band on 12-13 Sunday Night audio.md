@@ -25,7 +25,7 @@ blocks: []
 - **Priority rationale**: guest band on stage Sunday; nothing found showing JP knows the format or call time.
 - **Needs-by rationale**: Saturday, so nothing surfaces Sunday afternoon.
 - **Status**: **Completed 2026-12-14** — 12/13 service ran with the Brew band; Connor confirmed closed.
-- **Related**: [[Trackers/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]] · [[Trackers/Actions/Connor - Build the 12-13 Sunday Night plan content in PCO]]
+- **Related**: [[Archive/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]] · [[Trackers/Actions/Connor - Build the 12-13 Sunday Night plan content in PCO]]
 
 ### 2026-12-10 (quick refresh, text)
 - 10:33 AM · Brian (group) asked if the 4 PCO song arrangements are right [200320]; Connor: Seth off this weekend [200346 ME]

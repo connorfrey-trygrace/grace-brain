@@ -23,7 +23,7 @@ blocks: []
 - [x] Derek confirms Jonathan Mark's invoice went through bill.com (12/14)
 - [x] ~~Text Jonathan Mark~~ (dropped — Connor, 12/21: don't bother him) ((240) 595-5902): $200 check mailed 12/11 by bill.com, should arrive ~12/16
 
-- **Notes**: **Closure candidate (12/14):** Derek confirmed payment went through — bill.com mailed a $200 check 12/11, expected ~12/16. Verify: Jonathan receives it. Follow-up to [[Trackers/Actions/Connor - Send the five 12-13 band invoices to Derek for bill.com]] (completed 12/7; all 5 forwarded to graceccbills@bill.com).
+- **Notes**: **Closure candidate (12/14):** Derek confirmed payment went through — bill.com mailed a $200 check 12/11, expected ~12/16. Verify: Jonathan receives it. Follow-up to [[Archive/Actions/Connor - Send the five 12-13 band invoices to Derek for bill.com]] (completed 12/7; all 5 forwarded to graceccbills@bill.com).
 - **Blocked by**: Derek's reply
 
 ### 2026-12-14 (Mac 4am, text) — created

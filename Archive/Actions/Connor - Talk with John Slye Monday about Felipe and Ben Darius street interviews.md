@@ -25,7 +25,7 @@ blocks: []
 - **Source**: Text from John Slye, 2026-12-01 (chat2).
 - **Deadline rationale**: John set "Monday afternoon" [199671] → Mon 12/7; no time yet.
 - **Priority rationale**: P1 by escalation window (5 days out).
-- **Related**: [[Trackers/Actions/Connor - Remind John Slye about his young-greeters vision for January]] (Felipe thread)
+- **Related**: [[Archive/Actions/Connor - Remind John Slye about his young-greeters vision for January]] (Felipe thread)
 - **Agenda**: [[Agendas/2026-12-07 Connor–John Slye Call Agenda]]
 - **Status**: **Completed 2026-12-07** — call held 3 PM; follow-on work → [[Trackers/Actions/Connor - Shape the Revelation street-interview plan]]
 

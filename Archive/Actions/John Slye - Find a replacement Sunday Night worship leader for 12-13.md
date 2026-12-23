@@ -47,7 +47,7 @@ blocks: []
 - 1:03 PM · Derek OKs band budget [199710]
 - 1:58 PM · Connor confirms Cheryl; she'll report once musicians confirmed [199713]
 - → status: waiting-on → closure-candidate (leader sourced via Steve Coy, not John; John may not know)
-- Musicians tracked in [[Trackers/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]]
+- Musicians tracked in [[Archive/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]]
 [Source: iMessage, Cheryl Brew + Derek Adye, 2026-12-02]
 
 ### 2026-12-02 (Connor, chat)

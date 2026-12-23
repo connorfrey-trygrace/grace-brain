@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-22
 deadline: 2026-12-30
 needs_by: none
-last_mentioned: "2026-12-22"
+last_mentioned: "2026-12-23"
 source: "Agent Hub Grace Tasks, added by Personal Claude from the 1/3 Partiful on Connor's calendar, 2026-12-21"
 projects:
   - "Sunday Night Launch"
@@ -19,14 +19,18 @@ blocks: []
 ---
 # 🍕 Connor: Prep the Sun 1/3 Pizza + Revelation night (food, drinks, survey, trivia prize)
 
-- [ ] Order and assign pizza and drinks early (Connor is in Nashville 12/24-12/27)
-- [ ] Topic survey ready
-- [ ] Trivia question and prize (trivia waits on John's sermon notes)
+- [x] Pizza and drinks: Callie has them (12/17), sized for ~75
+- [x] Topic survey drafted: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Survey.pdf]]
+- [x] Trivia question picked: Rev 21:16 cube, ~1,400 miles, closest wins
+- [ ] If Derek pitches it in the morning services: tell Callie a bigger pizza count, print more than 100 surveys
+- [ ] Print the surveys (Connor; 100 copies planned)
+- [ ] Pens for the survey (not covered in Callie's yes)
+- [ ] Trivia prize
 - [ ] 1/3 roster still empty as of 12/20; see the roster-gaps item
 
 - **Deadline rationale**: Notion due 12/30, ahead of the Sun 1/3 night (7:15-8:00 PM, back of the auditorium, after the 6 PM service).
 - **Source**: Notion Grace Tasks #160 (Personal Claude, 12/21); no vault note existed.
-- **Notes**: The pizza requests item covers 2/7, 2/21 and 3/21 only, not 1/3.
+- **Notes**: Connor is in Nashville 12/24–12/27. Decisions made in [[Trackers/Actions/Connor - Decide on John Slye's 1-3 post-service info-gathering idea]]. The pizza requests item covers 2/7, 2/21 and 3/21 only, not 1/3.
 - **Related**: [[Trackers/Actions/Connor - Submit Rock + comms requests for 2-7, 2-21, 3-21 Sunday Night pizza]] · [[Trackers/Actions/Connor - Fill Sunday Night roster gaps and extend plan runway]] · [[Trackers/Actions/Connor - Close the 1-3 Sunday Night plan content gaps (songs, QOTN, close)]]
 
 ### 2026-12-22 (cloud 5am, Agent Hub) — created
@@ -34,3 +38,8 @@ blocks: []
 
 ### 2026-12-23 (cloud 5am, Step 3.5)
 - → priority: P2 → P1 (7 days to deadline)
+
+### 2026-12-23 (quick refresh, text + vault check)
+- Food, survey and trivia question were already settled 12/14–12/17; checklist corrected
+- 9:07 AM · John (THEM) wants Derek to pitch 1/3 from all 3 morning services [201289] → [[Trackers/Actions/Connor - Answer John Slye on the 1-3 morning-service pitch for pizza night]]
+[Source: Text, John Slye, rowid 201289]

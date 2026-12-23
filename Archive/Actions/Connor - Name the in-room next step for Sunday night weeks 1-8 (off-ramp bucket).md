@@ -30,7 +30,7 @@ people:
 
 All three ideas that score ● on the Off-ramp column of the bucket matrix are **absent from weeks 1–8**: assigned seating (out on capacity), consistent groups (the deferred second experiment), tap-to-connect (unconfirmed for 9/20). The four real off-ramp pieces are scattered, and the earliest one wakes up **2026-12-01**:
 
-- [[Trackers/Actions/Connor - Ask Alexis Hendrickson to encourage young-professional small groups out of the Sunday night service]] — On Hold, date-locked 12/01
+- [[Archive/Actions/Connor - Ask Alexis Hendrickson to encourage young-professional small groups out of the Sunday night service]] — On Hold, date-locked 12/01
 - [[Archive/Actions/Connor - Ask Heather Noble whether NFC tapping will be ready for Sept 20]] — Waiting on Heather; `chase_by` 2026-08-18
 - Leader-watch ("nobody named up front") — ongoing, Connor
 - [[Archive/Actions/Connor - Build the Sunday night feedback form as a Rock connect form]] — active; the only weekly instrument that could ask

@@ -2,7 +2,7 @@
 type: changelog
 date: 2026-08-18
 tier: 2
-touches: ["[[Trackers/Actions/Connor - Ask Alexis Hendrickson to encourage young-professional small groups out of the Sunday night service]]", "[[Archive/Actions/DerekHeather's team - Marketingwebsite for the Sunday night service]]", "[[People/Good Noodles]]", "[[Contacts/Phone-Index]]"]
+touches: ["[[Archive/Actions/Connor - Ask Alexis Hendrickson to encourage young-professional small groups out of the Sunday night service]]", "[[Archive/Actions/DerekHeather's team - Marketingwebsite for the Sunday night service]]", "[[People/Good Noodles]]", "[[Contacts/Phone-Index]]"]
 trigger: "Texts, Alexis Hendrickson ↔ Connor, 2026-08-18, folded in by the text-message sync"
 ---
 # Two statements about Alexis Hendrickson corrected: the December small-groups ask is no longer cold, and 8/23's lobby is now formally hers

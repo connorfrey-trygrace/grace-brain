@@ -26,7 +26,7 @@ participants:
 - **2/14 Super Bowl Sunday:** Derek submitted the event and comms requests on 12/11. Callie's registration page is live. Connor is running A/V. Per Derek's 12/15 email, it's a normal 5 PM service (music, sermon, QOTN) with the party at 6. → [[Trackers/Actions/Connor - Run A-V for the 2-14 Super Bowl party]]
 - **6 PM survey list:** Connor sent Derek and Callie a Rock contact spreadsheet on 12/16 (97 of 122 respondents). Kay pulls the remaining names on or after 12/21. → [[Trackers/Actions/Connor - Identify who said they'd come to the evening service in the 2026 survey]]
 - **Safety policy:** Derek emailed the "Keeping Grace Safe for Everyone" policy and script to All Staff on 12/16.
-- **Sean and Liz:** at the 12/7 call, John decided to hold off on both as hosts. → [[Trackers/Actions/Connor - Talk with John Slye about Sean and Liz as host candidates]]
+- **Sean and Liz:** at the 12/7 call, John decided to hold off on both as hosts. → [[Archive/Actions/Connor - Talk with John Slye about Sean and Liz as host candidates]]
 - **1/3 audio is covered.** JP is away 12/26–1/6; Becky runs audio on 1/3.
 - **Recap meeting:** on 12/9 Derek said Brian runs the Tuesday recap. Brian hasn't answered, so this is on hold until 1/4 (Connor, 12/20).
 

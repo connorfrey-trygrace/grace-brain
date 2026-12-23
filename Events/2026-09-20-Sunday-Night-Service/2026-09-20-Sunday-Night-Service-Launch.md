@@ -409,7 +409,7 @@ Use [[Workflows/Internal-Event-Checklist]] — copy in at active status (by ~Sep
 ## 🧭 Hosts, survey data + Advent — Derek sync 2026-11-25
 
 Source: [[Transcripts/2026-11-25 17.17 Connor–Derek Bi-weekly Sync — Host Vetting, Survey Data & Advent Invites]]
-- **Host vetting**: no formal policy; Derek removes barriers. Kaymin Dixon: try once, carefully. Cameron Wagner: yes. Jacob Garcia suggested (Derek offered to tap him). Sean Liesegang + Liz Goodiel: hold off on stage roles for now; John may override → [[Trackers/Actions/Connor - Talk with John Slye about Sean and Liz as host candidates]]
+- **Host vetting**: no formal policy; Derek removes barriers. Kaymin Dixon: try once, carefully. Cameron Wagner: yes. Jacob Garcia suggested (Derek offered to tap him). Sean Liesegang + Liz Goodiel: hold off on stage roles for now; John may override → [[Archive/Actions/Connor - Talk with John Slye about Sean and Liz as host candidates]]
 - **Recruiting plays (Derek)**: pitch the endgame up front ("come one night, then let's talk"); "secret shopper" guests for feedback; Grace reimburses a regular's meal (Cam, Emily Horneffer, Simba) for taking newcomers to dinner — receipt photo to Derek
 - **Length**: Derek prefers about an hour; optional segments (e.g. Seth's live songwriting, Q&A) at the end so people can leave. Connor now announces a 7:15 end at the top
 - **Attendance**: ~70 on Russ's night (he brought ~20), 60 the next week, about half of them new. Derek: the average attender comes about once a month

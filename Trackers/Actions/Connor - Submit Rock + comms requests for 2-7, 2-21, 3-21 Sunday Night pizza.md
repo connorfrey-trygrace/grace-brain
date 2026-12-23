@@ -8,7 +8,7 @@ deadline: none
 needs_by: 2027-01-24
 last_mentioned: "2026-12-20"
 source: "Connor, chat 2026-12-20 — \"lets plan on pizza for 2/7, 2/21, and 3/21\" (open Sundays in the spring calendar)"
-workstream: "Sunday Night"
+workstream: "Sunday Service (weekly)"
 projects:
   - "Sunday Night Launch"
 people:

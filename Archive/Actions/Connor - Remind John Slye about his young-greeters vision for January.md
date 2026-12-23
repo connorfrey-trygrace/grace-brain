@@ -27,7 +27,7 @@ blocks: []
 [Source: iMessage, John Slye, 2026-12-01, rowids 199646, 199653]
 
 ### 2026-12-01 (text, agent-hub-visit-local)
-- 7:55 PM · Connor (ME) texted John: would like Felipe at more evening services [199661]; call set for Mon 12/7 → [[Trackers/Actions/Connor - Talk with John Slye Monday about Felipe and Ben Darius street interviews]]
+- 7:55 PM · Connor (ME) texted John: would like Felipe at more evening services [199661]; call set for Mon 12/7 → [[Archive/Actions/Connor - Talk with John Slye Monday about Felipe and Ben Darius street interviews]]
 - → status: active → closure-candidate. Verify: did 199661 cover the reminder (young greeters for set Revelation Sundays), or does it still need saying Monday?
 [Source: iMessage, John Slye, 2026-12-01, rowid 199661]
 

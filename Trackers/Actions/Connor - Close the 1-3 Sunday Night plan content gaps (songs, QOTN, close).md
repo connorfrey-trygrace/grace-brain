@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-21
 deadline: 2026-12-30
 needs_by: 2026-12-30
-last_mentioned: "2026-12-21"
+last_mentioned: "2026-12-23"
 source: "snl-service-prep check, PCO plan 93638916 (Sun 1/3), 2026-12-21"
 projects:
   - "Sunday Night Launch"
@@ -22,11 +22,12 @@ blocks: []
 
 - [ ] Worship songs into PCO under the Worship header (Seth Addison): no song items at all yet
 - [ ] QOTN picked (John Slye) + "Host - QOTN" Confidence Monitor Notes written (segue to the question); "QOTN Answer: John" item empty too
+- [ ] Message item title: PCO says "What Needs to Stop?"; the 12/22 outline says "Who Gets to Form You?". Scripture item says Daniel 1; the outline opens on Revelation 1:3, then Daniel 1:7–8
 - [ ] "Host - Close": confirm no peer-discussion prompts / off-ramp line on 1/3 is deliberate (pizza survey + trivia replaces discussion)
 
 - **Deadline rationale**: plan done by Wed 12/30 for Vacca's Thursday-morning render (12/31). Brian's holiday service-order cutoff (12/17 2 PM) already passed, so changes after it may need a note to Brian.
 - **Ready on 1/3**: Host - Welcome, Announcements, Submit + Intro John, Close all carry CM notes; Scripture = Daniel 1 (no verification caveat, NIV standard); landing page for 1/3 submitted via ClickUp 12/8.
-- **Notes**: QOTN itself runs on the Q&A-board bookmarklet, so the gap is the host segue, not a slide. 1/3 is billed as the Revelation launch ("Pizza and Revelation") but the message item reads "What Needs to Stop? — Daniel 1"; trusting PCO, worth a glance.
+- **Notes**: QOTN itself runs on the Q&A-board bookmarklet, so the gap is the host segue, not a slide.
 - **Related**: [[Trackers/Actions/Connor - Remind Seth to fill out PCO every Tuesday night]] · [[Trackers/Actions/Connor - Submit Sunday Night service-order and slide changes for 12-20, 12-24, 1-3 by 12-17 2 PM]]
 
 ### 2026-12-21 (snl-service-prep check) — created
@@ -35,3 +36,8 @@ blocks: []
 - Same gaps as the 12/16 + 12/17 entries on the 12/17-cutoff note, still open
 - No Seth setlist email since 12/14
 [Source: PCO 1804248/93638916; Outlook 2026-12-14 → 12-21]
+
+### 2026-12-23 (quick refresh, email + PCO read)
+- 12/22 1:42 PM · Brian Parker (for John) sent the 1/3 outline: "Who Gets to Form You?"; Rev 1:3, Dan 7 / Rev 13, Dan 1:7–8, Dan 10:12
+- PCO still has the old title; no songs; Host - QOTN + QOTN Answer still empty
+[Source: Outlook Inbox, "1/3/2027 Sermon Outline", 2026-12-22; PCO 1804248/93638916]

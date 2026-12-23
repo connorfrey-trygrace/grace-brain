@@ -28,7 +28,7 @@ blocks: []
 - **Priority rationale**: John: "didn't have to do right away."
 - **Deadline rationale**: Connor parked it until next week (12/14). If the street footage is meant to run before Revelation starts 1/3, it has to be shot before Christmas; the lobby studio (weeks 3–4) has more room.
 - **Status**: On hold until Mon 12/21 (Connor, 12/14). Goal set, method still open.
-- **Related**: [[Trackers/Actions/Connor - Talk with John Slye Monday about Felipe and Ben Darius street interviews]] (completed) · [[Trackers/Actions/John Slye - Share notes from the 12-8 Revelation planning meeting with Connor]]
+- **Related**: [[Archive/Actions/Connor - Talk with John Slye Monday about Felipe and Ben Darius street interviews]] (completed) · [[Trackers/Actions/John Slye - Share notes from the 12-8 Revelation planning meeting with Connor]]
 
 ### 2026-12-07 (transcript) — created
 - John floated it; Connor: "I'll keep chewing on that"; John liked the Will suggestion

@@ -32,7 +32,7 @@ blocks: []
 - **Priority rationale**: Vacca renders slides from PCO Thursday AM — and Vacca is out 12/13 (slides operator still unlined).
 - **Needs-by rationale**: Wednesday PCO cadence.
 - **Notes**: Song links are not used (Connor, 11/11) — not a gap. Per John's staff email, Connor announces Bible Labs + Curiosity Dinners during the 12/13 message.
-- **Related**: prior week [[Archive/Actions/Connor - Build the 12-06 Sunday Night plan content in PCO]] · [[Trackers/Actions/John Slye - Find a replacement Sunday Night worship leader for 12-13]] · [[Trackers/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]] · [[Trackers/Actions/Connor - Line up a Sunday Night slides operator for 12-13 (Vacca out)]] · [[Trackers/Actions/Connor - Submit Sunday Night QR landing-page comms request every Tuesday]]
+- **Related**: prior week [[Archive/Actions/Connor - Build the 12-06 Sunday Night plan content in PCO]] · [[Archive/Actions/John Slye - Find a replacement Sunday Night worship leader for 12-13]] · [[Archive/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]] · [[Trackers/Actions/Connor - Line up a Sunday Night slides operator for 12-13 (Vacca out)]] · [[Trackers/Actions/Connor - Submit Sunday Night QR landing-page comms request every Tuesday]]
 
 ### 2026-12-07 (weekly SNL service-prep check) — created
 - Plan 92214548 (Dec 13): 1 item — "Worship" header, no description, no song → checks 1–5 all open
@@ -47,7 +47,7 @@ blocks: []
 ### 2026-12-07 (transcript)
 - QOTN picked with John: discernment without clear direction / "be still" vs. "go" (15 votes), paired with the 9-vote calling question
 - Connor committed to send John the questions in a readable format
-- Message: "Does God Hear Me?" (Zechariah, prayer life); outline via sermon-outline email today → [[Trackers/Actions/John Slye - Send Connor the 12-13 sermon outline and stage notes]]
+- Message: "Does God Hear Me?" (Zechariah, prayer life); outline via sermon-outline email today → [[Archive/Actions/John Slye - Send Connor the 12-13 sermon outline and stage notes]]
 - Hosts 12/13: Brandon + Simba; Jean Paul back on sound; band rehearses 3:30
 [Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]]
 

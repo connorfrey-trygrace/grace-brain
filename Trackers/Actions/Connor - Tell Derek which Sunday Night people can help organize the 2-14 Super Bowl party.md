@@ -26,7 +26,7 @@ blocks: []
 - **Priority rationale**: no hard date, but advertising starts early January.
 - **Needs-by rationale**: bring the names to the Mon 12/21 Derek sync; advertising starts early January.
 - **Notes**: Derek's 12/8 meeting notes: "Need to talk to Connor to see who from Sunday night is up for helping to organize." Callie leads the party specifics. Suggested plan: 5 PM service, food + potluck, 20 round tables.
-- **Related**: [[Trackers/Actions/Connor - Loop Callie into the 2-14 Super Bowl party plan]], [[Trackers/Actions/Connor - Run A-V for the 2-14 Super Bowl party]]
+- **Related**: [[Archive/Actions/Connor - Loop Callie into the 2-14 Super Bowl party plan]], [[Trackers/Actions/Connor - Run A-V for the 2-14 Super Bowl party]]
 
 ### 2026-12-09 (quick refresh, email) — created
 - 12:02 PM · Derek's Revelation meeting notes name Connor for Sunday Night organizing help

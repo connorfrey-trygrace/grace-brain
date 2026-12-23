@@ -26,7 +26,7 @@ resolved: 2026-12-07
 
 - **Status**: **Completed 2026-12-07** — all 5 musicians named via individual invoices (William drums, Shirell vocals, Jonathan Mark bass, Fred Mason III keys, Jason Seiler guitar), $1,000.
 - **Needs-by rationale**: Sunday Night PCO due Wednesday 12/9 (guest worship leader → Connor enters worship items).
-- **Related**: [[Trackers/Actions/John Slye - Find a replacement Sunday Night worship leader for 12-13]]
+- **Related**: [[Archive/Actions/John Slye - Find a replacement Sunday Night worship leader for 12-13]]
 
 ### 2026-12-02 (quick refresh, text) — created
 - 11:10 AM · Cheryl (via Steve Coy) offers to cover Seth 12/13 [199692]; wants full band, doesn't play [199694]; husband drums [199696]

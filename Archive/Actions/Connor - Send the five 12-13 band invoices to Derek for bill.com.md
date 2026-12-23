@@ -24,7 +24,7 @@ resolved: 2026-12-07
 
 - **Notes**: Routing per Derek 10/1 — vendors email invoices to Derek directly (forwarded invoices hide detail in bill pay); Jen sets up bill.com, Derek authorizes. These came to Connor instead.
 - **Needs-by rationale**: before the band plays 12/13.
-- **Related**: [[Trackers/Actions/Connor - Answer Cheryl Brew on 12-13 musician pay logistics]] · [[Trackers/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]]
+- **Related**: [[Archive/Actions/Connor - Answer Cheryl Brew on 12-13 musician pay logistics]] · [[Archive/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]]
 
 ### 2026-12-07 (quick refresh, email) — created
 - 12/6 1:56–7:08 PM · William Brew emails 5 individual invoices to Connor; none forwarded yet

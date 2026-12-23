@@ -65,7 +65,7 @@ blocks: []
 - John's flow: Ugly Sweater Sunday wrap → Hallelujah Chorus trivia (Jean Paul plays) → "it's Revelation" → 2026 survey #1 ask → hands to Connor
 - Connor's slot ~90 seconds; one message: Bible Lab is the path
 - Open: a second person on stage (Simba, Brandon or Skylar), timing of Connor's entry
-- Connor sends John his thoughts after John's notes/outline arrive → [[Trackers/Actions/John Slye - Send Connor the 12-13 sermon outline and stage notes]]
+- Connor sends John his thoughts after John's notes/outline arrive → [[Archive/Actions/John Slye - Send Connor the 12-13 sermon outline and stage notes]]
 [Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]]
 
 ### 2026-12-07 (quick refresh, email)

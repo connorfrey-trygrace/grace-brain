@@ -21,10 +21,10 @@ resolved: 2026-12-07
 
 - [x] Reply to Cheryl: OK to give her husband Connor's number; one invoice or one per musician; electronic or paper check.
 
-- **Status**: **Completed 2026-12-07** — Connor answered all three questions 12/6 [200003, 200004]; band followed the template (5 individual invoices). Forwarding to Derek tracked in [[Trackers/Actions/Connor - Send the five 12-13 band invoices to Derek for bill.com]].
+- **Status**: **Completed 2026-12-07** — Connor answered all three questions 12/6 [200003, 200004]; band followed the template (5 individual invoices). Forwarding to Derek tracked in [[Archive/Actions/Connor - Send the five 12-13 band invoices to Derek for bill.com]].
 - **Notes**: Steve says her name is spelled **Shirell**, not Cheryl (voice-to-text) [200001 THEM, 200005 ME]. Phone-Index/note titles still say Cheryl — Connor's call whether to rename.
 - **Needs-by rationale**: Settle before the 12/9 PCO deadline so the band isn't chasing it the week of 12/13.
-- **Related**: [[Trackers/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]]
+- **Related**: [[Archive/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]]
 
 ### 2026-12-06 (agent-hub-visit-local, text) — created
 - 12/5 6:32 PM · Cheryl: Steve says pay goes through Connor; husband handles musicians [199934 THEM]

@@ -10,7 +10,7 @@ tags: [agenda]
 people:
   - "[[People/John Slye]]"
   - "[[People/Connor Frey]]"
-source: "John's agenda text 2026-12-07 9:36 AM [200081]; Connor's adds from [[Trackers/Actions/Connor - Talk with John Slye Monday about Felipe and Ben Darius street interviews]], [[Trackers/Actions/Connor - Build the 12-13 Sunday Night plan content in PCO]], [[Trackers/Actions/Connor - Promote the January Bible teaching from the 12-13 morning stage]], [[Trackers/Actions/Connor - Talk with John Slye about Sean and Liz as host candidates]]"
+source: "John's agenda text 2026-12-07 9:36 AM [200081]; Connor's adds from [[Archive/Actions/Connor - Talk with John Slye Monday about Felipe and Ben Darius street interviews]], [[Trackers/Actions/Connor - Build the 12-13 Sunday Night plan content in PCO]], [[Trackers/Actions/Connor - Promote the January Bible teaching from the 12-13 morning stage]], [[Archive/Actions/Connor - Talk with John Slye about Sean and Liz as host candidates]]"
 ---
 # Connor–John Slye Call
 

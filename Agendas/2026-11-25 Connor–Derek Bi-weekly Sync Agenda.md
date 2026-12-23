@@ -34,13 +34,13 @@ participants:
 ## 1. Sean and Liz as host candidates
 - On 11/16 Derek said to hold off and handle it with care. On 11/17 John said "let's discuss," and on 11/18 Derek said "you two go ahead." Connor and John have not had that call yet.
 - **Ask:** is Derek's "hold off" still the answer, or should Connor take it to John now?
-- Ref: [[Trackers/Actions/Connor - Talk with John Slye about Sean and Liz as host candidates]]
+- Ref: [[Archive/Actions/Connor - Talk with John Slye about Sean and Liz as host candidates]]
 
 ## 2. December coverage
 - **12/13:** John is finding a replacement Sunday Night worship leader (committed 11/13). That same day Connor promotes the 1/10 Bible teaching from the AM stage, and the first curiosity dinner follows Sunday Night.
 - **Roster:** 11/29 host and captain are covered by Connor. 12/6 Audio and the 12/13 Greeters and Band are still open.
 - **Ask:** anything Derek knows about 12/13 worship, or anyone he'd suggest?
-- Ref: [[Trackers/Actions/John Slye - Find a replacement Sunday Night worship leader for 12-13]] · [[Trackers/Actions/Connor - Fill Sunday Night roster gaps and extend plan runway]]
+- Ref: [[Archive/Actions/John Slye - Find a replacement Sunday Night worship leader for 12-13]] · [[Trackers/Actions/Connor - Fill Sunday Night roster gaps and extend plan runway]]
 
 ## 3. 12/15 All Staff share
 - Connor's evening-service share moved from 11/17 to the 12/15 All Staff, 12–2 PM, in person.
