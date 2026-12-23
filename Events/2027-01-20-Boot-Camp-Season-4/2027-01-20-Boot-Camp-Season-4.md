@@ -18,16 +18,16 @@ participants:
 ---
 # 🥾 Boot Camp Season 4 (Winter 2027)
 
-**Wed 1/20 – Wed 3/10/2027 · 8 weeks · 7:00 PM.** Continues [[Events/2026-09-16-Boot-Camp-Fall-Relaunch/2026-09-16-Boot-Camp-Fall-Relaunch]] (Season 3 format carries over).
+**Wed 1/20 – Wed 3/17/2027 · 8 weeks, skipping Ash Wednesday 2/10 · 7:00 PM.** Continues [[Events/2026-09-16-Boot-Camp-Fall-Relaunch/2026-09-16-Boot-Camp-Fall-Relaunch]] (Season 3 format carries over).
 
 *Working plan drafted 2026-11-26 from the vault only (Agent Mail MSG-80). Dates marked (proposed) are backward-planned suggestions, not commitments anyone made.*
 
 ## Known facts
-- Booked Wed 1/20–3/10, 8 weeks (Callie email 11/11). Alexis OK'd the 1/20 start and created Rock group "Bible Bootcamp - Winter 2027" (11/16).
-- Ash Wednesday is 2/10 (week 4). Heather Noble is running an Ash Wednesday marketing campaign; John wants the cross in the mall hall (11/11–11/13).
+- Booked Wed 1/20–3/10 (Callie email 11/11); skipping 2/10 puts week 8 on 3/17, room not confirmed. Alexis OK'd the 1/20 start and created Rock group "Bible Bootcamp - Winter 2027" (11/16).
+- Ash Wednesday is 2/10 (no Boot Camp). Heather Noble is running an Ash Wednesday marketing campaign; John wants the cross in the mall hall (11/11–11/13).
 - Curriculum: **Daniel + Revelation — decided** (Connor, 11/27; fits the 2026 survey's top request "What is My Purpose"). John's table-leader pulse survey is still unsent, now only for what to change/keep → [[Trackers/Actions/John Slye - Send a Boot Camp pulse survey to table leaders (Season 4)]].
 - Connor's input to John: keep January start, no format changes; most helpful = reminder emails and the time-stamped leader guide; storytellers may get harder to find.
-- **1/6 leader roundup**: John invited ~23 on 12/16: dinner Wed 1/6, 7 PM at Grace, RSVP to John → [[Trackers/Actions/John Slye - Send the 1-6 Boot Camp leader roundup invitation]]. Connor drafts what he'll share and reviews it with John before 1/6 → [[Trackers/Actions/Connor - Prepare Boot Camp Season 4 leader guide and reminder emails]]. John's framing: Season 4, what's worked, heading into Revelation; build "camaraderie and curiosity" among the guys. Rock group roster (~70) is a poor food headcount. Start 1/20 and the Ash Wednesday skip reconfirmed. Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]
+- **1/6 leader roundup** → [[Agendas/2027-01-06 Boot Camp S4 Leader Roundup Agenda]]: John invited ~23 on 12/16: dinner Wed 1/6, 7 PM at Grace, RSVP to John → [[Trackers/Actions/John Slye - Send the 1-6 Boot Camp leader roundup invitation]]. Connor drafts what he'll share and reviews it with John before 1/6 → [[Trackers/Actions/Connor - Prepare Boot Camp Season 4 leader guide and reminder emails]]. John's framing: Season 4, what's worked, heading into Revelation; build "camaraderie and curiosity" among the guys. Rock group roster (~70) is a poor food headcount. Start 1/20 and the Ash Wednesday skip reconfirmed. Source: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]
 - Season 3 format to carry over (7/19 leaders' lunch): stage start then small tables, same table weekly, facilitator per table, 1–3 deep questions, optional mingle. AV scope was 2 working mics. Food ordered weekly via Callie, arrives 6:45 PM.
 
 ## Backward timeline

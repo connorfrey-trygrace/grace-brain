@@ -380,7 +380,7 @@ def meeting_rows(notes, today):
 def brief(notes, today):
     """Work queue for a session Connor is about to start. Urgency only -- this is
     not an inventory; the sweep view is. Ordered most-urgent first, capped."""
-    due, week, decide, stalled, unparked = [], [], [], [], []
+    due, week, decide, stalled, unparked, undated = [], [], [], [], [], []
     status_by_file = {x["file"]: x["status"] for x in notes}
     horizon_days = {}   # file -> days out, so the horizon bucket sorts by date not band
     for n in notes:
@@ -441,6 +441,10 @@ def brief(notes, today):
             bucket.append((pri, n["file"], why))
         elif n["flagged"]:
             stalled.append((pri, n["file"], n["flagged"][:60]))
+        elif st != "waiting-on" and not any((cb, nb, dl)):
+            # Added 2026-12-23: an undated active item had no bucket, so it never
+            # printed here (Tory + Kendra follow-up, missed until Connor asked).
+            undated.append((pri, n["file"], "active, no date"))
 
     print("# START HERE — %s" % today.strftime("%Y-%m-%d (%a)"))
     meets = meeting_rows(notes, today)
@@ -454,6 +458,7 @@ def brief(notes, today):
         ("[?]", "Decisions waiting on you", decide, 8),
         ("[~]", "Unparked — on-hold trigger reached", unparked, 5),
         ("[.]", "Flagged / stalled", stalled, 5),
+        ("[ ]", "No date set — list any he can act on today", undated, 8),
     ):
         if not rows:
             continue
@@ -470,7 +475,7 @@ def brief(notes, today):
             print("  %-3s %s  <- %s" % (pri, f, why))
         if len(rows) > cap:
             print("  ... +%d more (see the full sweep view)" % (len(rows) - cap))
-    if not any((meets, due, week, decide, unparked, stalled)):
+    if not any((meets, due, week, decide, unparked, stalled, undated)):
         print("\n  Nothing urgent. Clear runway.")
 
 

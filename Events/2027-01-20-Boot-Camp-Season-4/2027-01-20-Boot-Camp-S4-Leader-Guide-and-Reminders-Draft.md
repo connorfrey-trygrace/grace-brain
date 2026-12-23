@@ -38,16 +38,19 @@ Built from John's Season 3 format (Week 4 Leader Guide PDF, 10/5; "Boot Camp Ton
 
 ## Reminder-email cadence (Season 3 pattern)
 
+**John sends these** (Connor, 12/23), same as Season 3.
+
 | Wk | Night | Mon: guide email (PDF + storyteller) | Wed AM: "Tonight" email | Notes |
 |---|---|---|---|---|
 | 1 | Wed 1/20 | Mon 1/18 (MLK Day) | Wed 1/20 | Launch; include leader email list (S3 Week 1 did) |
 | 2 | Wed 1/27 | Mon 1/25 | Wed 1/27 | |
 | 3 | Wed 2/3 | Mon 2/1 | Wed 2/3 | |
-| 4 | Wed 2/10 | Mon 2/8 | Wed 2/10 | **Ash Wednesday.** Boot Camp leader pairs for ashes pending 1/6 |
-| 5 | Wed 2/17 | Mon 2/15 | Wed 2/17 | |
-| 6 | Wed 2/24 | Mon 2/22 | Wed 2/24 | |
-| 7 | Wed 3/3 | Mon 3/1 | Wed 3/3 | "Two weeks to go" (S3 sent one) |
-| 8 | Wed 3/10 | Mon 3/8 | Wed 3/10 | Final night; "Finish strong" email |
+| – | Wed 2/10 | – | – | **No Boot Camp: Ash Wednesday.** |
+| 4 | Wed 2/17 | Mon 2/15 | Wed 2/17 | |
+| 5 | Wed 2/24 | Mon 2/22 | Wed 2/24 | |
+| 6 | Wed 3/3 | Mon 3/1 | Wed 3/3 | |
+| 7 | Wed 3/10 | Mon 3/8 | Wed 3/10 | "Two weeks to go" (S3 sent one) |
+| 8 | Wed 3/17 | Mon 3/15 | Wed 3/17 | Final night; "Finish strong" email. Room for 3/17 not confirmed |
 
 **Wed AM "Tonight" email, reusable body** (S3 shape):
 - Food starts at 6:45. Be at your table, grab food, connect as guys arrive; use an icebreaker from the guide.
@@ -55,11 +58,8 @@ Built from John's Season 3 format (Week 4 Leader Guide PDF, 10/5; "Boot Camp Ton
 - One line on tonight's story (flag it if it's heavy).
 - Thanks/encouragement. See you at 6:45.
 
-## Connor at the 1/6 roundup (to review with John)
-John's framing (12/7 call): Season 4, what's worked, heading into Revelation, camaraderie + curiosity. Proposed split:
-- **John:** vision; Daniel + Revelation and why; storytellers.
-- **Connor:** how the night runs (flow above, ground rules); what leaders get each week (Mon guide, Wed reminder); table text threads; attendance by table headcount (Kay/Melissa thread); Ash Wednesday leader pairs ask.
+## 1/6 roundup
+Moved to [[Agendas/2027-01-06 Boot Camp S4 Leader Roundup Agenda]].
 
 ## Open (John)
 - Curriculum content for weeks 1–8 + storyteller schedule.
-- Who sends the emails: John in S3. Connor could draft them for John to send.

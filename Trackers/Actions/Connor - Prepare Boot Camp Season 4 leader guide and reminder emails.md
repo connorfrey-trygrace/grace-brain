@@ -1,12 +1,13 @@
 ---
 name: "🥾 Connor: Prepare Boot Camp Season 4 leader guide and reminder emails"
-status: active
+status: waiting-on
+waiting_on: "John Slye since 2026-12-23 — reply on the 1/6 agenda split, Ash Wednesday ask, 3/17 room"
 priority: P2
 owner: "Connor"
 added: 2026-11-26
 deadline: none
-needs_by: 2027-01-13
-last_mentioned: "2026-12-20"
+needs_by: 2027-01-06
+last_mentioned: "2026-12-23"
 source: "Agent Mail MSG-80 from Personal Claude (Connor's 11/25 ask); plan in [[Events/2027-01-20-Boot-Camp-Season-4/2027-01-20-Boot-Camp-Season-4]]"
 projects:
   - "Boot Camp Season 4"
@@ -18,13 +19,14 @@ blocks: []
 ---
 # 🥾 Connor: Prepare Boot Camp Season 4 leader guide and reminder emails
 
-- [ ] Prepare the time-stamped leader guide and weekly reminder-email cadence (the two things Connor named most helpful) for the 8 weeks, working off John's curriculum.
-- [ ] Decide what Connor shares at the 1/6 roundup (vs. John) and review it with John before 1/6
+- [ ] (waiting on John's curriculum) Prepare the time-stamped leader guide and weekly reminder-email cadence (the two things Connor named most helpful) for the 8 weeks, working off John's curriculum.
+- [x] Draft the 1/6 roundup agenda → [[Agendas/2027-01-06 Boot Camp S4 Leader Roundup Agenda]]
+- [ ] Settle the agenda with John before 1/6 (emailed 12/23)
 
 - **Source**: Agent Mail MSG-80, plan note [[Events/2027-01-20-Boot-Camp-Season-4/2027-01-20-Boot-Camp-Season-4]].
-- **Needs-by rationale**: Proposed: ready by 1/13, a week before opening.
+- **Needs-by rationale**: the 1/6 roundup; the agenda is Connor's only live piece (Connor, 12/23). Leader guide target stays 1/13, on John's curriculum.
 - **Priority rationale**: P3. Season 4 opens 1/20; dates are proposed backward-plan targets, not commitments.
-- **Status**: Active. Template + cadence drafted 12/20 → [[Events/2027-01-20-Boot-Camp-Season-4/2027-01-20-Boot-Camp-S4-Leader-Guide-and-Reminders-Draft]]; weekly content waits on John's curriculum; review with John before 1/6.
+- **Status**: Waiting on John's reply to the 1/6 agenda email (12/23). Guide template drafted; weekly content waits on John's curriculum, and John sends the weekly emails.
 
 ### 2026-11-26 (cloud 5am, agent hub)
 - Created from MSG-80 plan
@@ -48,3 +50,11 @@ blocks: []
 
 ### 2026-12-23 (cloud 5am, Step 3.5)
 - → priority: P3 → P2 (needs_by within 21 days)
+
+### 2026-12-23 (Connor, chat)
+- Decided: John sends the weekly leader emails
+- Connor: the 1/6 agenda is what's needed; everything else waits on John → agenda drafted
+- needs_by → 2027-01-06 (was 2027-01-13)
+- Corrected: draft cadence had a session on Ash Wed 2/10; S4 skips it, week 8 is 3/17
+- Emailed John the agenda ("1/6 Boot Camp leader dinner - draft agenda"), asking: does the split work, Ash Wednesday ask that night, room for 3/17
+- → status: active → waiting-on
