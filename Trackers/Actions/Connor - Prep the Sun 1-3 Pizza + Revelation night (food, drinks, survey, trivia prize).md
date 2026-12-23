@@ -22,7 +22,8 @@ blocks: []
 - [x] Pizza and drinks: Callie has them (12/17), sized for ~75
 - [x] Topic survey drafted: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Survey.pdf]]
 - [x] Trivia question picked: Rev 21:16 cube, ~1,400 miles, closest wins
-- [ ] If Derek pitches it in the morning services: tell Callie a bigger pizza count, print more than 100 surveys
+- [x] Tell Callie the pizza count could top 75 if Derek pitches it in the morning services (texted 12/23)
+- [ ] If Derek pitches it: print more than 100 surveys
 - [ ] Print the surveys (Connor; 100 copies planned)
 - [ ] Pens for the survey (not covered in Callie's yes)
 - [ ] Trivia prize
@@ -53,3 +54,9 @@ blocks: []
 
 ### 2026-12-23 (Connor, chat)
 - FYI text to Callie drafted: Derek may pitch at the 3 morning services, turnout could top ~75. Connor sends; not sent yet
+
+### 2026-12-23 (text, quick refresh)
+- 2:06 PM · Connor (ME) told Callie turnout could top 75; asked about ordering nearby so extra is easy [201316]; no reply yet
+- 2:06 PM · Connor (ME) told John the pizza order may be tight: morning folks may all arrive right around pizza time [201317]; no reply yet
+- 2:10 PM · Derek (THEM) liked the pitch bullets [201319]
+[Source: Text, rowids 201316, 201317, 201319]
