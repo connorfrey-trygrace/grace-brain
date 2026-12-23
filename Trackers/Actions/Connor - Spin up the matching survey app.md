@@ -1,5 +1,5 @@
 ---
-name: "🧪 Connor: Spin up the matching survey app and confer with Brandon and Simba"
+name: "🧪 Connor: Spin up the matching survey app"
 status: active
 priority: P2
 owner: "Connor Frey"
@@ -12,12 +12,10 @@ projects:
   - "Sunday Night Launch"
 people:
   - "[[People/Connor Frey]]"
-  - "[[People/Simba Kanjanda]]"
-  - "[[People/Good Noodles]]"
 blocked_by: []
 blocks: []
 ---
-# 🧪 Connor: Spin up the matching survey app and confer with Brandon and Simba
+# 🧪 Connor: Spin up the matching survey app
 
 - [x] Create the Matchbox test event (12/23)
 - [x] Run matching with demo people (12/23)
@@ -31,7 +29,7 @@ blocks: []
 - **Source**: Text from Connor to himself, 2026-12-22.
 - **Status**: Active; not started as far as the texts show.
 - **Plan** (Connor, 12/23): build our own, sign-ups through Rock → man/woman matching at the Sun 2/14 Super Bowl party → real mixer Sun 4/11, maybe Sat 4/10 after the Gary Chapman conference. Neither April date is final. Matchbox test event stays as backup.
-- **Related**: [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]
+- **Related**: [[Trackers/Actions/Connor - Bring Brandon and Simba up to speed on the Revelation plan]] (split out 12/23; separate topic) · [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]
 
 ### 2026-12-22 (text, agent-hub-visit-local) — created
 - 3:48 PM · Connor (ME) note to self [201256]
@@ -64,3 +62,5 @@ blocks: []
 - Built: [[Workflows/mixer-match]]. 100 made-up crowds of 22 men / 18 women: everyone got five in 93
 - Rock: Super Bowl Party is instance 590, open, max 200, 0 registered, template "General Men's Event"
 [Source: Connor, chat; trygrace.rockcloud.com/RegistrationInstance/590]
+- Traced Demo Man 1 (Connor's ask) and fixed two flaws: starters ignored whether either person cared about the topic; luck was drowning out answers
+- Brandon + Simba half of the 12/22 note is about the Revelation plan, not matching → split into its own item

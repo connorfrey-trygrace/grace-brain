@@ -38,5 +38,9 @@ Gives each guest five people to meet, always man with woman, each with a convers
 
 Test with fake people: `python3 "Workflows/mixer-match.py" --demo 22 18 --out DIR`
 
+## How it picks
+- **People:** score is half similar answers (ranked against all pairs), half luck (`FIT_WEIGHT`). Names are spread evenly first, then partners are traded where that raises the combined score. In a crowd of about 40 the rules leave few options, so answers only shift matches a little; bigger crowds give them more room.
+- **Questions:** a topic both people rated 4-5 that neither card has yet, picked at random; otherwise one from the `GENERAL` list.
+
 ## How rules loosen
 Only for people short of names: partner takes up to 2 extra → wider age range → wider age plus further apart on faith/kids → repeat match. Never loosened: man with woman, and "rather not be matched with".
