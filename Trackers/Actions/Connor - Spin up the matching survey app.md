@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-23
 deadline: none
 needs_by: none
-last_mentioned: "2026-12-22"
+last_mentioned: "2026-12-23"
 source: "Text from Connor (note to self), 2026-12-22"
 projects:
   - "Sunday Night Launch"
@@ -29,7 +29,7 @@ blocks: []
 
 - **Priority rationale**: P2 `[inferred]`; the note gives no date or purpose.
 - **Source**: Text from Connor to himself, 2026-12-22.
-- **Status**: Active; not started as far as the texts show.
+- **Status**: Active; matcher built and tested on made-up people, form drafted; John's OK on storing answers still open.
 - **Plan** (Connor, 12/23): build our own, sign-ups through Rock → man/woman matching at the Sun 2/14 Super Bowl party → real mixer Sun 4/11, maybe Sat 4/10 after the Gary Chapman conference. Neither April date is final. Matchbox test event stays as backup.
 - **Related**: [[Trackers/Actions/Connor - Bring Brandon and Simba up to speed on the Revelation plan]] (split out 12/23; separate topic) · [[Transcripts/2026-12-07 16.00 Connor–John Slye Call — QOTN, Host Pool & Revelation Street Interviews]]
 
@@ -70,3 +70,7 @@ blocks: []
 - Suggested to Connor, not decided: ask looking for (serious / just meeting people), age range open to, and split kids into have / want
 - Form draft: [[Events/2027-02-14-Super-Bowl-Party/Mixer-Sign-Up-Form-DRAFT.docx]], from the shortlist Connor agreed to. Divorce question left out: it only works if we also ask who has been married
 - Connor: only staff and Claude see raw answers. Form wording updated to say so; how long to keep them is still open
+
+### 2026-12-23 (text)
+- 12:23 PM · Connor (ME) told John why Rock + Claude over Matchbox: free, repeatable, no orientation question; no reply yet [201315]
+[Source: Text, rowid 201315]

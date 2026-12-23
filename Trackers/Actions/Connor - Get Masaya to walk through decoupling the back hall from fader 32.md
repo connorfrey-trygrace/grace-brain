@@ -1,6 +1,6 @@
 ---
 name: "🎚️ Connor: Get Masaya to walk through decoupling the back hall from fader 32"
-status: waiting
+status: waiting-on
 priority: P1
 owner: "Connor"
 added: 2026-12-14
@@ -39,4 +39,4 @@ blocks: []
 - needs_by: 2026-12-20 → 2027-01-03
 
 ### 2026-12-23 (Connor, chat)
-- No follow-up text; up to Masaya → status: active → waiting, chase_by: none
+- No follow-up text; up to Masaya → status: active → waiting-on, chase_by: none
