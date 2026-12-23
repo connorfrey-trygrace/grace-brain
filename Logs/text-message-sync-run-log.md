@@ -576,3 +576,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-23 13:09 ET | quick refresh: rowid 201308→201315 | 7 in scope | findings 2, folded 2 (matching app note; new waiting-on for John re singles leader); 201312 already logged | closure candidates 0 | elapsed 1m
 
 - 2026-12-23 14:16 ET | quick refresh: rowid 201315→201319 | 4 in scope | findings 3, folded 3 (1/3 pizza note) | closure candidates 0 | elapsed 1m
+
+- 2026-12-23 15:45 ET | quick refresh: rowid 201319→201330 | 11 in scope | findings 2, folded 2 (Tory + Kendra replies, thread closed) | closure candidates 0 | elapsed 1m

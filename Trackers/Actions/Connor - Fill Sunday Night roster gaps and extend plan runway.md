@@ -26,19 +26,20 @@ blocks: []
 - [x] Run **`snl-extend-plans`** ("Run now") again — done 11/27: runway → 2/14/27
 - [x] Fill 11/29 host + Captain 11/29–12/13 — Connor himself (scheduled confirmed in PCO 11/27)
 - [x] 12/20: running lean (Connor, 12/20)
-- [x] Hosts added in PCO 12/23 (requests sent 12/23, unconfirmed): 1/3 + 1/10 Connor + Brandon; 1/17 Connor + Simba; 1/24 Connor + Cameron (Cameron's first night); 1/31 Brandon + Cameron
+- [x] Hosts added in PCO 12/23 (requests sent 12/23): 1/3 + 1/10 Connor + Brandon; 1/17 Connor + Simba; 1/24 Connor + Cameron (Cameron's first night); 1/31 Brandon + Cameron
 - [x] Add Cameron to SNL-Host in Rock (12/23)
 - [x] Send the January Host requests from PCO (12/23)
 - [x] Connor accepted 1/3, 1/10, 1/17, 1/24 (12/23)
-- [ ] Other hosts accept: Brandon 1/3, 1/10, 1/31; Simba 1/17; Cameron 1/24, 1/31
+- [x] Brandon accepted 1/3, 1/10, 1/31; Simba accepted 1/17 (12/23)
+- [ ] Cameron accepts 1/24, 1/31
 - [ ] Confirm Cameron shows on the PCO Evening Connection team after the next Rock→PCO sync
 - [ ] February hosts: not scheduled yet (Connor: January only for now). Cameron offered 2/7 + any March Sunday; Brandon all but 2/7; Simba's dates still to come
-- [ ] Fill 1/3, 1/10, 1/17 rosters (3 / 2 / 0 on; 15 / 16 / 18 open)
+- [ ] Fill 1/3, 1/10, 1/17 rosters (5 / 4 / 2 on; 14 / 15 / 17 open)
 
-- **Priority rationale**: 1/3 is 13 days out with 15 open, incl. Host, Captain, Audio, Slides, Acoustic; only Greeter/Usher sign-ups landing so far.
+- **Priority rationale**: 1/3 is the next service with 14 open, incl. Captain, Audio, Slides, Acoustic; hosts are set.
 - **Deadline rationale**: 1/3 is the next under-staffed Sunday (no 12/27 plan by design).
 - **Needs-by rationale**: requests out by Wed so volunteers can confirm before Sunday.
-- **Status**: Active 12/21 — January sign-up email (12/20) has drawn 3 Greeter/Usher sign-ups; Host, Captain, A/V, Acoustic still open on 1/3, 1/10, 1/17. Runway healthy (2/14). Standing note for the weekly `snl-week-ahead` check; supersedes [[Archive/Actions/Connor - Schedule Sunday Night volunteers for 10-18 onward]] (completed 11/7). Update this note weekly; don't mint a new one.
+- **Status**: Active 12/21 — January sign-up email (12/20) has drawn 3 Greeter/Usher sign-ups; hosts confirmed 1/3, 1/10, 1/17 (12/23). Captain, A/V, Acoustic still open on 1/3. Runway healthy (2/14). Standing note for the weekly `snl-week-ahead` check; supersedes [[Archive/Actions/Connor - Schedule Sunday Night volunteers for 10-18 onward]] (completed 11/7). Update this note weekly; don't mint a new one.
 - **Notes**: Set Up / Breakdown / Events teams are out of scope (Connor, 10/28). PCO read tool gives plan-level `needed_positions_count` only, not per team. Host blockouts: [[Archive/Actions/Sunday Night hosts - Enter blockouts through November in PCO]].
 - **Blocked by**: none
 
@@ -132,3 +133,8 @@ blocks: []
 - January Host requests sent for all 5 Sundays, 2 people each, standard Planning Center Scheduling Email; PCO showed "Messages sent!" each time
 [Source: PCO 1804248, plans 93638916–93638920]
 - Connor's four Host spots accepted in PCO at Connor's request
+
+### 2026-12-23 (quick refresh, email + PCO read)
+- 2:27 PM · Brandon accepted Host 1/3, 1/10, 1/31; 3:41 PM · Simba accepted Host 1/17. No Cameron notice yet
+- 1/3: 5 on (Connor + Brandon Host, Michael Thompson, Shannon Coen, Mikka Mendoza), 14 open: Audio 1, Slides 1, Acoustic 1, Captain 1, Aud Doors 2, Front 2, Hall 4, Usher 2
+[Source: Outlook Inbox, PCO notices, 2026-12-23; PCO 1804248/93638916]
