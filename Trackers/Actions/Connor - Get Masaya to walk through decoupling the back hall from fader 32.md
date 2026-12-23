@@ -7,7 +7,7 @@ added: 2026-12-14
 deadline:
 needs_by: 2027-01-03
 last_mentioned: "2026-12-23"
-waiting_on: "Masaya since 2026-12-13 — walkthrough; up to Masaya (Connor, 12/23)"
+waiting_on: "Masaya since 2026-12-13 — walkthrough; up to Masaya, no chase"
 chase_by: none
 source: "iMessage, Connor → Masaya, 2026-12-13"
 projects:

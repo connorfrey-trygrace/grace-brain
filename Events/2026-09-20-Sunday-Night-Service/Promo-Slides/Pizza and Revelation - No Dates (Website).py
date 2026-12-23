@@ -1,4 +1,4 @@
-"""Pizza + Revelation promo, all four pizza Sundays (rev 12-20: dates + time, Heather's unaltered white icon): real oven photo, light shafts pulled from its own flames, ember-to-Stable-Blue wash, Lato.
+"""Pizza + Revelation, no dates: reusable website copy Heather asked for 12-23. Same art as "Winter Dates", which she approved, minus the date line: real oven photo, light shafts pulled from its own flames, ember-to-Stable-Blue wash, Lato.
 Photo: Fabrizio Pullara, unsplash.com/photos/vHRFraV4U00 (Unsplash License). Needs numpy + pillow."""
 import importlib.util, pathlib
 import numpy as np
@@ -37,12 +37,11 @@ F=(W/"assets/fonts").as_uri()
 html=f'''<meta charset=utf-8><style>
 @font-face{{font-family:L;font-weight:400;src:url('{F}/Lato-Regular.ttf')}}@font-face{{font-family:L;font-weight:900;src:url('{F}/Lato-Black.ttf')}}
 *{{margin:0;box-sizing:border-box}}body{{width:1920px;height:1080px;overflow:hidden;font-family:L;color:#fff;background:url('{(HERE/"bg3.png").as_uri()}')}}
-.t{{position:absolute;left:110px;top:0;height:1080px;display:flex;flex-direction:column;padding-top:62px;text-shadow:0 4px 34px rgba(16,8,20,.6)}}
-.d{{font-weight:900;font-size:76px;line-height:1;letter-spacing:.05em;margin-bottom:26px;color:#2F97A0}}
+.t{{position:absolute;left:110px;top:0;height:1080px;display:flex;flex-direction:column;padding-top:122px;text-shadow:0 4px 34px rgba(16,8,20,.6)}}
 h1{{font-weight:900;font-size:250px;line-height:.9;letter-spacing:-.012em;text-transform:uppercase;margin-left:-12px}}
 p{{font-weight:900;font-size:50px;line-height:1.1;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;margin-top:36px}}
 .w{{position:absolute;left:110px;bottom:70px;font-weight:900;font-size:58px;line-height:1.1;text-shadow:0 4px 30px rgba(16,8,20,.7)}}
 .g{{position:absolute;right:70px;bottom:62px;height:110px}}
-</style><div class=t><div class=d>JAN 3 &middot; FEB 7 &middot; FEB 21 &middot; MAR 21</div><h1>Pizza +<br>Revelation</h1><p>The Four Cheeses of the Apocalypse</p></div><div class=w>7:15 PM, right after Sunday Night Service</div><img class=g src='{(HERE/"g3.png").as_uri()}'>'''
+</style><div class=t><h1>Pizza +<br>Revelation</h1><p>The Four Cheeses of the Apocalypse</p></div><div class=w>7:15 PM, right after Sunday Night Service</div><img class=g src='{(HERE/"g3.png").as_uri()}'>'''
 sp=importlib.util.spec_from_file_location("d",W/"discussion-slide-build.py");d=importlib.util.module_from_spec(sp);sp.loader.exec_module(d)
-d.render(html,HERE/"Pizza and Revelation - Spring Dates.png",HERE); (HERE/"bg3.png").unlink(); (HERE/"g3.png").unlink()
+d.render(html,HERE/"Pizza and Revelation - No Dates (Website).png",HERE); (HERE/"bg3.png").unlink(); (HERE/"g3.png").unlink()

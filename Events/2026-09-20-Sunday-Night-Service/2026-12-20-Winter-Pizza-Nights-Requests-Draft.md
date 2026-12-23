@@ -67,7 +67,7 @@ No registration link needed. This follows the 6 PM service, so the room is alrea
 *(none yet)*
 
 ## Promo slide
-- 2026-12-20: "Pizza and Revelation - Spring Dates.png" (Sunday Visuals/Sunday Night; source in Promo-Slides/): all four dates, "7:15 PM, right after Sunday Night Service", Heather's unaltered GC_Icon_White_RGB per her 12/17 email. Not yet in PCO or sent to Heather.
+- 2026-12-20: "Pizza and Revelation - Spring Dates.png" (Sunday Visuals/Sunday Night; source in Promo-Slides/, renamed "Winter Dates" there 12/23): all four dates, "7:15 PM, right after Sunday Night Service", Heather's unaltered GC_Icon_White_RGB per her 12/17 email. Not yet in PCO or sent to Heather.
 - 2026-12-20: schedule graphics, same four cards: "Pizza Nights Schedule - Phone.png" (1080x1920) + "Pizza Nights Schedule - Slide.png" (1920x1080), Sunday Visuals/Sunday Night; source "Pizza Nights Schedule.py" in Promo-Slides/.
 
 ## Partiful (created 2026-12-20, Connor's account, Private/link-only, 7:15–8:00 PM, Grace Community Church 4238 Wilson Blvd — Auditorium (back), cover = spring-dates slide)

@@ -1,4 +1,4 @@
-"""Spring Sunday Night schedule (every Sunday 1/3-3/21): phone (1080x1920) + slide (1920x1080), same cards.
+"""Winter Sunday Night schedule (every Sunday 1/3-3/21): phone (1080x1920) + slide (1920x1080), same cards.
 Source of dates: Trackers/Milestones.md + the pizza-nights draft (2026-12-20). Background = flat dark navy (no photo).
 Brand book palette only (Reference/Grace-Brand-Guideline.md): Active Blue #2F97A0 pizza, Cloud Gray #E3E3E3 Bible Lab,
 Cinder Gray #ABABAB Curiosity Dinner + registration badge, Stable Blue #1C3B6B cards. #0E1F3A/#132A4D = darkened Stable Blue for the page. Lato, Heather's GC icon unaltered."""
