@@ -21,7 +21,9 @@ blocks: []
 - [x] Run matching with demo people (12/23)
 - [x] Build our own matcher and test on made-up people (12/23)
 - [ ] John okays storing the answers
-- [ ] Connor approves the questions
+- [x] Draft the sign-up form (12/23)
+- [ ] Connor circulates the draft for feedback, then settles the questions
+- [ ] Update the matcher to the final questions and retest
 - [ ] Get the Rock form set up on its own template (Super Bowl Party currently uses the shared "General Men's Event" template)
 - [ ] First real run: Super Bowl party, Sun 2/14
 
@@ -64,3 +66,7 @@ blocks: []
 [Source: Connor, chat; trygrace.rockcloud.com/RegistrationInstance/590]
 - Traced Demo Man 1 (Connor's ask) and fixed two flaws: starters ignored whether either person cared about the topic; luck was drowning out answers
 - Brandon + Simba half of the 12/22 note is about the Revelation plan, not matching → split into its own item
+- Connor: similarity doesn't matter, only filtering out dealbreakers. Matcher simplified to that; faith and kids never loosen
+- Suggested to Connor, not decided: ask looking for (serious / just meeting people), age range open to, and split kids into have / want
+- Form draft: [[Events/2027-02-14-Super-Bowl-Party/Mixer-Sign-Up-Form-DRAFT.docx]], from the shortlist Connor agreed to. Divorce question left out: it only works if we also ask who has been married
+- Connor: only staff and Claude see raw answers. Form wording updated to say so; how long to keep them is still open

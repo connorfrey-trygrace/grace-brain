@@ -11,33 +11,31 @@ avoid (ids separated by ;). Keep real sign-up files OUT of this vault: it syncs 
 
 Method (John + Connor, 2026-12-07 call): rule out bad fits, then let chance do the rest.
 """
-import argparse, bisect, collections, csv, html, os, random, sys
+import argparse, collections, csv, html, os, random, sys
 
 AGES = ["18-24", "25-29", "30-34", "35-39", "40-49", "50+"]
-# (text, type, starter). hard = far-apart answers rule a pair out; soft = small nudge.
+# (text, type, starter). dealbreaker = far-apart answers rule a pair out; topic = only used to pick a starter.
 QUESTIONS = [
-    ("My faith shapes my everyday decisions", "hard", "Where has your faith shown up this week?"),
-    ("I'm still figuring out what I believe", "soft", "What's a question about God you'd love answered?"),
-    ("I'd like to have kids someday, or already do", "hard", "What did your family do really well growing up?"),
-    ("I recharge by being around people", "soft", "What does your perfect Saturday look like?"),
-    ("I'd rather be outside than inside", "soft", "What's the best place you've been outdoors?"),
-    ("I like a plan more than a surprise", "soft", "What's the best thing that ever happened to you unplanned?"),
-    ("I can talk about hard things without shutting down", "soft", "Who in your life gives the best advice?"),
-    ("Serving others is a regular part of my life", "soft", "If you had a free day to help someone, what would you do?"),
-    ("I laugh at myself easily", "soft", "What's your best embarrassing story?"),
-    ("I see myself staying in the DC area", "soft", "What brought you to the DC area?"),
+    ("My faith shapes my everyday decisions", "dealbreaker", "Where has your faith shown up this week?"),
+    ("I'm still figuring out what I believe", "topic", "What's a question about God you'd love answered?"),
+    ("I'd like to have kids someday, or already do", "dealbreaker", "What did your family do really well growing up?"),
+    ("I recharge by being around people", "topic", "What does your perfect Saturday look like?"),
+    ("I'd rather be outside than inside", "topic", "What's the best place you've been outdoors?"),
+    ("I like a plan more than a surprise", "topic", "What's the best thing that ever happened to you unplanned?"),
+    ("I can talk about hard things without shutting down", "topic", "Who in your life gives the best advice?"),
+    ("Serving others is a regular part of my life", "topic", "If you had a free day to help someone, what would you do?"),
+    ("I laugh at myself easily", "topic", "What's your best embarrassing story?"),
+    ("I see myself staying in the DC area", "topic", "What brought you to the DC area?"),
 ]
 # Used when a pair has no unused topic they both rated 4-5.
 GENERAL = ["What's been the best part of your week?", "What's something you're looking forward to?",
            "What's a meal you could eat every week?", "What did you want to be when you were ten?",
            "What's the best trip you've ever taken?", "What song have you had on repeat lately?",
            "What's something you're good at that surprises people?", "Who's had the biggest influence on you?"]
-FIT_WEIGHT = 0.5   # share of the score from similar answers; the rest is luck
-# Rules loosen one step at a time, only for people still short of names.
-# Never loosened: man <-> woman, and "please avoid". (label, age bands apart, hard gap that
-# rules a pair out, may repeat an earlier match, extra names a partner may take on)
-STEPS = [("strict", 1, 3, False, 0), ("partner takes extra", 1, 3, False, 2), ("wider age", 2, 3, False, 2),
-         ("wider age + faith/kids", 3, 4, False, 2), ("repeat match", 3, 4, True, 2)]
+HARD_GAP = 3   # answers this far apart on a dealbreaker question = ruled out
+# Dealbreakers never loosen: man <-> woman, "please avoid", and the dealbreaker questions. Only for people
+# still short of names: (label, age bands apart, may repeat an earlier match, extra names a partner may take)
+STEPS = [("strict", 1, False, 0), ("partner takes extra", 1, False, 2), ("wider age", 2, False, 2), ("repeat match", 2, True, 2)]
 
 
 def load(path):
@@ -69,28 +67,23 @@ def demo(men, women, rng):
 
 
 def ruled_out(a, b, past, step=STEPS[0]):
-    _, age_gap, hard_gap, repeat, _x = step
+    _, age_gap, repeat, _x = step
     if not repeat and frozenset((a["id"], b["id"])) in past: return "met before"
     if b["id"] in a["avoid"] or a["id"] in b["avoid"]: return "asked to avoid"
     if abs(a["age"] - b["age"]) > age_gap: return "age"
     for i, (_, kind, _s) in enumerate(QUESTIONS):
-        if kind == "hard" and abs(a["q"][i] - b["q"][i]) >= hard_gap: return f"q{i+1}"
+        if kind == "dealbreaker" and abs(a["q"][i] - b["q"][i]) >= HARD_GAP: return f"q{i+1}"
     return None
 
 
 def match(people, meet, past, rng):
     men = [p for p in people if p["sex"] == "Man"]
     women = [p for p in people if p["sex"] == "Woman"]
-    why, score, fits = collections.Counter(), {}, {}
+    why, luck = collections.Counter(), {}
     for m in men:
         for w in women:
             why[ruled_out(m, w, past)] += 1
-            fits[m["id"], w["id"]] = sum(4 - abs(x - y) for x, y in zip(m["q"], w["q"]))
-    # Raw similarity bunches in a narrow band, so rank it 0-1 across all pairs to put it on luck's scale.
-    vals = sorted(fits.values())
-    for (i, j), v in fits.items():
-        rank = (bisect.bisect_left(vals, v) + bisect.bisect_right(vals, v)) / (2 * len(vals))
-        score[i, j] = score[j, i] = FIT_WEIGHT * rank + (1 - FIT_WEIGHT) * rng.random()
+            luck[m["id"], w["id"]] = luck[w["id"], m["id"]] = rng.random()
     why.pop(None, None)
     # The smaller side has to meet more people when numbers are uneven; spread that load.
     small, large = sorted((men, women), key=len)
@@ -110,30 +103,14 @@ def match(people, meet, past, rng):
             for p in people:
                 i = p["id"]
                 if len(got[i]) >= meet: continue
-                opts = sorted(j for j in ok[i] - got[i] if len(got[j]) < cap[j] + step[4])
+                opts = sorted(j for j in ok[i] - got[i] if len(got[j]) < cap[j] + step[3])
                 if opts:
                     key = (len(got[i]), len(opts), rng.random())
                     if best is None or key < best[0]: best = (key, i, opts)
             if best is None: break
             _, i, opts = best
-            j = min(opts, key=lambda j: (len(got[j]) >= meet, len(got[j]) - 2 * score[i, j]))
+            j = min(opts, key=lambda j: (len(got[j]) >= meet, len(got[j]) - luck[i, j]))
             got[i].add(j); got[j].add(i); how[frozenset((i, j))] = step[0]
-    # Filling evenly drowns out the scores, so trade partners between pairs whenever the two new
-    # pairs score better together. Everyone keeps the same number of names; new pairs pass the strict rules.
-    strict = {(m["id"], w["id"]) for m in men for w in women if not ruled_out(m, w, past)}
-    pairs, better = [(m["id"], w) for m in men for w in sorted(got[m["id"]])], True
-    while better:
-        better = False
-        for x in range(len(pairs)):
-            for y in range(x + 1, len(pairs)):
-                (m1, w1), (m2, w2) = pairs[x], pairs[y]
-                if (m1, w2) not in strict or (m2, w1) not in strict or w2 in got[m1] or w1 in got[m2]: continue
-                if score[m1, w2] + score[m2, w1] <= score[m1, w1] + score[m2, w2] + 1e-9: continue
-                for i, j in ((m1, w1), (m2, w2)):
-                    got[i].discard(j); got[j].discard(i); del how[frozenset((i, j))]
-                for i, j in ((m1, w2), (m2, w1)):
-                    got[i].add(j); got[j].add(i); how[frozenset((i, j))] = "strict"
-                pairs[x], pairs[y], better = (m1, w2), (m2, w1), True
     return got, how, why
 
 
