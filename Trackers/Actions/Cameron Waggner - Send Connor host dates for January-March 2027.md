@@ -1,14 +1,14 @@
 ---
 name: "📅 Cameron Waggner: Send Connor host dates for January-March 2027"
-status: closure-candidate
+status: completed
+resolved: 2026-12-23
 priority: P2
 owner: "Cameron Waggner"
 added: 2026-12-21
 deadline: none
 needs_by: none
-chase_by: "2026-12-30 12:00"
+chase_by: none
 last_mentioned: "2026-12-23"
-waiting_on: "Cameron Waggner since 2026-12-21 — said yes to hosting, dates in the next week or so"
 source: "Text from Cameron Waggner, 2026-12-21"
 projects:
   - "Sunday Night Launch"
@@ -20,11 +20,11 @@ blocks: []
 ---
 # 📅 Cameron Waggner: Send Connor host dates for January-March 2027
 
-- [ ] Cameron sends the January-March Sundays that work for hosting (at church 4:30–8).
+- [x] Cameron sends the January-March Sundays that work for hosting (at church 4:30–8).
 
 - **Chase-by rationale**: Cameron said "the next week or so" on 12/21; 12/30 leaves time before 1/3.
 - **Source**: Text from Cameron Waggner, 2026-12-21.
-- **Status**: Closure candidate 12/22 — Cameron can host 1/24, 1/31, 2/7 and any Sunday in March; Connor booked 1/24 + 1/31 with them 12/23. Connor to confirm the close.
+- **Status**: **Completed 2026-12-23** — Cameron can host 1/24, 1/31, 2/7 and any Sunday in March; booked 1/24 + 1/31.
 - **Related**: [[Trackers/Actions/Connor - Fill Sunday Night roster gaps and extend plan runway]]
 
 ### 2026-12-21 (text, agent-hub-visit-local) — created
@@ -43,3 +43,7 @@ blocks: []
 - 10:49 AM · Connor (ME) put Cameron in for 1/24 + 1/31, PCO email to follow [201294]; 11:10 AM · Cameron (THEM) thumbs-up [201305]
 - Verify: OK to close; Feb/March dates live on the roster-gaps note
 [Source: Text, Cameron Waggner, rowids 201294, 201305]
+
+### 2026-12-23 (Connor, chat) — completed
+- Connor confirmed the close
+- → status: closure-candidate → completed
