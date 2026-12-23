@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-12-20
 deadline: none
 needs_by: 2027-01-24
-last_mentioned: "2026-12-20"
+last_mentioned: "2026-12-23"
 source: "Connor, chat 2026-12-20 — \"lets plan on pizza for 2/7, 2/21, and 3/21\" (open Sundays in the spring calendar)"
 workstream: "Sunday Service (weekly)"
 projects:
@@ -32,3 +32,6 @@ Pizza after the 6 PM service on three otherwise-open Sundays: **2/7, 2/21, 3/21*
 
 ### 2026-12-20 (Connor, chat)
 - These are the winter pizza nights (not spring); trivia questions need John's sermon notes
+
+### 2026-12-23 (Connor, chat)
+- 3/21 trivia is not just about Revelation → blurb now says "trivia"; requests still not submitted

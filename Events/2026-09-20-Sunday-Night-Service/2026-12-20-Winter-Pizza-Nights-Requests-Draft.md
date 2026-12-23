@@ -32,7 +32,7 @@ sources: "Connor, chat 2026-12-20; template = [[Events/2026-09-20-Sunday-Night-S
 |---|---|---|
 | P1 | **Sun 2/7/2027** | Mid-Revelation series · **Hook: Game Night** (Connor, 12/20; swapped from Draw the Beast 12/20) |
 | P2 | **Sun 2/21/2027** | Week after Antichrist Sunday (Rev 12–13, where the beasts appear) · **Hook: Mark the Beast** (Connor, 12/20; swapped from Game Night) |
-| P3 | **Sun 3/21/2027** | Palm Sunday, last week of the Revelation series · **Hook: trivia** (Connor, 12/20) |
+| P3 | **Sun 3/21/2027** | Palm Sunday, last week of the Revelation series · **Hook: trivia**, not just Revelation questions (Connor, 12/20, 12/23) |
 
 ## Event names, Promotional Blurbs / Rock short descriptions (one per night)
 
@@ -40,7 +40,7 @@ sources: "Connor, chat 2026-12-20; template = [[Events/2026-09-20-Sunday-Night-S
 
 **P2 — Pizza + Revelation: Mark the Beast (2/21):** Revelation is full of creatures that are hard to picture, so let's try. Stay after the 6 PM Sunday evening service on February 21 for pizza and drinks in the back of the auditorium. We'll read a description straight from the text, and you sketch what you see. No art skills needed. No sign-up. Just come, and bring a friend!
 
-**P3 — Pizza + Revelation: Trivia (3/21):** Our Revelation series wraps up on Palm Sunday, March 21. Stay after the 6 PM Sunday evening service for pizza, drinks and Revelation trivia in the back of the auditorium. Prizes for the top table. No sign-up. Just come, and bring a friend!
+**P3 — Pizza + Revelation: Trivia (3/21):** Our Revelation series wraps up on Palm Sunday, March 21. Stay after the 6 PM Sunday evening service for pizza, drinks and trivia in the back of the auditorium. Prizes for the top table. No sign-up. Just come, and bring a friend!
 
 **Supplies (Connor/Callie, not on the forms):** P1 board/card games; P2 paper + markers on every table; P3 question set + prize.
 

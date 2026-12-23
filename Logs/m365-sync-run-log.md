@@ -481,3 +481,5 @@ Log the line even when N=M=0 and K=J=0 — a logged "found nothing" run is exact
 - 2026-12-23 14:16 ET | quick refresh | window 12/23 12:38→14:15 ET (marker 13:08 −30m) | inbox 1, sent 1 | 0 new findings (Heather dateless-slide thread already closed) | dups 2 | elapsed 1m
 
 - 2026-12-23 15:45 ET | quick refresh | window 12/23 13:45→15:43 ET (marker 14:15 −30m) | inbox 2, sent 1 | 2 findings folded (Brandon + Simba host accepts → roster note); sent = Boot Camp agenda to John, already logged | dups 0 | elapsed 1m
+
+- 2026-12-23 16:48 ET | quick refresh | window 12/23 15:13→16:46 ET (marker 15:43 −30m) | inbox 0, sent 2 | 0 new findings (Heather trivia-line note and John 1/6 agenda already logged) | dups 2 | elapsed 1m
