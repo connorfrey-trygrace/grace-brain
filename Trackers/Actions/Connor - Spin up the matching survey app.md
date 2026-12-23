@@ -74,3 +74,6 @@ blocks: []
 ### 2026-12-23 (text)
 - 12:23 PM · Connor (ME) told John why Rock + Claude over Matchbox: free, repeatable, no orientation question; no reply yet [201315]
 [Source: Text, rowid 201315]
+
+### 2026-12-23 (Connor, chat)
+- Not ready yet: hold on John's OK and on circulating the form draft

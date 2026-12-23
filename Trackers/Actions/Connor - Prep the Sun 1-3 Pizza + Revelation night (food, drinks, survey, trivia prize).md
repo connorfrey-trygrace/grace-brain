@@ -50,3 +50,6 @@ blocks: []
 ### 2026-12-23 (text, agent-hub-visit-local)
 - 10:55 AM · Connor (ME) sent Derek the morning-service pitch bullets [201297] → the "bigger pizza count / more surveys" checkbox is now live
 [Source: Text, rowid 201297]
+
+### 2026-12-23 (Connor, chat)
+- FYI text to Callie drafted: Derek may pitch at the 3 morning services, turnout could top ~75. Connor sends; not sent yet

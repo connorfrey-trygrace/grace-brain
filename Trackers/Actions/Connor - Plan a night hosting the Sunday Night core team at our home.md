@@ -1,6 +1,7 @@
 ---
 name: "💬 Connor: Plan a night hosting the Sunday Night core team at our home"
-status: active
+status: waiting-on
+waiting_on: "Core team group: date poll answers"
 priority: P1
 owner: "Connor"
 added: 2026-11-19
@@ -20,7 +21,8 @@ flagged: "2026-12-21 — reason: past deadline by 9 days; no follow-up in 13 day
 # 💬 Connor: Plan a night hosting the Sunday Night core team at our home
 
 - [x] Pick a date: Sat 1/30 (Connor, 12/8)
-- [ ] Send an additional date poll (Connor), then settle the date, guest list and purpose
+- [x] Send an additional date poll (Connor)
+- [ ] When the poll is back, settle the date, guest list and purpose
 
 - **Guest list (Connor, 12/21)**: Jean Paul, Michael Vacca, Seth Addison, Brandon Geddes, Simba Kanjanda, Sean Liesegang, Liz Goodiel, Michael Thompson (Connor counts him core team — more reliable than Cameron Wagner or Kaymin). **Not** Felipe Gomez. Open: John/Krista Slye, Steve Coy, Brian Sulc, Callie Taylor
 - **Source**: Agent Hub Grace Tasks #85, added by Personal Claude 11/19 at Connor's request. No transcript.
@@ -76,3 +78,6 @@ flagged: "2026-12-21 — reason: past deadline by 9 days; no follow-up in 13 day
 - 10:37 AM · Connor (ME) posted in the core team group, no readable text, possibly the additional poll [201291]; blank or unreadable replies from Sean, Liz, Michael 10:52–11:00 AM [201296, 201298, 201300]
 - Verify: whether that was the poll, and the results
 [Source: Text, core team group, rowids 201291–201300]
+
+### 2026-12-23 (Connor, chat)
+- → status: active → waiting-on (poll answers)

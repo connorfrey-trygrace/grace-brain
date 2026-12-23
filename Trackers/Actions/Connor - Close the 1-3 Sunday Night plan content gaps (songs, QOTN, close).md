@@ -47,3 +47,7 @@ blocks: []
 - Connor added as Host (unconfirmed; notification unsent)
 - Still open: songs (Seth), QOTN (John), Host - Close confirm
 [Source: PCO 1804248/93638916; Outlook "1/3/2027 Sermon Outline" + Slides.docx]
+
+### 2026-12-23 (Connor, chat)
+- Likely audience questions drafted from the 12/22 outline for the QOTN pick. Suggested lead: "How do I tell when the culture is forming me more than Jesus is?" John hasn't picked
+[Source: Outlook "1/3/2027 Sermon Outline" + Outline.docx]

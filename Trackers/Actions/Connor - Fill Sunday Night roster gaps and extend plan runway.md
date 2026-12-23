@@ -26,9 +26,11 @@ blocks: []
 - [x] Run **`snl-extend-plans`** ("Run now") again — done 11/27: runway → 2/14/27
 - [x] Fill 11/29 host + Captain 11/29–12/13 — Connor himself (scheduled confirmed in PCO 11/27)
 - [x] 12/20: running lean (Connor, 12/20)
-- [x] Hosts added in PCO 12/23 (unconfirmed, notices unsent): 1/3 + 1/10 Connor + Brandon; 1/17 Connor + Simba; 1/24 Connor + Cameron (Cameron's first night); 1/31 Brandon + Cameron
+- [x] Hosts added in PCO 12/23 (requests sent 12/23, unconfirmed): 1/3 + 1/10 Connor + Brandon; 1/17 Connor + Simba; 1/24 Connor + Cameron (Cameron's first night); 1/31 Brandon + Cameron
 - [x] Add Cameron to SNL-Host in Rock (12/23)
-- [ ] Send the January Host requests from PCO (Connor told a host he'd do it 12/23)
+- [x] Send the January Host requests from PCO (12/23)
+- [x] Connor accepted 1/3, 1/10, 1/17, 1/24 (12/23)
+- [ ] Other hosts accept: Brandon 1/3, 1/10, 1/31; Simba 1/17; Cameron 1/24, 1/31
 - [ ] Confirm Cameron shows on the PCO Evening Connection team after the next Rock→PCO sync
 - [ ] February hosts: not scheduled yet (Connor: January only for now). Cameron offered 2/7 + any March Sunday; Brandon all but 2/7; Simba's dates still to come
 - [ ] Fill 1/3, 1/10, 1/17 rosters (3 / 2 / 0 on; 15 / 16 / 18 open)
@@ -125,3 +127,8 @@ blocks: []
 ### 2026-12-23 (text)
 - 10:49 AM · Connor (ME) told Cameron 1/24 + 1/31, PCO email to follow [201294]; 10:50 AM · Connor (ME): PCO invites go out today [201295]
 [Source: Text, rowids 201294, 201295]
+
+### 2026-12-23 (Connor, chat → PCO)
+- January Host requests sent for all 5 Sundays, 2 people each, standard Planning Center Scheduling Email; PCO showed "Messages sent!" each time
+[Source: PCO 1804248, plans 93638916–93638920]
+- Connor's four Host spots accepted in PCO at Connor's request
