@@ -1,12 +1,14 @@
 ---
 name: "🎚️ Connor: Get Masaya to walk through decoupling the back hall from fader 32"
-status: active
+status: waiting
 priority: P1
 owner: "Connor"
 added: 2026-12-14
 deadline:
 needs_by: 2027-01-03
-last_mentioned: "2026-12-13"
+last_mentioned: "2026-12-23"
+waiting_on: "Masaya since 2026-12-13 — walkthrough; up to Masaya (Connor, 12/23)"
+chase_by: none
 source: "iMessage, Connor → Masaya, 2026-12-13"
 projects:
   - "Sunday Night Launch"
@@ -22,6 +24,7 @@ blocks: []
 
 - **Needs-by rationale**: next Sunday Night with a plan, 1/3 (12/20 passed; no 12/27 plan).
 - **Notes**: Someone recreated Masaya's fader-32 assignment and tied the back hall to it by accident. Masaya = AVL shadow/support ([[Contacts/Vendors]]). Related: [[Trackers/Actions/Brian Parker - Set lower Sunday Night lights this week]] (Masaya's lighting preset lost 11/29).
+- **Status**: Waiting on Masaya. No chasing: it's up to Masaya (Connor, 12/23).
 - **Blocked by**: Masaya's reply
 
 ### 2026-12-14 (Mac 4am, text) — created
@@ -34,3 +37,6 @@ blocks: []
 ### 2026-12-21 (quick refresh, sweep)
 - Step 3: awaited Masaya 8 days, no reply in vault; 12/20 needs_by passed → active. Next: text Masaya again for the walkthrough before 1/3
 - needs_by: 2026-12-20 → 2027-01-03
+
+### 2026-12-23 (Connor, chat)
+- No follow-up text; up to Masaya → status: active → waiting, chase_by: none

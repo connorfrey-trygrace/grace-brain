@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-19
 deadline: 2026-12-12
 needs_by: none
-last_mentioned: "2026-12-22"
+last_mentioned: "2026-12-23"
 source: "Agent Hub Grace Tasks #85 (added by Personal Claude at Connor's request)"
 projects:
   - "Sunday Night Launch"
@@ -20,7 +20,7 @@ flagged: "2026-12-21 — reason: past deadline by 9 days; no follow-up in 13 day
 # 💬 Connor: Plan a night hosting the Sunday Night core team at our home
 
 - [x] Pick a date: Sat 1/30 (Connor, 12/8)
-- [ ] Confirm 1/30 with Sky, then the guest list and the purpose for the night
+- [ ] Send an additional date poll (Connor), then settle the date, guest list and purpose
 
 - **Guest list (Connor, 12/21)**: Jean Paul, Michael Vacca, Seth Addison, Brandon Geddes, Simba Kanjanda, Sean Liesegang, Liz Goodiel, Michael Thompson (Connor counts him core team — more reliable than Cameron Wagner or Kaymin). **Not** Felipe Gomez. Open: John/Krista Slye, Steve Coy, Brian Sulc, Callie Taylor
 - **Source**: Agent Hub Grace Tasks #85, added by Personal Claude 11/19 at Connor's request. No transcript.
@@ -68,3 +68,6 @@ flagged: "2026-12-21 — reason: past deadline by 9 days; no follow-up in 13 day
 ### 2026-12-22 (text, agent-hub-visit-local)
 - 12/21 11:32 PM · Simba (THEM): most likely can do either (Fri/Sat poll) [201262]
 [Source: Text, core team group, rowid 201262]
+
+### 2026-12-23 (Connor, chat)
+- Connor will send an additional poll; date reopens until it's back

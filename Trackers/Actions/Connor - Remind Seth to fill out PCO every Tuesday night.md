@@ -112,3 +112,6 @@ blocks: []
 - 12/16 4:47 PM · Connor (ME) told Brian Parker, who had asked for Sunday's songs, that they have them now [200817, 200830]. PCO not checked in this run
 - Correction: the 12:20 PM songs question logged above [200817] came from Brian Parker, not JeanPaul
 [Source: Text, Seth Addison / Brian Parker, rowids 200817–200831]
+
+### 2026-12-23 (Connor, chat)
+- 1/3 songs: Connor wants to ask early, with encouragement first. Two texts drafted (Hebrews 6:19 NIV, then the set list ask for Tue 12/29); Connor sends

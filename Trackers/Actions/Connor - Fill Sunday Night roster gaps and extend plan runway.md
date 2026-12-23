@@ -26,7 +26,8 @@ blocks: []
 - [x] Run **`snl-extend-plans`** ("Run now") again — done 11/27: runway → 2/14/27
 - [x] Fill 11/29 host + Captain 11/29–12/13 — Connor himself (scheduled confirmed in PCO 11/27)
 - [x] 12/20: running lean (Connor, 12/20)
-- [ ] Book January hosts in PCO. Offered: Brandon all but 1/17 + 2/7; Simba 1/17 (1/3 if flights hold); Cameron 1/24, 1/31, 2/7
+- [x] Hosts added in PCO 12/23 (unconfirmed, notices unsent): 1/3 + 1/10 Connor + Brandon; 1/17 Connor + Simba; 1/24 Connor + Cameron (Cameron's first night); 1/31 Brandon + Cameron
+- [ ] February hosts: not scheduled yet (Connor: January only for now). Cameron offered 2/7 + any March Sunday; Brandon all but 2/7; Simba's dates still to come
 - [ ] Fill 1/3, 1/10, 1/17 rosters (3 / 2 / 0 on; 15 / 16 / 18 open)
 
 - **Priority rationale**: 1/3 is 13 days out with 15 open, incl. Host, Captain, Audio, Slides, Acoustic; only Greeter/Usher sign-ups landing so far.
@@ -91,3 +92,21 @@ blocks: []
 - 5:42 AM · Simba (THEM): 1/17 good, 1/3 if flights hold, 1/10 unlikely [201288] → every Sunday 1/3–2/7 now has at least one host offer; none booked in PCO
 - 1/3 roster unchanged: 3 confirmed (Michael Thompson, Shannon Coen, Mikka Mendoza)
 [Source: Text, Simba Kanjanda, rowid 201288; PCO 1804248/93638916]
+
+### 2026-12-23 (Connor, chat)
+- Two hosts per night; Connor hosts 1/3 → added in PCO (Host, unconfirmed)
+- Proposed: 1/3 Connor + Brandon; 1/10 Brandon + open; 1/17 Simba + open; 1/24 + 1/31 Brandon + Cameron; 2/7 Cameron + open. Awaiting Connor's OK; none of the others booked
+
+### 2026-12-23 (Connor, chat → PCO)
+- Pairs OK'd → 8 Host spots added across 1/3–2/7, no notices sent
+- Connor asked about Brandon + Simba together on 1/10 and 1/17: Brandon can't do 1/17 [201250]; Simba unlikely 1/10, lab around 5 PM [201288]
+[Source: PCO 1804248, plans 93638916–93638921]
+
+### 2026-12-23 (Connor, chat → PCO, pairs revised)
+- Connor added 1/10, 1/17, 1/24; Brandon taken off 1/24 (no notice had gone out)
+- Cameron did offer 2/7 [201265], stays on
+[Source: PCO 1804248, plans 93638917–93638919]
+
+### 2026-12-23 (Connor, chat → PCO, January only)
+- Schedule hosts through January only → Connor + Cameron taken off 2/7 (no notices had gone out)
+[Source: PCO 1804248/93638921]

@@ -43,3 +43,6 @@ blocks: []
 - Food, survey and trivia question were already settled 12/14–12/17; checklist corrected
 - 9:07 AM · John (THEM) wants Derek to pitch 1/3 from all 3 morning services [201289] → [[Trackers/Actions/Connor - Answer John Slye on the 1-3 morning-service pitch for pizza night]]
 [Source: Text, John Slye, rowid 201289]
+
+### 2026-12-23 (Connor, chat)
+- Surveys, pens and trivia prize: Connor handles them day-of (1/3)
