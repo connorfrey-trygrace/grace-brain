@@ -118,6 +118,22 @@ def match(people, meet, past, rng):
             _, i, opts = best
             j = min(opts, key=lambda j: (len(got[j]) >= meet, len(got[j]) - 2 * score[i, j]))
             got[i].add(j); got[j].add(i); how[frozenset((i, j))] = step[0]
+    # Filling evenly drowns out the scores, so trade partners between pairs whenever the two new
+    # pairs score better together. Everyone keeps the same number of names; new pairs pass the strict rules.
+    strict = {(m["id"], w["id"]) for m in men for w in women if not ruled_out(m, w, past)}
+    pairs, better = [(m["id"], w) for m in men for w in sorted(got[m["id"]])], True
+    while better:
+        better = False
+        for x in range(len(pairs)):
+            for y in range(x + 1, len(pairs)):
+                (m1, w1), (m2, w2) = pairs[x], pairs[y]
+                if (m1, w2) not in strict or (m2, w1) not in strict or w2 in got[m1] or w1 in got[m2]: continue
+                if score[m1, w2] + score[m2, w1] <= score[m1, w1] + score[m2, w2] + 1e-9: continue
+                for i, j in ((m1, w1), (m2, w2)):
+                    got[i].discard(j); got[j].discard(i); del how[frozenset((i, j))]
+                for i, j in ((m1, w2), (m2, w1)):
+                    got[i].add(j); got[j].add(i); how[frozenset((i, j))] = "strict"
+                pairs[x], pairs[y], better = (m1, w2), (m2, w1), True
     return got, how, why
 
 
