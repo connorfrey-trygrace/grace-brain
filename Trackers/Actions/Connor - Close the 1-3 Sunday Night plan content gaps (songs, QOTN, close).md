@@ -58,3 +58,6 @@ blocks: []
 - QOTN: Connor asked where the lead idea came from (drafted by Claude from the outline, not an audience question) and for alternatives; no pick yet
 - Trivia on 1/3: Connor thinks there is none; survey, comms blurb and Host - Close still carry the one closest-guess question, pending his call
 [Source: PCO 1804248/93638916, item 1266599595]
+
+### 2026-12-23 (Connor, chat → PCO)
+- Trivia taken off 1/3; Host - Close now reads "pick your top 3", no trivia line

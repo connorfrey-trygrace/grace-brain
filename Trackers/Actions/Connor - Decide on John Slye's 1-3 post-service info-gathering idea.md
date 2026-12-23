@@ -22,7 +22,7 @@ blocks: []
 
 - [x] Decide: yes. Pizza + fun drinks, plus a one-question "pick your top 3" Revelation survey (Connor, 12/14)
 - [x] Survey drafted: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Survey.pdf]] (HTML source beside it)
-- [x] Trivia picked (closest wins): "The new city in Revelation 21 is a perfect cube. How many miles long is each side?" Answer: about 1,400 miles (Rev 21:16 NIV, 12,000 stadia; the footnote says ~1,400 mi). Tiebreak: read the NIV footnote
+- [x] ~~Trivia~~ dropped 12/23 (was, closest wins): "The new city in Revelation 21 is a perfect cube. How many miles long is each side?" Answer: about 1,400 miles (Rev 21:16 NIV, 12,000 stadia; the footnote says ~1,400 mi). Tiebreak: read the NIV footnote
 - [x] Tell John it's a yes (pizza, drinks, survey)
 - [x] Hand food/drinks + printing to Callie via the Rock event request: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Pizza-Survey-Event-Request]] (submitted 12/16, Rock 00104)
 - [x] Callie accepts pizza and drinks (12/17)
@@ -90,3 +90,6 @@ blocks: []
 ### 2026-12-23 (email)
 - 10:44 AM · Connor → Heather (cc Gina): revised pizza slide + schedule slide; topics collected on a paper survey. Heather is out until 12/29
 [Source: Outlook Sent, "Re: Pizza and Revelation"]
+
+### 2026-12-23 (Connor, chat)
+- Trivia dropped for 1/3

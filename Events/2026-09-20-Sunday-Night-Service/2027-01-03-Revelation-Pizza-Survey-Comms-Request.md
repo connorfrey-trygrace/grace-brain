@@ -42,3 +42,4 @@ Follows the 6 PM Sunday evening service, in the back of the auditorium. No regis
 ## Submission log
 - 2026-12-16: drafted from Connor's 12/14 decision, John Slye's 12/14 and 12/16 texts, and the survey PDF.
 - 2026-12-16: submitted on Connor's "Yes submit the comms request". Fields checked on the form first. ClickUp confirmation: "Thank You! Your submission has been received." No screenshot file saved.
+- 2026-12-23: trivia dropped for 1/3 (Connor). The submitted blurb still includes the trivia sentence; the form can't be edited, so Heather needs to be told.

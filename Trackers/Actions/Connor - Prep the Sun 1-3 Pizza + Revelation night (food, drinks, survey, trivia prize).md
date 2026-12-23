@@ -21,12 +21,11 @@ blocks: []
 
 - [x] Pizza and drinks: Callie has them (12/17), sized for ~75
 - [x] Topic survey drafted: [[Events/2026-09-20-Sunday-Night-Service/2027-01-03-Revelation-Survey.pdf]]
-- [x] Trivia question picked: Rev 21:16 cube, ~1,400 miles, closest wins
+- [x] Trivia: dropped for 1/3 (Connor, 12/23); trivia night is 3/21
 - [x] Tell Callie the pizza count could top 75 if Derek pitches it in the morning services (texted 12/23)
 - [ ] If Derek pitches it: print more than 100 surveys
 - [ ] Print the surveys (Connor; 100 copies planned)
 - [ ] Pens for the survey (not covered in Callie's yes)
-- [ ] Trivia prize
 - [ ] 1/3 roster still empty as of 12/20; see the roster-gaps item
 
 - **Deadline rationale**: day-of tasks (Connor, 12/23), for the Sun 1/3 night (7:15-8:00 PM, back of the auditorium, after the 6 PM service).
@@ -64,3 +63,8 @@ blocks: []
 ### 2026-12-23 (Connor, chat)
 - All remaining prep is day-of → deadline: 2026-12-30 → 2027-01-03
 - Connor asked to confirm no trivia on 1/3; the 12/14 decision has one closest-guess question on the survey. Awaiting his call
+
+### 2026-12-23 (Connor, chat) — trivia dropped
+- Trivia off 1/3: survey PDF rebuilt without it (old version in /Archive), Host - Close updated in PCO; no prize needed
+- The submitted comms blurb (ClickUp, 12/16) still promises trivia and a prize; Heather not told yet
+- 1/3 Partiful description edited to drop the trivia sentence (0 guests at the time)
