@@ -27,6 +27,9 @@ blocks: []
 - [x] Fill 11/29 host + Captain 11/29–12/13 — Connor himself (scheduled confirmed in PCO 11/27)
 - [x] 12/20: running lean (Connor, 12/20)
 - [x] Hosts added in PCO 12/23 (unconfirmed, notices unsent): 1/3 + 1/10 Connor + Brandon; 1/17 Connor + Simba; 1/24 Connor + Cameron (Cameron's first night); 1/31 Brandon + Cameron
+- [x] Add Cameron to SNL-Host in Rock (12/23)
+- [ ] Send the January Host requests from PCO (Connor told a host he'd do it 12/23)
+- [ ] Confirm Cameron shows on the PCO Evening Connection team after the next Rock→PCO sync
 - [ ] February hosts: not scheduled yet (Connor: January only for now). Cameron offered 2/7 + any March Sunday; Brandon all but 2/7; Simba's dates still to come
 - [ ] Fill 1/3, 1/10, 1/17 rosters (3 / 2 / 0 on; 15 / 16 / 18 open)
 
@@ -110,3 +113,15 @@ blocks: []
 ### 2026-12-23 (Connor, chat → PCO, January only)
 - Schedule hosts through January only → Connor + Cameron taken off 2/7 (no notices had gone out)
 [Source: PCO 1804248/93638921]
+
+### 2026-12-23 (Connor, chat → Rock read)
+- Cameron is not in SNL-Host (96955, 7 members) or on the PCO Evening Connection team; the 1/24 + 1/31 Host spots stand
+[Source: Rock Group 96955; PCO team 7460445]
+
+### 2026-12-23 (Connor, chat → Rock)
+- Cameron Waggener (person 24655) added to SNL-Host (96955): Member, Active, row 223770 → 8 members. PCO sync not yet seen
+[Source: Rock Group 96955, read back after the write]
+
+### 2026-12-23 (text)
+- 10:49 AM · Connor (ME) told Cameron 1/24 + 1/31, PCO email to follow [201294]; 10:50 AM · Connor (ME): PCO invites go out today [201295]
+[Source: Text, rowids 201294, 201295]
