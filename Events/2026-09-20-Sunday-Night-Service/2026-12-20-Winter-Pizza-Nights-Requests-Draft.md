@@ -2,7 +2,8 @@
 title: "Winter pizza nights (2/7, 2/21, 3/21) — Rock + Comms request drafts"
 event: "[[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]]"
 date: 2026-12-20
-status: draft
+status: submitted
+submitted_date: 2026-12-23
 tags: [event, event-request, comms-request, draft]
 participants:
   - "[[People/Connor Frey]]"
@@ -12,7 +13,7 @@ sources: "Connor, chat 2026-12-20; template = [[Events/2026-09-20-Sunday-Night-S
 
 # Winter pizza nights: Rock + Comms request drafts
 
-> **Status: DRAFT.** Nothing submitted. Each night gets its own Rock request and its own Comms request (6 submissions). No registration, so the order doesn't matter: Rock reserves the room and gives Callie the food ask, and Comms handles promotion.
+> **Status: SUBMITTED** 2026-12-23, all six. Each night gets its own Rock request and its own Comms request (6 submissions). No registration, so the order doesn't matter: Rock reserves the room and gives Callie the food ask, and Comms handles promotion.
 
 ## Shared values (all three nights)
 | Field | Value |
@@ -58,13 +59,15 @@ No registration link needed. This follows the 6 PM service, so the room is alrea
 - Hooks set 12/20 (Connor): 2/7 Game Night, 2/21 Mark the Beast, 3/21 Trivia (Connor swapped 2/7 and 2/21 on 12/20 after reviewing John's sermon road map). Ruled out: Q&A (sermons cover it), taste test, topping bracket, craft night (too much). Renamed Draw the Beast → Mark the Beast 12/20.
 - Mark the Beast: which passage (e.g. Rev 4 living creatures, Rev 13 beast, Daniel 7) should match where John is in the series that week.
   - 12/20 John (text): 2/14 Antichrist Sunday, 2/28 Mark of the Beast Sunday. So 2/21 sits between them; Connor told John 2/21 is the beast primer.
-- 3/21 "prizes for the top table" is new. Drop it if there's no prize.
+- 3/21 prize confirmed (Connor, 12/23): keep "Prizes for the top table." Prize itself not picked yet.
 - Partiful: all four created 12/20 (links below). These links can go in the Comms Registration field.
 - Headcount: 75 is carried from 1/3. Adjust once 1/3 actuals are in.
 - Billing code: N/A per 1/3, vs. the usual 8106.
 
 ## Submission log
-*(none yet)*
+- 2026-12-23: all six submitted on Connor's "Submit them", fields checked on each form first.
+- Rock: 2/7 = **00105**, 2/21 = **00106**, 3/21 = **00107**. "Thank you. Your event request has been sent to the appropriate staff member."
+- Comms (ClickUp): 2/7, 2/21, 3/21 each confirmed "Your submission has been received." Registration left blank; billing code N/A. No screenshot files saved.
 
 ## Promo slide
 - 2026-12-20: "Pizza and Revelation - Spring Dates.png" (Sunday Visuals/Sunday Night; source in Promo-Slides/, renamed "Winter Dates" there 12/23): all four dates, "7:15 PM, right after Sunday Night Service", Heather's unaltered GC_Icon_White_RGB per her 12/17 email. Not yet in PCO or sent to Heather.
@@ -74,4 +77,4 @@ No registration link needed. This follows the 6 PM service, so the room is alrea
 - 1/3 Pizza + Revelation: https://partiful.com/e/gljxnZGyPSXs5z5UULqT
 - 2/7 Pizza + Revelation: Game Night: https://partiful.com/e/pfCl08No8RBAwFDrwiAU
 - 2/21 Pizza + Revelation: Mark the Beast: https://partiful.com/e/AyufT5bXzHERvMQBaoog
-- 3/21 Pizza + Revelation: Trivia: https://partiful.com/e/G1OGmYo9kFMyr7IS6d7o (no prize promised on Partiful)
+- 3/21 Pizza + Revelation: Trivia: https://partiful.com/e/G1OGmYo9kFMyr7IS6d7o (no prize promised on Partiful; "Revelation trivia" → "trivia" 12/23)
