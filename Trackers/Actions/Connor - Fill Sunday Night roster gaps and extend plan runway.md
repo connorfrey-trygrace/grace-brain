@@ -138,3 +138,6 @@ blocks: []
 - 2:27 PM · Brandon accepted Host 1/3, 1/10, 1/31; 3:41 PM · Simba accepted Host 1/17. No Cameron notice yet
 - 1/3: 5 on (Connor + Brandon Host, Michael Thompson, Shannon Coen, Mikka Mendoza), 14 open: Audio 1, Slides 1, Acoustic 1, Captain 1, Aud Doors 2, Front 2, Hall 4, Usher 2
 [Source: Outlook Inbox, PCO notices, 2026-12-23; PCO 1804248/93638916]
+
+### 2026-12-23 (Connor, chat)
+- Recruiting for 1/3 waits until after Christmas

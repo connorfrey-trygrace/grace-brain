@@ -115,3 +115,6 @@ blocks: []
 
 ### 2026-12-23 (Connor, chat)
 - 1/3 songs: Connor wants to ask early, with encouragement first. Two texts drafted (Hebrews 6:19 NIV, then the set list ask for Tue 12/29); Connor sends
+
+### 2026-12-23 (Connor, chat)
+- Waiting on Seth's response to the encouragement text before sending the 1/3 set list ask

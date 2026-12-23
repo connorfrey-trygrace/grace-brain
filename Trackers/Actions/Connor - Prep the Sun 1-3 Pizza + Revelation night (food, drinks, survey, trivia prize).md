@@ -4,7 +4,7 @@ status: active
 priority: P1
 owner: "Connor Frey"
 added: 2026-12-22
-deadline: 2026-12-30
+deadline: 2027-01-03
 needs_by: none
 last_mentioned: "2026-12-23"
 source: "Agent Hub Grace Tasks, added by Personal Claude from the 1/3 Partiful on Connor's calendar, 2026-12-21"
@@ -29,7 +29,7 @@ blocks: []
 - [ ] Trivia prize
 - [ ] 1/3 roster still empty as of 12/20; see the roster-gaps item
 
-- **Deadline rationale**: Notion due 12/30, ahead of the Sun 1/3 night (7:15-8:00 PM, back of the auditorium, after the 6 PM service).
+- **Deadline rationale**: day-of tasks (Connor, 12/23), for the Sun 1/3 night (7:15-8:00 PM, back of the auditorium, after the 6 PM service).
 - **Source**: Notion Grace Tasks #160 (Personal Claude, 12/21); no vault note existed.
 - **Notes**: Connor is in Nashville 12/24–12/27. Decisions made in [[Trackers/Actions/Connor - Decide on John Slye's 1-3 post-service info-gathering idea]]. The pizza requests item covers 2/7, 2/21 and 3/21 only, not 1/3.
 - **Related**: [[Trackers/Actions/Connor - Submit Rock + comms requests for 2-7, 2-21, 3-21 Sunday Night pizza]] · [[Trackers/Actions/Connor - Fill Sunday Night roster gaps and extend plan runway]] · [[Trackers/Actions/Connor - Close the 1-3 Sunday Night plan content gaps (songs, QOTN, close)]]
@@ -60,3 +60,7 @@ blocks: []
 - 2:06 PM · Connor (ME) told John the pizza order may be tight: morning folks may all arrive right around pizza time [201317]; no reply yet
 - 2:10 PM · Derek (THEM) liked the pitch bullets [201319]
 [Source: Text, rowids 201316, 201317, 201319]
+
+### 2026-12-23 (Connor, chat)
+- All remaining prep is day-of → deadline: 2026-12-30 → 2027-01-03
+- Connor asked to confirm no trivia on 1/3; the 12/14 decision has one closest-guess question on the survey. Awaiting his call

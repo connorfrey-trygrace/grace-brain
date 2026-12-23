@@ -8,7 +8,7 @@ deadline: none
 needs_by: none
 chase_by: none
 last_mentioned: "2026-12-23"
-waiting_on: "Simba Kanjanda since 2026-12-23 — January answered; Feb–Mar dates still to come"
+waiting_on: "Simba Kanjanda since 2026-12-23 — Feb–Mar depend on his lab work; no chasing, he tells us closer in"
 source: "[[Transcripts/2026-11-15 20.17 Sunday Night Huddle — Revelation Series Plan & Host Availability]]"
 projects:
   - "Sunday Night Launch"
@@ -24,7 +24,7 @@ blocks: []
 
 - **Source**: Connor: "I'm going to ask Brandon and Simba that you guys as soon as you can, send your availability basically until Easter" (31:37).
 - **Why it matters**: skeleton of who hosts / attends each dinner, teaching and question night.
-- **Status**: January answered 12/23: 1/3 yes if flights hold (back from Texas 1/2), 1/10 unlikely (lab), 1/17 good, 1/24 + 1/31 TBD. Feb–Mar not sent; no chase needed yet.
+- **Status**: January answered 12/23: 1/3 yes if flights hold (back from Texas 1/2), 1/10 unlikely (lab), 1/17 good, 1/24 + 1/31 TBD. Feb–Mar depend on his lab work; he lets us know as it gets closer (Connor, 12/23). No chasing.
 
 ### 2026-11-15 (transcript) — created
 [Source: [[Transcripts/2026-11-15 20.17 Sunday Night Huddle — Revelation Series Plan & Host Availability]]]
@@ -48,3 +48,6 @@ blocks: []
 - 5:42 AM · Simba (THEM) gave January only: 1/3 if flights hold, 1/10 likely in lab ~5 PM, 1/17 good, 1/24 + 1/31 TBD [201288]
 - → chase_by: 2026-12-21 → none; waiting_on: since 2026-12-23 (Feb–Mar)
 [Source: Text, Simba Kanjanda, rowid 201288]
+
+### 2026-12-23 (Connor, chat)
+- Feb + March depend on his science; he can let us know as we get closer → no chase

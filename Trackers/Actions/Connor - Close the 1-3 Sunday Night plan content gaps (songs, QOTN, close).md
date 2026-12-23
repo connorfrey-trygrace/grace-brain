@@ -23,7 +23,7 @@ blocks: []
 - [ ] Worship songs into PCO under the Worship header (Seth Addison): no song items at all yet
 - [ ] QOTN picked (John Slye) + "Host - QOTN" Confidence Monitor Notes written (segue to the question); "QOTN Answer: John" item empty too
 - [x] Message + Scripture items match the 12/22 outline ("Who Gets to Form You?") — updated in PCO 12/23
-- [ ] "Host - Close": confirm no peer-discussion prompts / off-ramp line on 1/3 is deliberate (pizza survey + trivia replaces discussion)
+- [x] "Host - Close": discussion prompts added (12/23), on screen during pizza; slide "1.3.27 - Peer Discussion Questions.png"
 
 - **Deadline rationale**: plan done by Wed 12/30 for Vacca's Thursday-morning render (12/31). Brian's holiday service-order cutoff (12/17 2 PM) already passed, so changes after it may need a note to Brian.
 - **Ready on 1/3**: Host - Welcome, Announcements, Submit + Intro John, Close all carry CM notes; Scripture + Message follow the 12/22 outline; landing page for 1/3 submitted via ClickUp 12/8.
@@ -51,3 +51,10 @@ blocks: []
 ### 2026-12-23 (Connor, chat)
 - Likely audience questions drafted from the 12/22 outline for the QOTN pick. Suggested lead: "How do I tell when the culture is forming me more than Jesus is?" John hasn't picked
 [Source: Outlook "1/3/2027 Sermon Outline" + Outline.docx]
+
+### 2026-12-23 (Connor, chat → PCO)
+- Connor: add discussion prompts → three drafted from the 12/22 outline (no guide found), slide rendered to Sunday Visuals, Host - Close updated; handoff note updated. Wording pending his send-back
+- Songs: Connor is waiting on Seth's reply to his encouragement text before asking
+- QOTN: Connor asked where the lead idea came from (drafted by Claude from the outline, not an audience question) and for alternatives; no pick yet
+- Trivia on 1/3: Connor thinks there is none; survey, comms blurb and Host - Close still carry the one closest-guess question, pending his call
+[Source: PCO 1804248/93638916, item 1266599595]
