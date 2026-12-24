@@ -582,3 +582,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-23 16:48 ET | quick refresh: rowid 201330→201330 | 0 in scope | findings 0, folded 0 | closure candidates 0 | elapsed <1m
 
 - 2026-12-24 04:55 ET | agent-hub-visit-local: rowid 201330→201334 | 3 in scope (all personal) | findings 0, folded 0 | closure candidates 0 | Step 2: 7-day plans re-scan, 0 added, 1 FYI; Step 2b: Grace Calendar 0 created, 1 heartbeat, 0 cancelled | OK | elapsed 29m
+
+- 2026-12-24 13:34 ET | agent-hub-visit-local (noon): rowid 201334→201356 | 22 in scope (1 re-synced copy of note-to-self 201256, already folded; rest personal) | findings 0, folded 0 | closure candidates 0 | Step 2: 0 plans added, 1 FYI; Step 2b skipped (not first run of day) | OK | elapsed 12m
