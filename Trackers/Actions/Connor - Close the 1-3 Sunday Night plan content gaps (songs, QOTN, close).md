@@ -25,6 +25,7 @@ blocks: []
 - [ ] 1/3 audio handoff before JeanPaul leaves Sat 12/26: intro Connor + Becky, scene set for Seth solo; Becky into the PCO Audio seat
 - [x] Message + Scripture items match the 12/22 outline ("Who Gets to Form You?") — updated in PCO 12/23
 - [x] "Host - Close": discussion prompts added (12/23), on screen during pizza; slide "1.3.27 - Peer Discussion Questions.png"
+- [ ] "Host - Close": no off-ramp line ("optional, no pressure to stay"); notes end "Stick around + eat!"
 
 - **Deadline rationale**: plan done by Wed 12/30 for Vacca's Thursday-morning render (12/31). Brian's holiday service-order cutoff (12/17 2 PM) already passed, so changes after it may need a note to Brian.
 - **Ready on 1/3**: Host - Welcome, Announcements, Submit + Intro John, Close all carry CM notes; Scripture + Message follow the 12/22 outline; landing page for 1/3 submitted via ClickUp 12/8.
@@ -69,3 +70,8 @@ blocks: []
 - No reply from Seth yet to the 12/23 encouragement text [201301]; set list ask stays on hold per Connor
 - Text to JeanPaul drafted, not sent
 [Source: Text, rowids 201120, 201122, 201301; PCO 1804248/93638916]
+
+### 2026-12-24 (snl-service-prep check)
+- Host - Close: prompts in, off-ramp line still missing
+- Songs, Host - QOTN, QOTN Answer: John unchanged (empty); no Seth email since 12/20
+[Source: PCO 1804248/93638916; Outlook 2026-12-20 → 12-24]

@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-11-04
 deadline: 2027-01-05
 needs_by: none
-last_mentioned: "2026-12-16"
+last_mentioned: "2026-12-24"
 source: "Outlook, \"QR Code Request Each Tuesday\", Derek Adye, 2026-11-04"
 projects:
   - "Sunday Night Launch"
@@ -21,6 +21,7 @@ blocks: []
 # 🔳 Connor: Submit Sunday Night QR landing-page comms request (every Tuesday)
 
 - [ ] Tuesday: submit that Sunday's Sunday Night QR landing-page changes via the "Grace Comms Request - Other" ClickUp form (not email): https://forms.clickup.com/1221526/f/158wp-4017/7B5SCFYB27I9LV5D1X
+- [ ] 1/3 page: send the Inspira 1/24 link (momence.com/l/0ehoa5en) if the tile is wanted; the 12/8 request said it would follow
 
 - **Source**: Derek Adye, 2026-11-04 — Brian Parker now submits the Sunday-morning QR request after the Tuesday 11 AM PCO meeting so marketing can change it before Thursday run-through; Derek asked Connor to use Tuesday for the Sunday Night QR. Connor: "Tuesday has been my mental deadline."
 - **Deadline rationale**: recurring. Each Tuesday, roll `deadline` forward to the next Tuesday. Never close it.
@@ -131,3 +132,8 @@ blocks: []
 
 ### 2026-12-19 (quick refresh, sweep)
 - Step 3: not flagged; recurring, deadline rolled 12/16 to 1/5
+
+### 2026-12-24 (snl-service-prep check)
+- 1/3 request already in (12/8); it promised the Inspira 1/24 link if one existed. Link live since 12/9
+- No email found sending it for the landing page (ClickUp not checked); Heather on time off
+[Source: Outlook 2026-12-08 → 12-24; 2026-12-08-QR-Landing-Dec-20-Jan-3-Draft]
