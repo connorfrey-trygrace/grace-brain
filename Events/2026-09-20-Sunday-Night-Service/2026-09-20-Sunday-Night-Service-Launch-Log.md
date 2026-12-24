@@ -816,3 +816,4 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 
 - 2026-12-21 (text) · 12/20 debrief: Connor to John: 64 attended, good QOTN, few lingered after, possibly because QOTN now follows the message; will keep tinkering [201235 ME]. No reply yet
 - 2026-12-21 (text) · Derek check-in skipped by agreement; Connor told Derek cocoa has been a big hit and sent next year's plan as an image (not readable by the scan) [201212 THEM, 201213–201214 ME]
+- 2026-12-23 9:44 PM (email) · YP connect card: Alejandra Gutierrez → [[Trackers/Actions/Connor - Invite Alejandra Gutierrez (YP connect card) to Sunday Night]]
