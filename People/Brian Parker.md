@@ -24,7 +24,7 @@ Owns **facility, security, stanchions, police requests, custodian pay**, and sit
 
 ## Events & threads
 - [[Trackers/Actions/Connor - Set up a Claude + ProPresenter knowledge share with Brian Parker]] — Claude on the ProPresenter Mac; Brian wants to review usage first (10/26)
-- [[Archive/2026-07-19-World-Cup/2026-07-19-World-Cup-Viewing-Party]] · [[Events/2026-09-13-Rend-Collective-Concert]] · [[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]] · [[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Planner]]
+- [[Archive/2026-07-19-World-Cup/2026-07-19-World-Cup-Viewing-Party]] · [[Archive/2026-09-13-Rend-Collective/2026-09-13-Rend-Collective-Concert]] · [[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]] · [[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Planner]]
 - [[Trackers/Open Actions.base]]
 
 ## Changelog

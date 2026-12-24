@@ -42,7 +42,7 @@ tags: [person, grace-staff]
 - [[Agendas/2026-06-16 Connor–Derek Weekly Sync Agenda]] · [[Agendas/2026-06-16 John–Derek–Connor Check-in Agenda]] · [[Agendas/2026-06-25 4th Service Worship Download Agenda]]
 
 ## Events & threads
-- [[Archive/2026-07-19-World-Cup/2026-07-19-World-Cup-Viewing-Party]] · [[Events/2026-07-29-Boot-Camp-Summer-Camp]] · [[Events/2026-09-13-Rend-Collective-Concert]] · [[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]]
+- [[Archive/2026-07-19-World-Cup/2026-07-19-World-Cup-Viewing-Party]] · [[Events/2026-07-29-Boot-Camp/2026-07-29-Boot-Camp-Summer-Camp]] · [[Archive/2026-09-13-Rend-Collective/2026-09-13-Rend-Collective-Concert]] · [[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]]
 - [[Trackers/Open Actions.base]]
 
 ## Changelog

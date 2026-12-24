@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-09
 deadline: 2027-01-03
 needs_by: none
-last_mentioned: "2026-12-23"
+last_mentioned: "2026-12-24"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
 projects:
   - "Sunday Night Launch"
@@ -40,7 +40,7 @@ blocks: []
 - **Deadline rationale**: 1/3 is the next under-staffed Sunday (no 12/27 plan by design).
 - **Needs-by rationale**: requests out by Wed so volunteers can confirm before Sunday.
 - **Status**: Active 12/21 — January sign-up email (12/20) has drawn 3 Greeter/Usher sign-ups; hosts confirmed 1/3, 1/10, 1/17 (12/23). Captain, A/V, Acoustic still open on 1/3. Runway healthy (2/14). Standing note for the weekly `snl-week-ahead` check; supersedes [[Archive/Actions/Connor - Schedule Sunday Night volunteers for 10-18 onward]] (completed 11/7). Update this note weekly; don't mint a new one.
-- **Notes**: Set Up / Breakdown / Events teams are out of scope (Connor, 10/28). PCO read tool gives plan-level `needed_positions_count` only, not per team. Host blockouts: [[Archive/Actions/Sunday Night hosts - Enter blockouts through November in PCO]].
+- **Notes**: Set Up / Breakdown / Events teams are out of scope (Connor, 10/28). Per-team open spots: PCO `services_needed_positions` (plan-level `needed_positions_count` is only a total). Host blockouts: [[Archive/Actions/Sunday Night hosts - Enter blockouts through November in PCO]].
 - **Blocked by**: none
 
 ### 2026-12-14 (snl-week-ahead, PCO read)
@@ -141,3 +141,11 @@ blocks: []
 
 ### 2026-12-23 (Connor, chat)
 - Recruiting for 1/3 waits until after Christmas
+
+### 2026-12-24 (snl-week-ahead, PCO read)
+- Runway: furthest plan 2/14/27 (7.4 wks, 7 future plans; no 12/27 by design) — healthy
+- 1/3: unchanged since 12/23 (5 on, 14 open)
+- 1/10: 4 on, 15 open — A/V 2 (Audio, Slides); Band 1 (Acoustic); Captain 1; Greeters 9 (Aud Doors 3, Front 2, Hall 4); Ushers 2
+- 1/17: 2 on, 17 open — A/V 2; Band 1; Captain 1; Greeters 10 (Aud Doors 4, Front 2, Hall 4); Ushers 3
+- Hosts full all three nights; everyone on is confirmed, none declined
+[Source: PCO Services 1804248, plans 93638916, 93638917, 93638918]

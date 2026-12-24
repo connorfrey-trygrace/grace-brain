@@ -36,7 +36,7 @@ Connor's read as of 7/21: **this is no longer on his plate.** He was the named c
 - **Decide today:** new owner for the 9/13 concert.
 - **Constraint the new owner inherits:** Connor is on **PTO Sep 11–12** and returns the day of the concert — no day-before setup buffer, so whoever owns it needs a 9/11–12 load-in/setup plan or a 9/13-morning plan.
 - Open logistics still live: venue, ticketing, sound tech, comms tie-in (the concert advertises the new Sunday-night service launching 9/20). Note the still-parked Chandler Moore sound-tech search and Ben Mellott's re-engagement on the Concert Master Workbook thread as a possible sound-tech lead.
-- Ref: [[Archive/Actions/Connor - Coordinate the Rend Collective concert (Sept 13)]]; [[Events/2026-09-13-Rend-Collective-Concert]].
+- Ref: [[Archive/Actions/Connor - Coordinate the Rend Collective concert (Sept 13)]]; [[Archive/2026-09-13-Rend-Collective/2026-09-13-Rend-Collective-Concert]].
 
 ---
 

@@ -35,7 +35,7 @@ Drives **Grace Concerts** and the broader event/worship vision; a key sounding b
 - [[Agendas/2026-06-16 John–Derek–Connor Check-in Agenda]] · [[Agendas/2026-06-25 4th Service Worship Download Agenda]] · [[Agendas/2026-11-13 Connor–John Slye Jan 2027 Planning Call Agenda]]
 
 ## Events & threads
-- [[Archive/2026-07-19-World-Cup/2026-07-19-World-Cup-Viewing-Party]] · [[Events/2026-09-13-Rend-Collective-Concert]] · [[Events/2026-09-16-Boot-Camp-Fall-Relaunch/2026-09-16-Boot-Camp-Fall-Relaunch]] · [[Trackers/Events]] · [[Trackers/Open Actions.base]]
+- [[Archive/2026-07-19-World-Cup/2026-07-19-World-Cup-Viewing-Party]] · [[Archive/2026-09-13-Rend-Collective/2026-09-13-Rend-Collective-Concert]] · [[Events/2026-09-16-Boot-Camp-Fall-Relaunch/2026-09-16-Boot-Camp-Fall-Relaunch]] · [[Trackers/Events]] · [[Trackers/Open Actions.base]]
 
 ## Speaking commitments
 - **Sunday Night Service:** speaking **every Sunday night of the launch series except October 11** (known as of 2026-08-12); **October 18 is a maybe**. Also giving the 9/13 morning message that seeds the launch question.

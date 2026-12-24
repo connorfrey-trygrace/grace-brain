@@ -18,7 +18,7 @@ tags: [person, grace-staff]
 - [[Transcripts/2026-09-11 10.12 Heather–Connor HoverCode Walkthrough — Seatback QR Finalized]] — walked Connor through HoverCode; settled the seatback QR as the sole home for the question and feedback links, and the weekly Tuesday-deadline content workflow.
 
 ## Events & threads
-- [[Archive/2026-07-19-World-Cup/2026-07-19-World-Cup-Viewing-Party]] · [[Archive/2026-07-19-World-Cup/2026-07-19-World-Cup-Halftime-Plan-and-Props]] · [[Events/2026-07-29-Boot-Camp-Summer-Camp]] · [[Events/2026-09-13-Rend-Collective-Concert]] · [[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]]
+- [[Archive/2026-07-19-World-Cup/2026-07-19-World-Cup-Viewing-Party]] · [[Archive/2026-07-19-World-Cup/2026-07-19-World-Cup-Halftime-Plan-and-Props]] · [[Events/2026-07-29-Boot-Camp/2026-07-29-Boot-Camp-Summer-Camp]] · [[Archive/2026-09-13-Rend-Collective/2026-09-13-Rend-Collective-Concert]] · [[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]]
 - [[DRAFT — Emily Horneffer Care Package (Women's Cohort Outreach)]] · [[Trackers/Open Actions.base]]
 
 ## Changelog

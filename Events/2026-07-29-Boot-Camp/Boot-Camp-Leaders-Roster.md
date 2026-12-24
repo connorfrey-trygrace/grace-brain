@@ -11,7 +11,7 @@ tags: [event, boot-camp]
 
 # 🥾 Boot Camp Leaders Roster
 
-Reconciliation of everyone Connor named as a self-identified boot camp leader against who actually appears in John Slye's recruiting text thread ("relaunch of Boot Camp" / Sunday-evening-service ask, started 2026-06-22, re-pinged 2026-07-04). Age group vetted against Rock where a match was found. Feeds [[Events/2026-07-29-Boot-Camp-Summer-Camp]] and the boot-camp-leader-names-list item in [[Trackers/Open Actions.base]].
+Reconciliation of everyone Connor named as a self-identified boot camp leader against who actually appears in John Slye's recruiting text thread ("relaunch of Boot Camp" / Sunday-evening-service ask, started 2026-06-22, re-pinged 2026-07-04). Age group vetted against Rock where a match was found. Feeds [[Events/2026-07-29-Boot-Camp/2026-07-29-Boot-Camp-Summer-Camp]] and the boot-camp-leader-names-list item in [[Trackers/Open Actions.base]].
 
 **Age group rule (per Connor, 2026-07-04):** Anthony, Jeff, Matt Komar, Mike Riggs, Pastor John, Derek, and Brian Parker are Old. Everyone else assumed Young, vetted against Rock below — **three names broke that assumption** (flagged ⚠️).
 
@@ -48,7 +48,7 @@ Full list: [[Events/2026-07-29-Boot-Camp/Leaders/John Slye|John Slye]] · [[Even
 ## ⚠️ Flags for Connor
 
 - **Matt Komar is in the thread and explicitly said "I'm in," but wasn't on your named list.** Confirm whether he should count as a leader.
-- **Cedric Bryant (43) and Brian Sulc (61) are older than the "everyone else is young" assumption implied.** If this roster is meant to skew young-guys per the boot camp demo (see Derek's caution in [[Events/2026-07-29-Boot-Camp-Summer-Camp]]), decide whether they're leaders in an older-mentor capacity or a miscategorization.
+- **Cedric Bryant (43) and Brian Sulc (61) are older than the "everyone else is young" assumption implied.** If this roster is meant to skew young-guys per the boot camp demo (see Derek's caution in [[Events/2026-07-29-Boot-Camp/2026-07-29-Boot-Camp-Summer-Camp]]), decide whether they're leaders in an older-mentor capacity or a miscategorization.
 - **Kirk "Patrick" Salvary has no birthdate in Rock**, but his activity history (married, years of adult men's events) suggests he's not a young guy either — flagging as probable, not confirmed.
 - ~~**Kirk Salvary's own number replied in the 7/4 group thread**~~ **Resolved 2026-07-06:** identity corrected (was misfiled in [[Contacts/Phone-Index]] as an unresolved number) and Connor's called it — count Patrick in. `interested` flipped to Y, same judgment-call treatment as John Slye/Nico Gomez below.
 - ~~**Taylor Pearson has not replied yet.**~~ **Resolved 2026-07-06:** replied 7/4 with a conditional yes ("I feel good about it, if I'm not busy on the 19th I'll be there") — `interested` flipped to Y. Still worth a call on leader-vs-informal-attendee status (identified via Donovan Bonner's Rock group memberships, not the John Slye SMS thread, and not on the official Boot Camp Ephesians Edition Rock roster).
