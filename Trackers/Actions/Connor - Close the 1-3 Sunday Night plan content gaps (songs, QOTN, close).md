@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-21
 deadline: 2026-12-30
 needs_by: 2026-12-30
-last_mentioned: "2026-12-23"
+last_mentioned: "2026-12-24"
 source: "snl-service-prep check, PCO plan 93638916 (Sun 1/3), 2026-12-21"
 projects:
   - "Sunday Night Launch"
@@ -22,6 +22,7 @@ blocks: []
 
 - [ ] Worship songs into PCO under the Worship header (Seth Addison): no song items at all yet
 - [ ] QOTN picked (John Slye) + "Host - QOTN" Confidence Monitor Notes written (segue to the question); "QOTN Answer: John" item empty too
+- [ ] 1/3 audio handoff before JeanPaul leaves Sat 12/26: intro Connor + Becky, scene set for Seth solo; Becky into the PCO Audio seat
 - [x] Message + Scripture items match the 12/22 outline ("Who Gets to Form You?") — updated in PCO 12/23
 - [x] "Host - Close": discussion prompts added (12/23), on screen during pizza; slide "1.3.27 - Peer Discussion Questions.png"
 
@@ -61,3 +62,10 @@ blocks: []
 
 ### 2026-12-23 (Connor, chat → PCO)
 - Trivia taken off 1/3; Host - Close now reads "pick your top 3", no trivia line
+
+### 2026-12-24 (snl-thursday-alignment check)
+- No service 12/27; checked 1/3. Lead: just Seth, per Connor to JeanPaul 12/20 [201122]. Becky runs audio, JeanPaul sets a scene before Florida [201120]
+- Not found in texts: JeanPaul's intro of Becky, or Seth confirming 1/3, format or loops. PCO: Seth not on the roster, Audio + Acoustic seats open, no songs
+- No reply from Seth yet to the 12/23 encouragement text [201301]; set list ask stays on hold per Connor
+- Text to JeanPaul drafted, not sent
+[Source: Text, rowids 201120, 201122, 201301; PCO 1804248/93638916]
