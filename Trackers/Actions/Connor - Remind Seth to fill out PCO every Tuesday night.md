@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-10-22
 deadline: 2026-12-29
 needs_by: none
-last_mentioned: "2026-12-24"
+last_mentioned: "2026-12-27"
 source: "Connor, chat request 2026-10-22"
 projects:
   - "Sunday Night Launch"
@@ -118,3 +118,8 @@ blocks: []
 
 ### 2026-12-23 (Connor, chat)
 - Waiting on Seth's response to the encouragement text before sending the 1/3 set list ask
+
+### 2026-12-27 (text, agent-hub-visit-local)
+- 12/25 4:44 PM · Seth (THEM) replied warmly to the 12/23 encouragement text [201422]
+- 12/27 9:26 AM · Connor (ME) asked Seth for the 1/3 set list [201496]; no reply yet. Recurring, stays open
+[Source: Text, Seth Addison, rowids 201422, 201496]

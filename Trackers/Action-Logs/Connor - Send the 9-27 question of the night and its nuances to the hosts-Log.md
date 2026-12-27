@@ -20,7 +20,7 @@ Append-only history, split out of [[Archive/Actions/Connor - Send the 9-27 quest
 ### 2026-09-21 (Connor, live session) — ✅ bullet 2 done; bullet 3 drafted, not sent
 - **PCO write complete.** Plan 91453887, Q&A → Host item (id `1237916265`) now carries the question. Appended below the existing three lines, matching the plan's terse newline style: `QOTN: "How can I hear God when I don't know what his voice sounds like?"` / `Hosts: Brandon Geddes + Will Gralley` / the nuance line (God's voice vs. your own brain / your psyche / an external source; what God's presence feels like; how to access it) / `John responds — 10 min max` / `Popcorn handed out during`. Written through Claude in Chrome (Services API is read-only) and **verified afterward via `services_plan_items`**, not off the screen.
 - The nuance line is the half John specifically asked for: *"you equip the host of the night to understand the nuances underneath that bucket."* It is now in the run of show as well as in the hosts' text thread, which closes the gap left by the nuance list having gone out as an image attachment.
-- **Bullet 3 (tell John the host-intro wording) is drafted, not sent** — [[Events/2026-09-20-Sunday-Night-Service/2026-09-27-Connor-Host-Intro-Draft]]. Awaiting Connor's review.
+- **Bullet 3 (tell John the host-intro wording) is drafted, not sent** — [[Archive/Events/2026-09-27-Connor-Host-Intro-Draft]]. Awaiting Connor's review.
 - ⚠️ **Still open and NOT done here: the 9/27 plan's ordering.** Q&A still sits after Message in plan 91453887 (seq 14 Message → 15 Q&A), and peer discussion is not marked as moving to the Lobby. That is [[Archive/Actions/Connor - Add peer-discussion prompts to the 9-27 closing Host item]] + [[Archive/Actions/Michael Vacca - Correct stale week-1 theme and scripture in the 9-27 PCO plan]], to be done in one pass.
 
 ### 2026-09-21 (Connor, correction) — PCO rewritten: confidence monitor notes are host speech, carried forward from 9/20
@@ -42,7 +42,7 @@ Append-only history, split out of [[Archive/Actions/Connor - Send the 9-27 quest
 - Connor re-ordered plan 91453887 and added a new item; asked for a double-check plus the Inspira notes.
 - **Connor's edits, verified:** Q&A moved **before** Message (seq 15-16 Q&A/Host, seq 17 Message) — matches the call (QOTN → John's 10-min response → message). New item seq 13 **"Inspira Announcement Con/Sky"** (id `1239653470`, 2:00) in the Host Transition block. seq 14 renamed **"Host Will/Brandon"**, 2:00. seq 2 reworded ("Theme tonight" replaces "Main Q tonight"). seq 19 lines reordered — FEEDBACK FORM + Football now above the discussion invite.
 - **Inspira block written** into seq 13: thank Seth / thank the room / 10/4 news (end early, walk down, YP night, registration coming) / the 14-upvote YP question quoted / Connor's answer (*"this is it — Sunday night IS the investment"*) / hand off to Brandon + Will. Ends `Slide (Vacca): TBD - 10/4 Inspira` — no Inspira slide exists yet and the path was **not** invented. Verified via `services_plan_items`.
-- ⚠️ **The YP answer is in PCO ahead of John's sign-off.** [[Events/2026-09-20-Sunday-Night-Service/2026-09-27-Connor-Host-Intro-Draft]] asks John whether *"Sunday night is the investment"* overstates his position; that text is still unsent. If John softens it, seq 13 changes with it.
+- ⚠️ **The YP answer is in PCO ahead of John's sign-off.** [[Archive/Events/2026-09-27-Connor-Host-Intro-Draft]] asks John whether *"Sunday night is the investment"* overstates his position; that text is still unsent. If John softens it, seq 13 changes with it.
 - **Resolved by the re-order:** seq 16's carried-forward `Curiosity about the message` now reads correctly — it precedes the message rather than following it.
 - **Still open after this pass:** (a) **no communion item** though John said *"It's communion this week"*; (b) **no scripture slide** for John 15:1-11 (9/20 carried a full-text one, seq 11); (c) seq 19 still says `Invite ~10 min peer discussion` with **no Lobby** though Connor's 12:48 text moved it there; (d) seq 16 and 19 both `0:00` so the plan total does not reflect John's 10-min QOTN cap.
 
@@ -157,7 +157,7 @@ Append-only history, split out of [[Archive/Actions/Connor - Send the 9-27 quest
 
 ### 2026-09-22 (Connor, live session) — 8:00 confirmed; the John draft is now factually stale
 - Connor: *"8:00 is correct. Trust partiful over me."* The slide already carried 8:00; no change needed. Recorded as a standing rule in the agent memory `trust-the-primary-source-over-recollection` — on event details the live page beats recollection, and the right move is to render the sourced value **and name the conflict**, never to silently override or silently obey.
-- ⚠️ **[[Events/2026-09-20-Sunday-Night-Service/2026-09-27-Connor-Host-Intro-Draft]] has gone stale since it was written on 9/21**, and it is addressed to the Lead Pastor:
+- ⚠️ **[[Archive/Events/2026-09-27-Connor-Host-Intro-Draft]] has gone stale since it was written on 9/21**, and it is addressed to the Lead Pastor:
   - says *"a young professionals night"* → the event's own name is **Young Adults Country Night**, and it is *"young adults from churches across the DMV"* — multi-church, not Grace-only
   - says *"Registration's coming this week"* → registration is **live now** on Momence, **$5 with code GCC26**
   - omits the strongest hook entirely — **beginner lesson at 7:30, no partner needed**
@@ -200,7 +200,7 @@ Append-only history, split out of [[Archive/Actions/Connor - Send the 9-27 quest
   - Message **28:00 → 25:00**, matched to the morning. Same message both services, so the morning's own number is the better source than my estimate.
 - **Plan 91453887 total: 72:00 → 62:30.** Against a 6:00 start that lands at **7:02:30 — 12:30 of headroom before 7:15.** Comfortable rather than tight, which is the right side to be on after 9/20's 1h40m.
 - **Service time fixed: 6:00–7:00 PM → 6:00–7:15 PM**, and the dialog's *"Update this time in future plans"* checkbox propagated it — verified by API on **all three** future plans (9/27, 10/4 `91455422`, 10/11 `91781260`).
-- **Found while checking the morning plan:** `Inspira Dance: Felipe` is **already on the 9/27 morning plan** at seq 13, **0:30**. That corroborates Connor's handoff and gives the morning script a length target — the draft at [[Events/2026-09-20-Sunday-Night-Service/2026-09-27-Connor-Host-Intro-Draft]] runs ~30 seconds spoken, so it fits.
+- **Found while checking the morning plan:** `Inspira Dance: Felipe` is **already on the 9/27 morning plan** at seq 13, **0:30**. That corroborates Connor's handoff and gives the morning script a length target — the draft at [[Archive/Events/2026-09-27-Connor-Host-Intro-Draft]] runs ~30 seconds spoken, so it fits.
 - Connor had already dragged `Message — John Slye` into place under the Message header.
 
 ### 2026-09-22 (Connor, live session) — 10/4 lengths framed; structure still needs Connor's drags

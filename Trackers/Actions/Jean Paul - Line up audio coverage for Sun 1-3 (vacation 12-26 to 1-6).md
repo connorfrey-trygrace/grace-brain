@@ -7,7 +7,7 @@ owner: "Jean Paul"
 added: 2026-12-01
 deadline: 2027-01-03
 needs_by: 2027-01-03
-last_mentioned: "2026-12-20"
+last_mentioned: "2026-12-27"
 waiting_on: "Jean Paul Tauler since 2026-12-01 — will tell Connor who covers Jan 3"
 source: "Text from Jean Paul Tauler, 2026-12-01"
 projects:
@@ -45,3 +45,7 @@ blocks: []
 
 ### 2026-12-20 (Connor, chat) — completed
 - Connor confirmed closure: Becky covers 1/3 audio
+
+### 2026-12-27 (text, agent-hub-visit-local)
+- 12/24 5:46 PM · JeanPaul (THEM) reconfirmed 1/3 sound: Becky Brunner (answers the open last-name check) [201367]
+[Source: Text, JeanPaul Tauler, rowid 201367]

@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-21
 deadline: 2026-12-30
 needs_by: 2026-12-30
-last_mentioned: "2026-12-24"
+last_mentioned: "2026-12-27"
 source: "snl-service-prep check, PCO plan 93638916 (Sun 1/3), 2026-12-21"
 projects:
   - "Sunday Night Launch"
@@ -75,3 +75,8 @@ blocks: []
 - Host - Close: prompts in, off-ramp line still missing
 - Songs, Host - QOTN, QOTN Answer: John unchanged (empty); no Seth email since 12/20
 [Source: PCO 1804248/93638916; Outlook 2026-12-20 → 12-24]
+
+### 2026-12-27 (text, agent-hub-visit-local)
+- 12/24 5:46 PM · JeanPaul (THEM) to Connor + Seth: Becky Brunner runs sound 1/3; keep the audio side simple [201367]. Scene setup and Audio seat not mentioned
+- 12/27 9:26 AM · Connor (ME) asked Seth for the 1/3 set list [201496]; no reply yet
+[Source: Text, JeanPaul Tauler / Seth Addison, rowids 201367, 201496]
