@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-11-04
 deadline: 2027-01-05
 needs_by: none
-last_mentioned: "2026-12-24"
+last_mentioned: "2026-12-28"
 source: "Outlook, \"QR Code Request Each Tuesday\", Derek Adye, 2026-11-04"
 projects:
   - "Sunday Night Launch"
@@ -137,3 +137,7 @@ blocks: []
 - 1/3 request already in (12/8); it promised the Inspira 1/24 link if one existed. Link live since 12/9
 - No email found sending it for the landing page (ClickUp not checked); Heather on time off
 [Source: Outlook 2026-12-08 → 12-24; 2026-12-08-QR-Landing-Dec-20-Jan-3-Draft]
+
+### 2026-12-28 (weekly SNL service-prep check)
+- Marketing has the Inspira 1/24 link from the 12/9 event request; no email found asking for it as a tile on the 1/3 page (ClickUp not checked). Page needed by Sat 1/2
+[Source: Outlook 2026-12-08 → 12-28]

@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-09
 deadline: 2027-01-03
 needs_by: none
-last_mentioned: "2026-12-24"
+last_mentioned: "2026-12-28"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
 projects:
   - "Sunday Night Launch"
@@ -149,3 +149,9 @@ blocks: []
 - 1/17: 2 on, 17 open — A/V 2; Band 1; Captain 1; Greeters 10 (Aud Doors 4, Front 2, Hall 4); Ushers 3
 - Hosts full all three nights; everyone on is confirmed, none declined
 [Source: PCO Services 1804248, plans 93638916, 93638917, 93638918]
+
+### 2026-12-28 (snl-week-ahead, PCO read)
+- Runway: 2/14/27 (6.9 wks, 7 future plans) — OK today, under 6 wks by Mon 1/4; run **`snl-extend-plans`** ("Run now") this week
+- 1/3, 1/10, 1/17: open spots unchanged since 12/24 (14 / 15 / 17); none declined/unconfirmed
+- 1/24: Cameron (Host) still unconfirmed
+[Source: PCO Services 1804248, plans 93638916–93638919]
