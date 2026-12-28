@@ -19,7 +19,7 @@ blocks: []
 ---
 # 🎶 Seth Addison: Send the 1/3 Sunday Night set list by Tue 12/29
 
-- [ ] Seth has the 1/3 set list ready and in PCO
+- [ ] Seth sends the 1/3 set list (then confirm it is in PCO)
 
 - **Priority rationale**: due tomorrow; 1/3 plan had no songs as of 12/24.
 - **Source**: Text from Seth Addison, 2026-12-28.
