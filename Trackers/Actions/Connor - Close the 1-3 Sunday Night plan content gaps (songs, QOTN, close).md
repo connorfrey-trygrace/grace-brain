@@ -80,3 +80,7 @@ blocks: []
 - 12/24 5:46 PM · JeanPaul (THEM) to Connor + Seth: Becky Brunner runs sound 1/3; keep the audio side simple [201367]. Scene setup and Audio seat not mentioned
 - 12/27 9:26 AM · Connor (ME) asked Seth for the 1/3 set list [201496]; no reply yet
 [Source: Text, JeanPaul Tauler / Seth Addison, rowids 201367, 201496]
+
+### 2026-12-28 (text, agent-hub-visit-local)
+- 4:33 PM · Seth (THEM): no 1/3 set list yet, will have it Tue 12/29 [201654] → [[Trackers/Actions/Seth Addison - Send the 1-3 Sunday Night set list by Tue 12-29]]
+[Source: Text, Seth Addison, rowid 201654]

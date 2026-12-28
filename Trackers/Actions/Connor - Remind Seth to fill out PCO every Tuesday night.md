@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-10-22
 deadline: 2026-12-29
 needs_by: none
-last_mentioned: "2026-12-27"
+last_mentioned: "2026-12-28"
 source: "Connor, chat request 2026-10-22"
 projects:
   - "Sunday Night Launch"
@@ -123,3 +123,7 @@ blocks: []
 - 12/25 4:44 PM · Seth (THEM) replied warmly to the 12/23 encouragement text [201422]
 - 12/27 9:26 AM · Connor (ME) asked Seth for the 1/3 set list [201496]; no reply yet. Recurring, stays open
 [Source: Text, Seth Addison, rowids 201422, 201496]
+
+### 2026-12-28 (text, agent-hub-visit-local)
+- 4:33 PM · Seth (THEM): no 1/3 set list yet, will have it Tue 12/29 [201654] → [[Trackers/Actions/Seth Addison - Send the 1-3 Sunday Night set list by Tue 12-29]]
+[Source: Text, Seth Addison, rowid 201654]
