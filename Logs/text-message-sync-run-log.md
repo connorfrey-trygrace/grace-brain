@@ -590,3 +590,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-28 18:06 ET | agent-hub-visit-local (4 AM slot, started 08:04, first run of day): rowid 201624→201656 | 22 in scope | findings 1 (Seth: 1/3 set list coming Tue 12/29), folded 3 notes (1 new) | closure candidates 0 | Step 2: 7-day plans re-scan, 0 added (Wed 12/30 dinner already on calendar), 1 FYI; Step 2b: Grace Calendar 0 created, 1 heartbeat, 0 cancelled | OK | elapsed ~600m wall clock (long idle gaps mid-run, not work time)
 
 - 2026-12-28 19:47 ET | agent-hub-visit-local (noon slot, started 18:50): rowid 201656→201670 | 14 in scope (personal; John Slye video link + prayer request surfaced, not written) | findings 0, folded 0 | closure candidates 0 | Step 2: 7-day plans re-scan, 0 added, 0 FYI (MSG-185 already covers); Step 2b skipped (not first run of day) | OK | elapsed 40m
+
+- 2026-12-29 06:26 ET | agent-hub-visit-local (4 AM slot, started 05:50, first run of day): rowid 201670→201680 | 10 in scope (all personal) | findings 0, folded 0 | closure candidates 0 | elapsed 35m | OK
