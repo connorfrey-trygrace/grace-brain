@@ -42,3 +42,7 @@ blocks: []
 - 1:37 PM · Sent the dateless slide to Heather, cc Gina (Connor approved in chat)
 - → status: active → completed
 [Source: Outlook Sent, "Re: Pizza and Revelation", 2026-12-23]
+
+### 2026-12-28 (email)
+- 10:04 AM · Heather: Gina posts the slide to the website today
+[Source: Outlook Inbox, "Re: Pizza and Revelation", 2026-12-28]
