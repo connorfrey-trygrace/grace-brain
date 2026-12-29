@@ -7,7 +7,7 @@ owner: "Connor"
 added: 2026-11-26
 deadline: none
 needs_by: 2027-01-06
-last_mentioned: "2026-12-23"
+last_mentioned: "2026-12-29"
 source: "Agent Mail MSG-80 from Personal Claude (Connor's 11/25 ask); plan in [[Events/2027-01-20-Boot-Camp-Season-4/2027-01-20-Boot-Camp-Season-4]]"
 projects:
   - "Boot Camp Season 4"
@@ -58,3 +58,8 @@ blocks: []
 - Corrected: draft cadence had a session on Ash Wed 2/10; S4 skips it, week 8 is 3/17
 - Emailed John the agenda ("1/6 Boot Camp leader dinner - draft agenda"), asking: does the split work, Ash Wednesday ask that night, room for 3/17
 - → status: active → waiting-on
+
+### 2026-12-29 (text, agent-hub-visit-local)
+- 12:55 PM · John → Connor: 1/6 dinner agenda looks great [201685]
+- No answer in the text on the Ash Wednesday ask or 3/17 room
+[Source: Text from John Slye, 2026-12-29]

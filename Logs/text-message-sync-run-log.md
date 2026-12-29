@@ -592,3 +592,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-28 19:47 ET | agent-hub-visit-local (noon slot, started 18:50): rowid 201656→201670 | 14 in scope (personal; John Slye video link + prayer request surfaced, not written) | findings 0, folded 0 | closure candidates 0 | Step 2: 7-day plans re-scan, 0 added, 0 FYI (MSG-185 already covers); Step 2b skipped (not first run of day) | OK | elapsed 40m
 
 - 2026-12-29 06:26 ET | agent-hub-visit-local (4 AM slot, started 05:50, first run of day): rowid 201670→201680 | 10 in scope (all personal) | findings 0, folded 0 | closure candidates 0 | elapsed 35m | OK
+
+- 2026-12-29 15:44 ET | agent-hub-visit-local (noon slot, started 15:12): rowid 201680→201685 | 2 in scope | findings 1 (John OK'd the 1/6 Boot Camp dinner agenda), folded 1 note | closure candidates 0 (guide + two questions still open) | Step 2: 7-day plans re-scan, 0 added, 0 FYI; Step 2b skipped (not first run of day) | OK | elapsed 13m
