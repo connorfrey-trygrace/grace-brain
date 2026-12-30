@@ -127,3 +127,7 @@ blocks: []
 ### 2026-12-28 (text, agent-hub-visit-local)
 - 4:33 PM · Seth (THEM): no 1/3 set list yet, will have it Tue 12/29 [201654] → [[Trackers/Actions/Seth Addison - Send the 1-3 Sunday Night set list by Tue 12-29]]
 [Source: Text, Seth Addison, rowid 201654]
+
+### 2026-12-29 (quick refresh, PCO read)
+- 2:14 PM · 1/3 set list is in PCO; deadline stays 2027-01-05 (recurring)
+[Source: PCO 1804248/93638916, item 1271062835, updated 2026-12-29 2:14 PM ET]

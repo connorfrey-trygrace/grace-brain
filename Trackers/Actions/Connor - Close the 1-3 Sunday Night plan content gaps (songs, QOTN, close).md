@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-21
 deadline: 2026-12-30
 needs_by: 2026-12-30
-last_mentioned: "2026-12-28"
+last_mentioned: "2026-12-29"
 source: "snl-service-prep check, PCO plan 93638916 (Sun 1/3), 2026-12-21"
 projects:
   - "Sunday Night Launch"
@@ -20,7 +20,7 @@ blocks: []
 ---
 # 🎤 Connor: Close the 1/3 Sunday Night plan content gaps (songs, QOTN, close)
 
-- [ ] Worship songs into PCO under the Worship header (Seth Addison): no song items at all yet
+- [x] Worship songs in PCO (12/29): Holy Forever, Great Are You Lord, Amazing Grace; possible 4th based on time
 - [ ] QOTN picked (John Slye) + "Host - QOTN" Confidence Monitor Notes written (segue to the question); "QOTN Answer: John" item empty too
 - [ ] 1/3 audio handoff before JeanPaul leaves Sat 12/26: intro Connor + Becky, scene set for Seth solo; Becky into the PCO Audio seat
 - [x] Message + Scripture items match the 12/22 outline ("Who Gets to Form You?") — updated in PCO 12/23
@@ -84,3 +84,8 @@ blocks: []
 ### 2026-12-28 (text, agent-hub-visit-local)
 - 4:33 PM · Seth (THEM): no 1/3 set list yet, will have it Tue 12/29 [201654] → [[Trackers/Actions/Seth Addison - Send the 1-3 Sunday Night set list by Tue 12-29]]
 [Source: Text, Seth Addison, rowid 201654]
+
+### 2026-12-29 (quick refresh, PCO read)
+- 2:14 PM · "Setlist" item added under Worship: 3 songs, possible 4th
+- Still empty: Host - QOTN, QOTN Answer: John; no off-ramp line in Host - Close; Audio seat still open in PCO
+[Source: PCO 1804248/93638916, item 1271062835, updated 2026-12-29 2:14 PM ET]
