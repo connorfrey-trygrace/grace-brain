@@ -598,3 +598,5 @@ Format (adopted 2026-07-16, mirroring [[Workflows/m365-to-obsidian-sync]] §Run 
 - 2026-12-29 20:43 ET | quick refresh: rowid 201685→201698 | 11 in scope (all personal) | findings 0, folded 0 | closure candidates 0 | OK
 
 - 2026-12-30 06:04 ET | agent-hub-visit-local (4 AM slot, started 04:20, first run of day): rowid 201698→201701 | 3 in scope | findings 1 (Connor's QOTN ask to John, already in the 1/3 plan-gaps note), folded 0 | closure candidates 0 | Step 2: plans check on rows 201686→201701 only (no full 7-day re-scan), 0 added; Step 2b: Grace Calendar 0 created, 1 heartbeat, 0 cancelled, 1 morning FYI | OK | elapsed 103m (mostly tool-check outages and timeouts)
+
+- 2026-12-30 12:09 ET | agent-hub-visit-local (noon slot, second run of day): rowid 201701→201722 | 19 in scope (all personal/media) | findings 0, folded 0 | closure candidates 0 | Step 2b skipped (not first run of day) | OK | elapsed 1m
