@@ -28,7 +28,7 @@ blocks: []
 - **Priority rationale**: a month out, but PCO is due Wed 1/20 and the set list isn't settled.
 - **Deadline rationale**: the service is Sun 1/24; Wednesday-before is the PCO deadline.
 - **Notes**: Kim Walker-Smith leads worship with the Grace Worship team at all Sunday services 1/24 (Steve, via Jonathan). Band for the 1/24 evening plan is confirmed in PCO: Steven Coy (bass), William Brew IV (drums), Esau Merino (electric), Shirell Brew (vocals). 4:30 PM onward is held for speaking parts. 1/24 is also the Inspira Country Night off-ramp.
-- **Related**: [[Trackers/Actions/Connor - Submit comms request for 1-24 Inspira night]], [[Trackers/Actions/Connor - Fill Sunday Night roster gaps and extend plan runway]]
+- **Related**: [[Archive/Actions/Connor - Submit comms request for 1-24 Inspira night]], [[Trackers/Actions/Connor - Fill Sunday Night roster gaps and extend plan runway]]
 
 ### 2026-12-20 (text + email, grace-quick-refresh) — created
 - 12/20 9:21 AM · Connor (ME) asked Steve about 1/24 [201090]; Steve (THEM): Kim Walker-Smith leading with Grace Worship, all Sunday services per Jonathan [201091, 201094]

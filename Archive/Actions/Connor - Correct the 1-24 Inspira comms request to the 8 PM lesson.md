@@ -21,7 +21,7 @@ resolved: "2026-12-10"
 - [ ] Check the 1/24 Momence page after Maggie updates it (she said tonight, 12/10), then send comms the corrected start/end times and blurb.
 
 - **Status**: Completed 2026-12-10. Connor set the new times (lesson 8 PM, social until 10 PM); correction emailed to Gina Baucom, cc Heather Noble. Momence page not yet updated by Maggie as of 5:46 PM.
-- **Related**: [[Events/2027-01-24-Inspira-Country-Night/2027-01-24-Inspira-Country-Night-Comms-Request]] · [[Trackers/Actions/Connor - Submit comms request for 1-24 Inspira night]]
+- **Related**: [[Events/2027-01-24-Inspira-Country-Night/2027-01-24-Inspira-Country-Night-Comms-Request]] · [[Archive/Actions/Connor - Submit comms request for 1-24 Inspira night]]
 
 ### 2026-12-10 (Connor, chat → Momence)
 - 5:46 PM · Momence page still says 7:30 PM, 2 hours (lesson 7:30, social 8–9:30); Maggie hasn't updated it yet

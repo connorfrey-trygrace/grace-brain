@@ -26,7 +26,7 @@ blocks: []
 - **Needs-by rationale**: Sunday Night PCO due Wed 12/9; discussion slide + QOTN build from the outline.
 - **Priority rationale**: feeds two P1 items due this week.
 - **Status**: Completed 2026-12-08 — outline arrived 12/7; Connor confirmed close.
-- **Related**: [[Trackers/Actions/Connor - Build the 12-13 Sunday Night plan content in PCO]] · [[Trackers/Actions/Connor - Promote the January Bible teaching from the 12-13 morning stage]]
+- **Related**: [[Archive/Actions/Connor - Build the 12-13 Sunday Night plan content in PCO]] · [[Archive/Actions/Connor - Promote the January Bible teaching from the 12-13 morning stage]]
 
 ### 2026-12-07 (transcript) — created
 - John: outline almost done, sending today via sermon-outline email; Connor is on that list

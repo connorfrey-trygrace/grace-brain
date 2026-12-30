@@ -23,7 +23,7 @@ blocks: []
 - [ ] Inspira sends Grace the final 12/6 Country Night headcount
 
 - **Notes**: Grace wants Inspira's count, plus whether it was a good enough number for them. Relevant before 1/24.
-- **Related**: [[Trackers/Actions/Connor - Submit comms request for 1-24 Inspira night]]
+- **Related**: [[Archive/Actions/Connor - Submit comms request for 1-24 Inspira night]]
 
 ### 2026-12-07 (quick refresh, text) — created
 - 7:20 AM · Inspira side asks for final numbers when Connor has them [200076]

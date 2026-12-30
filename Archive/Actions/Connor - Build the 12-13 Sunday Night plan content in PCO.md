@@ -32,7 +32,7 @@ blocks: []
 - **Priority rationale**: Vacca renders slides from PCO Thursday AM — and Vacca is out 12/13 (slides operator still unlined).
 - **Needs-by rationale**: Wednesday PCO cadence.
 - **Notes**: Song links are not used (Connor, 11/11) — not a gap. Per John's staff email, Connor announces Bible Labs + Curiosity Dinners during the 12/13 message.
-- **Related**: prior week [[Archive/Actions/Connor - Build the 12-06 Sunday Night plan content in PCO]] · [[Archive/Actions/John Slye - Find a replacement Sunday Night worship leader for 12-13]] · [[Archive/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]] · [[Trackers/Actions/Connor - Line up a Sunday Night slides operator for 12-13 (Vacca out)]] · [[Trackers/Actions/Connor - Submit Sunday Night QR landing-page comms request every Tuesday]]
+- **Related**: prior week [[Archive/Actions/Connor - Build the 12-06 Sunday Night plan content in PCO]] · [[Archive/Actions/John Slye - Find a replacement Sunday Night worship leader for 12-13]] · [[Archive/Actions/Cheryl Brew - Confirm the 12-13 Sunday Night band musicians]] · [[Archive/Actions/Connor - Line up a Sunday Night slides operator for 12-13 (Vacca out)]] · [[Trackers/Actions/Connor - Submit Sunday Night QR landing-page comms request every Tuesday]]
 
 ### 2026-12-07 (weekly SNL service-prep check) — created
 - Plan 92214548 (Dec 13): 1 item — "Worship" header, no description, no song → checks 1–5 all open
@@ -83,7 +83,7 @@ blocks: []
 
 ### 2026-12-09 (quick refresh, email)
 - 3:56 PM · Brian Parker sent "Advent script 12/13" (week 3, Candle of Joy — relight 2 purple, light pink; prayer) → not yet in PCO
-- Reader still open → [[Trackers/Actions/Connor - Line up the 12-13 evening advent reader]]
+- Reader still open → [[Archive/Actions/Connor - Line up the 12-13 evening advent reader]]
 [Source: Outlook, Brian Parker "Advent script 12/13", 2026-12-09]
 
 ### 2026-12-09 (Connor, chat)

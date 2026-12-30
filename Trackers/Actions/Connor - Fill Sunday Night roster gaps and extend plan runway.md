@@ -6,7 +6,7 @@ owner: "Connor"
 added: 2026-11-09
 deadline: 2027-01-03
 needs_by: none
-last_mentioned: "2026-12-28"
+last_mentioned: "2026-12-29"
 source: "PCO Services, service type 1804248 (Sunday Night), snl-week-ahead scheduled check"
 projects:
   - "Sunday Night Launch"
@@ -155,3 +155,7 @@ blocks: []
 - 1/3, 1/10, 1/17: open spots unchanged since 12/24 (14 / 15 / 17); none declined/unconfirmed
 - 1/24: Cameron (Host) still unconfirmed
 [Source: PCO Services 1804248, plans 93638916–93638919]
+
+### 2026-12-29 (Connor, chat → PCO)
+- Becky Brunner on 1/3 Audio (unconfirmed) → 1/3: 6 on, 13 open
+- Thank-you + January sign-up email drafted, not sent → [[Events/2026-09-20-Sunday-Night-Service/2026-12-29-Volunteer-Thank-You-January-Draft]]

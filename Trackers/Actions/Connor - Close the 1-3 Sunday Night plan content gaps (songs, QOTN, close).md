@@ -22,7 +22,8 @@ blocks: []
 
 - [x] Worship songs in PCO (12/29): Holy Forever, Great Are You Lord, Amazing Grace; possible 4th based on time
 - [ ] QOTN picked (John Slye) + "Host - QOTN" Confidence Monitor Notes written (segue to the question); "QOTN Answer: John" item empty too
-- [ ] 1/3 audio handoff before JeanPaul leaves Sat 12/26: intro Connor + Becky, scene set for Seth solo; Becky into the PCO Audio seat
+- [x] Becky Brunner into the PCO Audio seat (12/29, unconfirmed)
+- [ ] 1/3 audio handoff: JeanPaul's Becky intro and Seth's solo scene not confirmed
 - [x] Message + Scripture items match the 12/22 outline ("Who Gets to Form You?") — updated in PCO 12/23
 - [x] "Host - Close": discussion prompts added (12/23), on screen during pizza; slide "1.3.27 - Peer Discussion Questions.png"
 - [ ] "Host - Close": no off-ramp line ("optional, no pressure to stay"); notes end "Stick around + eat!"
@@ -89,3 +90,8 @@ blocks: []
 - 2:14 PM · "Setlist" item added under Worship: 3 songs, possible 4th
 - Still empty: Host - QOTN, QOTN Answer: John; no off-ramp line in Host - Close; Audio seat still open in PCO
 [Source: PCO 1804248/93638916, item 1271062835, updated 2026-12-29 2:14 PM ET]
+
+### 2026-12-29 (Connor, chat → PCO)
+- Becky (Rebecca) Brunner added to 1/3 Audio, unconfirmed; request not sent. PCO marks both email entries blocked, so an emailed request may not reach Becky
+- Text to John drafted with the 8 QOTN candidates from 12/23; Connor sends
+[Source: PCO 1804248/93638916, plan person 1409009026]

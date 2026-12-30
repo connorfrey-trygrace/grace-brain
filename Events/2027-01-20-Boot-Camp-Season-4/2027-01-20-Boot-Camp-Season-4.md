@@ -35,7 +35,7 @@ participants:
 |---|---|---|---|
 | 12/9 (proposed) | Pulse survey out (curriculum already decided 11/27: Daniel + Revelation) | John Slye | [[Trackers/Actions/John Slye - Send a Boot Camp pulse survey to table leaders (Season 4)]] |
 | 1/6 (dinner) | S4 table leaders gathered and confirmed; facilitator per table | Connor + John | [[Trackers/Actions/Connor - Lock Boot Camp Season 4 table leaders and curriculum with John]] |
-| 12/13 | Promo on the morning stage (Bible Labs/teaching mention) | Connor + John | [[Trackers/Actions/Connor - Promote the January Bible teaching from the 12-13 morning stage]] |
+| 12/13 | Promo on the morning stage (Bible Labs/teaching mention) | Connor + John | [[Archive/Actions/Connor - Promote the January Bible teaching from the 12-13 morning stage]] |
 | 1/6 (proposed) | Room setup crew, AV (2 mics), food order and Rock registration confirmed | Connor | [[Trackers/Actions/Connor - Confirm Boot Camp Season 4 room, AV, food and registration]] |
 | 1/13 (proposed) | Leader guide and reminder-email cadence ready | Connor + John | [[Trackers/Actions/Connor - Prepare Boot Camp Season 4 leader guide and reminder emails]] |
 | 1/20 | Season 4 opens | all | |

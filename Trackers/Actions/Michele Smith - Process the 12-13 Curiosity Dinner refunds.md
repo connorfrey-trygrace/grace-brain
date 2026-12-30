@@ -23,7 +23,7 @@ blocks: []
 
 - **Priority rationale**: no date given; with Michele.
 - **Status**: **Completed 2026-12-16**. Michele processed them.
-- **Related**: [[Trackers/Actions/Connor - Prep the Sun 12-13 Curiosity Dinner after Sunday Night (host, food, headcount)]]
+- **Related**: [[Archive/Actions/Connor - Prep the Sun 12-13 Curiosity Dinner after Sunday Night (host, food, headcount)]]
 
 ### 2026-12-16 (quick refresh, email) — created
 - 12:40 AM · Connor → Michele: asks for refunds for the three registrants

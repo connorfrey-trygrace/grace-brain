@@ -17,7 +17,7 @@ people:
   - "[[People/John Slye]]"
 blocked_by: []
 blocks:
-  - "[[Trackers/Actions/Connor - Promote the January Bible teaching from the 12-13 morning stage]]"
+  - "[[Archive/Actions/Connor - Promote the January Bible teaching from the 12-13 morning stage]]"
 ---
 # 📝 John Slye: Send the 12/13 morning promo script for the January Bible teaching
 

@@ -25,7 +25,7 @@ blocks: []
 
 - **Status**: **Completed 2026-12-14** — 12/13 advent reading done; Connor confirmed closed.
 - **Notes**: Shannon filled the form via Kaymin's link (Brian doesn't see her signup). Brian: she may be fine but is already very visible Sunday evenings — prefers inviting someone new. Cam Waggner read 11/29. Connor: line up the alternate before Sunday so Shannon doesn't see a scramble. Connor can fill the slot himself.
-- **Related**: [[Trackers/Actions/Connor - Build the 12-13 Sunday Night plan content in PCO]] · [[Trackers/Actions/Connor - Line up a Sunday Night slides operator for 12-13 (Vacca out)]]
+- **Related**: [[Archive/Actions/Connor - Build the 12-13 Sunday Night plan content in PCO]] · [[Archive/Actions/Connor - Line up a Sunday Night slides operator for 12-13 (Vacca out)]]
 
 ### 2026-12-09 (quick refresh, text + email) — created
 - 3:54 PM · Brian: will send advent script if Connor finds a reader [200273]; script emailed 3:56 PM

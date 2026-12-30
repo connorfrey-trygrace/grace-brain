@@ -25,7 +25,7 @@ participants:
 - **12/13 worship is covered.** Cheryl Brew (via Steve Coy) is leading with a full band. Derek OK'd the band budget 12/2. → [[Archive/Actions/John Slye - Find a replacement Sunday Night worship leader for 12-13]]
 - **12/6 audio was covered** by Joel Osmandjian; JP briefed him 12/3.
 - **2027 Q1 plan is out.** John emailed the Revelation game plan (1/3–3/21) on 11/30.
-- **Curiosity dinners:** all 4 comms requests submitted by 12/1. The 12/13 dinner's Rock registration showed 0 of 12 seats on 12/6; the invite email and SMS to Grace Young Professionals are pending Rock approval. → [[Trackers/Actions/Connor - Prep the Sun 12-13 Curiosity Dinner after Sunday Night (host, food, headcount)]]
+- **Curiosity dinners:** all 4 comms requests submitted by 12/1. The 12/13 dinner's Rock registration showed 0 of 12 seats on 12/6; the invite email and SMS to Grace Young Professionals are pending Rock approval. → [[Archive/Actions/Connor - Prep the Sun 12-13 Curiosity Dinner after Sunday Night (host, food, headcount)]]
 - **Inspira Country Night ran 12/6.** We've asked Inspira for their final headcount. → [[Archive/Actions/Inspira - Send Grace the final 12-6 Country Night attendance]]
 - **Emily Horneffer recap** went to Derek and team 11/25.
 - **Survey data:** Derek sent survey data 11/25; Connor flagged it as 2025 data on 11/27; Derek replied 11/30 ("Sure did!") with an attachment.

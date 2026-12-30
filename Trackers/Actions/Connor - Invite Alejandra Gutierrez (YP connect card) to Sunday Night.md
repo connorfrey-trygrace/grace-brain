@@ -30,7 +30,7 @@ Hey Alejandra!!
 
 So glad you're getting plugged in.
 
-I'd love to have you at our Sunday evening service - every Sunday at 6pm, including this Sunday if you're free! We designed it specifically for young professionals - we'll still have worship and the same message as the morning, but with more opportunities to connect.
+We'd love to have you at our Sunday evening service - every Sunday at 6pm, including this Sunday if you're free! We designed it specifically for young professionals - we'll still have worship and the same message as the morning, but with more opportunities to connect.
 
 Also - come hang with us in the Young Professionals Discord: https://discord.gg/R6gGQ4qWYQ
 

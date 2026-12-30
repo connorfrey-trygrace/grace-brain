@@ -35,7 +35,7 @@ flagged: ""
 - **Priority rationale**: Vacca renders slides from PCO Thursday AM; Brian's holiday cutoff for slide changes is also Thu 12/17 2 PM.
 - **Needs-by rationale**: Wednesday PCO cadence.
 - **Notes**: Worship items are Seth's. John asked (to sermonoutline@) whether the Matthew 1 names can scroll like movie credits. Cocoa is on for 12/20 (Sky + Callie).
-- **Related**: prior week [[Trackers/Actions/Connor - Build the 12-13 Sunday Night plan content in PCO]] · [[Trackers/Actions/Connor - Submit Sunday Night service-order and slide changes for 12-20, 12-24, 1-3 by 12-17 2 PM]] · [[Trackers/Actions/Connor - Regroup with Callie on 12-20 cocoa toppings after the 12-18 Winter Social]]
+- **Related**: prior week [[Archive/Actions/Connor - Build the 12-13 Sunday Night plan content in PCO]] · [[Trackers/Actions/Connor - Submit Sunday Night service-order and slide changes for 12-20, 12-24, 1-3 by 12-17 2 PM]] · [[Trackers/Actions/Connor - Regroup with Callie on 12-20 cocoa toppings after the 12-18 Winter Social]]
 
 ### 2026-12-10 (Connor, chat) — created
 - 4:41 PM · John's 12/20 outline arrived (title, blurb, scriptures, ugly-sweater + Cosmic Cliffs images, Lord's Prayer)

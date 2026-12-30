@@ -1,7 +1,7 @@
 ---
 name: "🥾 Connor: Prepare Boot Camp Season 4 leader guide and reminder emails"
 status: waiting-on
-waiting_on: "John Slye since 2026-12-23 — Ash Wednesday ask, 3/17 room, curriculum (agenda OK'd 12/29)"
+waiting_on: "John Slye since 2026-12-23 — Ash Wednesday ask, 3/17 room, curriculum"
 priority: P2
 owner: "Connor"
 added: 2026-11-26

@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-22
 deadline: 2027-01-03
 needs_by: none
-last_mentioned: "2026-12-23"
+last_mentioned: "2026-12-29"
 source: "Agent Hub Grace Tasks, added by Personal Claude from the 1/3 Partiful on Connor's calendar, 2026-12-21"
 projects:
   - "Sunday Night Launch"
@@ -68,3 +68,6 @@ blocks: []
 - Trivia off 1/3: survey PDF rebuilt without it (old version in /Archive), Host - Close updated in PCO; no prize needed
 - The submitted comms blurb (ClickUp, 12/16) promised trivia and a prize; 4:38 PM · Connor asked Heather (cc Gina) to drop that line, no rush, Heather is on time off [Source: Outlook Sent, "Re: Pizza and Revelation"]
 - 1/3 Partiful description edited to drop the trivia sentence (0 guests at the time)
+
+### 2026-12-29 (Connor, chat)
+- Reminder set for Sun 1/3 4:00 PM: print surveys, get pens (`remind-print-surveys-pens-1-3`)

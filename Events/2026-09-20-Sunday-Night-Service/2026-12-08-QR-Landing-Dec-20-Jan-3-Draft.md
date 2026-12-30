@@ -18,7 +18,7 @@ tags: [sunday-night-service, comms-request, submitted]
 ## Sun 1/3 (needed by Sat 1/2)
 - **Drop:** Christmas Eve, if it was added.
 - **Keep, first:** Curiosity Dinner 1/17 (same link).
-- **Add, if the link exists by 12/15:** Inspira night, Sun 1/24. It's waiting on Maggie's Momence link ([[Trackers/Actions/Connor - Submit comms request for 1-24 Inspira night]]).
+- **Add, if the link exists by 12/15:** Inspira night, Sun 1/24. It's waiting on Maggie's Momence link ([[Archive/Actions/Connor - Submit comms request for 1-24 Inspira night]]).
 - **Bible Lab 1/10:** no tile. Your 12/6 rule is that only things with registration get one. Revelation starts 1/3, so if you want a tile anyway, say so.
 
 ## Submission log

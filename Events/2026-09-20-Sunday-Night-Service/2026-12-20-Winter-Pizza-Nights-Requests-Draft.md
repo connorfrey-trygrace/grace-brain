@@ -4,7 +4,7 @@ event: "[[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service
 date: 2026-12-20
 status: submitted
 submitted_date: 2026-12-23
-tags: [event, event-request, comms-request, draft]
+tags: [event, event-request, comms-request, sent]
 participants:
   - "[[People/Connor Frey]]"
   - "[[People/Callie Taylor]]"

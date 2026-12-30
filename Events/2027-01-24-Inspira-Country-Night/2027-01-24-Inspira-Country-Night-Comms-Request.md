@@ -13,7 +13,7 @@ participants:
 
 # 📣 Young Adults Country Night at Inspira Dance (1/24) — Comms Request
 
-> **Status: DRAFT** 2026-11-27. Per Connor (chat, 2026-11-27): same as the 12/6 night except the Momence link, which doesn't exist yet. Every value below is carried from [[Events/2026-12-06-Inspira-Country-Night/2026-12-06-Inspira-Country-Night-Comms-Request]], not read from a 1/24 Momence page. Action: [[Trackers/Actions/Connor - Submit comms request for 1-24 Inspira night]].
+> **Status: DRAFT** 2026-11-27. Per Connor (chat, 2026-11-27): same as the 12/6 night except the Momence link, which doesn't exist yet. Every value below is carried from [[Events/2026-12-06-Inspira-Country-Night/2026-12-06-Inspira-Country-Night-Comms-Request]], not read from a 1/24 Momence page. Action: [[Archive/Actions/Connor - Submit comms request for 1-24 Inspira night]].
 
 ## Form Values
 
