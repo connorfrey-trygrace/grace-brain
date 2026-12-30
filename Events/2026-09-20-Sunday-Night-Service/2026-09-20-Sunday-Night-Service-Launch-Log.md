@@ -818,3 +818,6 @@ Source: [[Transcripts/2026-08-04 15.59 Connor–Derek Weekly Sync — Expense Co
 - 2026-12-21 (text) · Derek check-in skipped by agreement; Connor told Derek cocoa has been a big hit and sent next year's plan as an image (not readable by the scan) [201212 THEM, 201213–201214 ME]
 - 2026-12-23 9:44 PM (email) · YP connect card: Alejandra Gutierrez → [[Trackers/Actions/Connor - Invite Alejandra Gutierrez (YP connect card) to Sunday Night]]
 - 2026-12-24 3:53 PM (email) · YP connect card: Elle Boettcher → [[Trackers/Actions/Connor - Invite Elle Boettcher (YP connect card) to Sunday Night]]
+- 2026-12-29 · PCO email 'Thank you for 2026!' (January sign-ups) sent to 24 (Evening Greeters + Ushers) → [[Events/2026-09-20-Sunday-Night-Service/2026-12-29-Volunteer-Thank-You-January-Draft]]
+- 2026-12-29 · Sunday Night invites sent to Elle Boettcher (9:13 PM) and Alejandra Gutierrez (9:14 PM)
+- 2026-12-29 · PCO 1/3: Host - QOTN + QOTN Answer: John written (#4, pending John's pick); Host - Close off-ramp line added; not split, cm-fit 6/6, verified

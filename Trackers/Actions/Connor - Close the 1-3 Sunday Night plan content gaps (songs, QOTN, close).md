@@ -21,12 +21,14 @@ blocks: []
 # 🎤 Connor: Close the 1/3 Sunday Night plan content gaps (songs, QOTN, close)
 
 - [x] Worship songs in PCO (12/29): Holy Forever, Great Are You Lord, Amazing Grace; possible 4th based on time
-- [ ] QOTN picked (John Slye) + "Host - QOTN" Confidence Monitor Notes written (segue to the question); "QOTN Answer: John" item empty too
+- [x] "Host - QOTN" + "QOTN Answer: John" written in PCO with #4 (12/29)
+- [ ] John confirms #4 (texted 12/29); if he picks another, rewrite both items
 - [x] Becky Brunner into the PCO Audio seat (12/29, unconfirmed)
+- [ ] Connor asks Becky to confirm 1/3 sound (Connor has it, 12/29)
 - [ ] 1/3 audio handoff: JeanPaul's Becky intro and Seth's solo scene not confirmed
 - [x] Message + Scripture items match the 12/22 outline ("Who Gets to Form You?") — updated in PCO 12/23
 - [x] "Host - Close": discussion prompts added (12/23), on screen during pizza; slide "1.3.27 - Peer Discussion Questions.png"
-- [ ] "Host - Close": no off-ramp line ("optional, no pressure to stay"); notes end "Stick around + eat!"
+- [x] "Host - Close": off-ramp line "-> optional, no pressure" added (12/29)
 
 - **Deadline rationale**: plan done by Wed 12/30 for Vacca's Thursday-morning render (12/31). Brian's holiday service-order cutoff (12/17 2 PM) already passed, so changes after it may need a note to Brian.
 - **Ready on 1/3**: Host - Welcome, Announcements, Submit + Intro John, Close all carry CM notes; Scripture + Message follow the 12/22 outline; landing page for 1/3 submitted via ClickUp 12/8.
@@ -93,5 +95,28 @@ blocks: []
 
 ### 2026-12-29 (Connor, chat → PCO)
 - Becky (Rebecca) Brunner added to 1/3 Audio, unconfirmed; request not sent. PCO marks both email entries blocked, so an emailed request may not reach Becky
-- Text to John drafted with the 8 QOTN candidates from 12/23; Connor sends
-[Source: PCO 1804248/93638916, plan person 1409009026]
+- 9:14 PM · Connor (ME) texted John the 8 QOTN candidates, leaning #4 ("If the key is who and not when, should we care about end-times timelines at all?"); asked for a pick by 12/30 [201700]
+- PCO also shows a recurring blockout for Becky that lands on Jan 3 (every 4 weeks from 8/16); JeanPaul said Becky is on. Confirm with Becky
+[Source: PCO 1804248/93638916, plan person 1409009026; PCO blockout 91164462]
+
+### 2026-12-29 (Connor, chat): #4 host lead-in drafted
+Host - QOTN (item 1266599499):
+```
+Confidence Monitor Notes:
+Tonight: WHO, not WHEN
+-> so what about the WHEN?
+Q of the Night:
+"If the key is who and not
+when, should we care about
+end-times timelines at all?"
+```
+QOTN Answer: John (item 1266599561):
+```
+Q of the Night:
+"If the key is who and not when, should we care about end-times timelines at all?"
+```
+
+### 2026-12-29 (Connor, chat → PCO)
+- Host - QOTN and QOTN Answer: John written with #4, ahead of John's pick
+- Host - Close: off-ramp line added; survey lines merged to "Survey = ticket, pick top 3" to stay at 6 lines (was "Survey = your ticket / -> pick your top 3")
+[Source: PCO 1804248/93638916, items 1266599499, 1266599561, 1266599595]

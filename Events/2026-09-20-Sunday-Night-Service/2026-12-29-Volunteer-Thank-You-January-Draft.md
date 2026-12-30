@@ -1,13 +1,13 @@
 ---
-title: "Sunday Night volunteer thank-you for 2026 + January sign-ups (draft)"
+title: "Sunday Night volunteer thank-you for 2026 + January sign-ups "
 date: 2026-12-29
-status: draft, awaiting Connor's OK
+status: sent 2026-12-29 via PCO to 24 (Evening Greeters + Ushers)
 event: "[[Events/2026-09-20-Sunday-Night-Service/2026-09-20-Sunday-Night-Service-Launch]]"
-tags: [sunday-night-service, email, draft]
+tags: [sunday-night-service, email, sent]
 ---
 
 **Send via:** PCO Services email, with the sign-up sheet link (same path as the 12/20 send). Signature: `{{from.signature}}`.
-**To (proposed):** Evening Greeters + Evening Ushers, the same 24 as 12/20 (incl. Skylar), minus the test person and Connor.
+**To:** Evening Greeters + Evening Ushers, the same 24 as 12/20 (incl. Skylar), minus the test person and Connor.
 **Facts:** 14 Sundays, 9/20 to 12/20 (PCO past plans). Arrival 5:20 PM and the link are from the 12/20 send.
 **Tracked in:** [[Trackers/Actions/Connor - Fill Sunday Night roster gaps and extend plan runway]]
 

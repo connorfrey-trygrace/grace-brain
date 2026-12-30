@@ -158,4 +158,4 @@ blocks: []
 
 ### 2026-12-29 (Connor, chat → PCO)
 - Becky Brunner on 1/3 Audio (unconfirmed) → 1/3: 6 on, 13 open
-- Thank-you + January sign-up email drafted, not sent → [[Events/2026-09-20-Sunday-Night-Service/2026-12-29-Volunteer-Thank-You-January-Draft]]
+- Thank-you + January sign-up email sent via PCO to 24 (Evening Greeters + Ushers) → [[Events/2026-09-20-Sunday-Night-Service/2026-12-29-Volunteer-Thank-You-January-Draft]]

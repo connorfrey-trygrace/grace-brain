@@ -1,12 +1,13 @@
 ---
 name: "💌 Connor: Invite Elle Boettcher (YP connect card) to Sunday Night"
-status: active
+status: completed
+resolved: 2026-12-29
 priority: P1
 owner: "Connor"
 added: 2026-12-25
 deadline: none
 needs_by: none
-last_mentioned: "2026-12-25"
+last_mentioned: "2026-12-29"
 source: "Email, info@trygrace.org YP connect card, 2026-12-24 3:53 PM ET"
 projects:
   - "Sunday Night Launch"
@@ -18,11 +19,11 @@ blocks: []
 ---
 # 💌 Connor: Invite Elle Boettcher (YP connect card) to Sunday Night
 
-- [ ] Send Elle the standard "Invitation to Sunday Night" email (YP Discord link included) to elle.boettcher1@gmail.com. Connor approves before sending.
+- [x] Send Elle the standard "Invitation to Sunday Night" email (YP Discord link included) to elle.boettcher1@gmail.com. Connor approves before sending.
 
 - **Priority rationale**: YP connect cards are always P1 (Connor, 2026-11-01).
 - **Source**: connect card 12/24 3:53 PM ET: email + mobile (513) 802-6710 only, no other info.
-- **Status**: Active. No invite in Sent Items as of the 12/25 5 AM scan. Draft below, not sent. Connor is in Nashville through 12/27.
+- **Status**: ✅ Completed: sent 12/29 9:13 PM (Sent Items, "Invitation to Sunday Night").
 
 ### Draft (for approval; mirrors the 11/10 Sean send; web default signature)
 **Subject:** Invitation to Sunday Night
@@ -39,3 +40,7 @@ So glad you're with us.
 ### 2026-12-25 (email, cloud 5am)
 - 12/24 3:53 PM · YP connect card received; no invite in Sent Items -> note created, invite drafted
 [Source: Outlook, "Elle Boettcher has filled out a Young Professionals connect card", 2026-12-24]
+
+### 2026-12-29 (Connor, chat → Outlook)
+- 9:13 PM · Connor approved; invite sent from Outlook web (Sent Items verified) → closed
+[Source: Outlook Sent Items, "Invitation to Sunday Night", 2026-12-29]
