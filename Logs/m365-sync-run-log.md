@@ -499,3 +499,5 @@ Log the line even when N=M=0 and K=J=0 — a logged "found nothing" run is exact
 - 2026-12-29 20:43 ET | quick refresh: inbox 0, sent 0 (null cross-checked newest-first) · 0 notes changed · 0 closed · OK
 
 - 2026-12-30 05:04 ET | 2026-12-30 cloud 5am: inbox 1 (self-sent recipe_grab.py), sent 3 (2 YP invites already closed, 2 recipe_grab.py); 0 notes changed; dups 2; elapsed 3m
+
+- 2026-12-31 05:04 ET | 2026-12-31 cloud 5am: inbox 3 (Group Attendance blast, Anna Maia benevolence all-staff FYI, Revelation promo), sent 0; 0 notes changed, 0 dups, elapsed 5m
