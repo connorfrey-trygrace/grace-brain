@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-21
 deadline: 2026-12-30
 needs_by: 2026-12-30
-last_mentioned: "2026-12-29"
+last_mentioned: "2026-12-31"
 source: "snl-service-prep check, PCO plan 93638916 (Sun 1/3), 2026-12-21"
 projects:
   - "Sunday Night Launch"
@@ -26,6 +26,7 @@ blocks: []
 - [x] Becky Brunner into the PCO Audio seat (12/29, unconfirmed)
 - [ ] Connor asks Becky to confirm 1/3 sound (Connor has it, 12/29)
 - [ ] 1/3 audio handoff: JeanPaul's Becky intro and Seth's solo scene not confirmed
+- [ ] Seth confirms format (acoustic solo?), looper/tracks and soundcheck time for Becky
 - [x] Message + Scripture items match the 12/22 outline ("Who Gets to Form You?") — updated in PCO 12/23
 - [x] "Host - Close": discussion prompts added (12/23), on screen during pizza; slide "1.3.27 - Peer Discussion Questions.png"
 - [x] "Host - Close": off-ramp line "-> optional, no pressure" added (12/29)
@@ -120,3 +121,10 @@ Q of the Night:
 - Host - QOTN and QOTN Answer: John written with #4, ahead of John's pick
 - Host - Close: off-ramp line added; survey lines merged to "Survey = ticket, pick top 3" to stay at 6 lines (was "Survey = your ticket / -> pick your top 3")
 [Source: PCO 1804248/93638916, items 1266599499, 1266599561, 1266599595]
+
+### 2026-12-31 (snl-thursday-alignment check)
+- In place: just Seth per Connor 12/20 [201122]; JeanPaul told Connor + Seth on 12/24 that Becky runs sound, keep it simple [201367]; set list in PCO
+- Not found in texts/email through 12/30: Seth's reply to JeanPaul's 12/24 text, format, looper/tracks, soundcheck time, the Becky intro, the scene being set
+- PCO: Becky still unconfirmed in Audio; Seth not on the roster, Acoustic Guitar open; Setlist is one plain item, no linked songs or keys
+- Text to Seth + JeanPaul drafted for Connor, not sent
+[Source: Text, rowids 201122, 201367, scanned to 201740; Outlook 12/17 → 12/31; PCO 1804248/93638916]
