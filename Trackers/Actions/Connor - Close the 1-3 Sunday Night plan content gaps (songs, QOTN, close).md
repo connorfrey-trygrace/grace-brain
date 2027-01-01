@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-21
 deadline: 2026-12-30
 needs_by: 2026-12-30
-last_mentioned: "2026-12-31"
+last_mentioned: "2027-01-01"
 source: "snl-service-prep check, PCO plan 93638916 (Sun 1/3), 2026-12-21"
 projects:
   - "Sunday Night Launch"
@@ -22,7 +22,7 @@ blocks: []
 
 - [x] Worship songs in PCO (12/29): Holy Forever, Great Are You Lord, Amazing Grace; possible 4th based on time
 - [x] "Host - QOTN" + "QOTN Answer: John" written in PCO with #4 (12/29)
-- [ ] John confirms #4 (texted 12/29); if he picks another, rewrite both items
+- [x] John confirms #4 (Connor 12/31, via Personal Claude)
 - [x] Becky Brunner into the PCO Audio seat (12/29, unconfirmed)
 - [ ] Connor asks Becky to confirm 1/3 sound (Connor has it, 12/29)
 - [ ] 1/3 audio handoff: JeanPaul's Becky intro and Seth's solo scene not confirmed
@@ -128,3 +128,8 @@ Q of the Night:
 - PCO: Becky still unconfirmed in Audio; Seth not on the roster, Acoustic Guitar open; Setlist is one plain item, no linked songs or keys
 - Text to Seth + JeanPaul drafted for Connor, not sent
 [Source: Text, rowids 201122, 201367, scanned to 201740; Outlook 12/17 → 12/31; PCO 1804248/93638916]
+
+### 2027-01-01 (cloud 5am, Agent Mail)
+- John confirmed QOTN #4 (Connor 12/31 ~noon); no rewrite needed
+- Sound unconfirmed: Connor trusts JP sorted it with Becky, has not confirmed himself
+[Source: Agent Mail MSG-195, Personal Claude]

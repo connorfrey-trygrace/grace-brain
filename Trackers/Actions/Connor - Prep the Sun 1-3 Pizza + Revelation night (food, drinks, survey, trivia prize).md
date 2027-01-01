@@ -6,7 +6,7 @@ owner: "Connor Frey"
 added: 2026-12-22
 deadline: 2027-01-03
 needs_by: none
-last_mentioned: "2026-12-29"
+last_mentioned: "2027-01-01"
 source: "Agent Hub Grace Tasks, added by Personal Claude from the 1/3 Partiful on Connor's calendar, 2026-12-21"
 projects:
   - "Sunday Night Launch"
@@ -24,8 +24,8 @@ blocks: []
 - [x] Trivia: dropped for 1/3 (Connor, 12/23); trivia night is 3/21
 - [x] Tell Callie the pizza count could top 75 if Derek pitches it in the morning services (texted 12/23)
 - [ ] If Derek pitches it: print more than 100 surveys
-- [ ] Print the surveys (Connor; 100 copies planned)
-- [ ] Pens for the survey (not covered in Callie's yes)
+- [x] Print the surveys: already at church (Connor 12/31)
+- [x] Pens for the survey: already at church (Connor 12/31)
 - [ ] 1/3 roster still empty as of 12/20; see the roster-gaps item
 
 - **Deadline rationale**: day-of tasks (Connor, 12/23), for the Sun 1/3 night (7:15-8:00 PM, back of the auditorium, after the 6 PM service).
@@ -71,3 +71,7 @@ blocks: []
 
 ### 2026-12-29 (Connor, chat)
 - Reminder set for Sun 1/3 4:00 PM: print surveys, get pens (`remind-print-surveys-pens-1-3`)
+
+### 2027-01-01 (cloud 5am, Agent Mail)
+- Surveys and pens will already be at church; nothing for Connor to pack. The 1/3 4 PM print/pens reminder may be moot; Connor to decide
+[Source: Agent Mail MSG-195, Personal Claude]
