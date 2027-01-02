@@ -1,7 +1,7 @@
 ---
 name: "📋 John Slye: Send a Boot Camp pulse survey to table leaders (Season 4)"
 status: waiting-on
-priority: P3
+priority: P2
 owner: "John Slye"
 added: 2026-11-04
 deadline: none
@@ -59,3 +59,6 @@ blocks: []
 
 ### 2026-12-14 (Connor, chat)
 - needs_by → 2027-01-20 (season start)
+
+### 2027-01-02 (cloud 5am, Step 3.5)
+- → priority: P3 → P2 (18 days to needs_by 1/20)
